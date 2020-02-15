@@ -1,1 +1,2 @@
-Welcome to the bounswe2020group5 wiki!
+# WELCOME TO CMPE 352 GROUP 5 HOME PAGE.
+
