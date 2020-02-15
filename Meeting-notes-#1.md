@@ -27,4 +27,4 @@
 ## Actions
   | Person | Action | Deadline |
   | --- | --- | --- |
-  | sdfghjklkjhgfd | | |
+  | Zeynep | Taking meeting notes | 17 February 23.59 |
