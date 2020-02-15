@@ -10,3 +10,9 @@
   * Sertay Akpınar
   * İsmet Sarı 
   * Muhammed Halas
+## Agenda
+  * Meeting and getting to know group members
+  * Deciding an available time slot for weekly meetings
+  * Making a communication plan
+  * Assigning tasks to group members
+  * Deciding GitHub Wiki page format
