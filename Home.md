@@ -12,4 +12,6 @@
 * Zeynep Çayırçimen
 * Umut Kocasarı
 * Egemen Kaplan
+## Meeting Notes
+* Meeting #1 (13.02.2020)
 
