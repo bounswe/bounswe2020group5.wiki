@@ -2,13 +2,12 @@ We explored Github to discover useful repositories with good software engineerin
 
 ## [Swift](https://github.com/raywenderlich/swift-algorithm-club)
 
-Here you'll find implementations of popular algorithms and data structures in everyone's favorite new language Swift, with detailed explanations of how they work.
+* Here you'll find implementations of popular algorithms and data structures in everyone's favorite new language Swift, with detailed explanations of how they work.
+* It is very clear to explain the structures in Swift and how you can implement them in your code.
+By : [_Emre Hoser_](https://github.com/emrehoser)
 
-* [Markdown](https://github.com/tchapi/markdown-cheatsheet) - Markdown Cheatsheet
-```
-A markdown cheatsheet that can be used creating proper README.md file.
-```
-* [Unity](https://github.com/lettier/3d-game-shaders-for-beginners) - A basic game develop
-```
-A collection of shading techniques that will take your game visuals to new heights. It has explained each technique in such a way that you can take what you learn here and apply/port it to whatever stack you use—be it Godot, Unity, Unreal, or something else.
-```
+## [Markdown](https://github.com/tchapi/markdown-cheatsheet)
+
+* It is a very good template to create a README page for beginner in .md format writer.
+
+_By : [Emre Hoser](https://github.com/emrehoser)_
