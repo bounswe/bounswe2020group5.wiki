@@ -17,6 +17,7 @@ _By : [Emre Hoser](https://github.com/emrehoser)_
 Vasu7052 is place for those who started learning programming in java. It has many kinds of sorting and data-structure algorithm.
 * It has perfectly organized README.md file so that you can see whether or not there is the algorithm you are searching.
 * I personally used it so I vouch for it.
+
 _By : [ismet sarı](https://github.com/sarismet)_
 
 
