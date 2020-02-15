@@ -1,0 +1,16 @@
+## **[Group 5 Homepage](https://github.com/bounswe/bounswe2020group5/wiki)** 
+## **Members**
+* **Kayacan Vesek (Communicator)**
+* **Sertay Akpınar**
+* **Muhammed Halas**
+* **[Emre Hoşer](https://github.com/bounswe/bounswe2020group5/wiki/Emre-Hoser)**
+* **İsmet Sarı**
+* **Volkan Bulca**
+* **Mısra Yavuz**
+* **Yaşar Selçuk Çalışkan**
+* **Zeynep Çayırçimen**
+* **Umut Kocasarı**
+* **Egemen Kaplan**
+## **Communication Plan**
+## **Meeting Notes**
+## **Research**
