@@ -5,9 +5,9 @@ Thanks for reviews.
 
 ## Repositories
 
-* Here you'll find implementations of popular algorithms and data structures in everyone's favorite new language Swift, with detailed explanations of how they work.
+* [Swift](https://github.com/raywenderlich/swift-algorithm-club)
 ```
-[Swift](https://github.com/raywenderlich/swift-algorithm-club)
+Here you'll find implementations of popular algorithms and data structures in everyone's favorite new language Swift, with detailed explanations of how they work.
 ```
 
 * [Maven](https://maven.apache.org/) - Dependency Management
