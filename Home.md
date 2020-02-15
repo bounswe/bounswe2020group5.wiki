@@ -14,26 +14,17 @@
 * Egemen Kaplan
 
 ## Communication Plan
-{|
-! style="text-align:left;"| Item
-! Amount
-! Cost
+{| class="wikitable"
+|+Food complements
 |-
 |Orange
-|10
-|7.00
+|Apple
 |-
 |Bread
-|4
-|3.00
+|Pie
 |-
 |Butter
-|1
-|5.00
-|-
-!Total
-|
-|15.00
+|Ice cream 
 |}
 ## Meeting Notes
 * Meeting #1 (13.02.2020)
