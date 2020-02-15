@@ -21,5 +21,9 @@ Vasu7052 is place for those who started learning programming in java. It has man
 By : [_İsmet Sarı_](https://github.com/sarismet)
 
 ## [IBM/MAX-Breast-Cancer-Mitosis-Detector](https://github.com/IBM/MAX-Breast-Cancer-Mitosis-Detector)
+It is a machine learning project that detects whether breast cancer tumor cells exit in an image.
+* Its README.md file is comprehensive
+* Since early diagnosis is very important in cancer, this project can have a great effect on health sector.
 
+By: [_M. Zeynep Çayırçimen_](https://github.com/findikbey)
 
