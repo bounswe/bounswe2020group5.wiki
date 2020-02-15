@@ -14,18 +14,7 @@
 * Egemen Kaplan
 
 ## Communication Plan
-{| class="wikitable"
-|+Food complements
-|-
-|Orange
-|Apple
-|-
-|Bread
-|Pie
-|-
-|Butter
-|Ice cream 
-|}
+
 ## Meeting Notes
 * Meeting #1 (13.02.2020)
 
