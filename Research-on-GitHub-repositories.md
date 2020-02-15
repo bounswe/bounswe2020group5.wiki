@@ -1,14 +1,8 @@
-# Explore GitHub
+We explored Github to discover useful repositories with good software engineering practices. Here are some notable repositories that we found:
 
-I am going to try writing in .md format text and share some GitHub repositories that I like.
-Thanks for reviews.
+## [Swift](https://github.com/raywenderlich/swift-algorithm-club)
 
-## Repositories
-
-* [Swift](https://github.com/raywenderlich/swift-algorithm-club)-the Swift Algorithm Club
-```
 Here you'll find implementations of popular algorithms and data structures in everyone's favorite new language Swift, with detailed explanations of how they work.
-```
 
 * [Markdown](https://github.com/tchapi/markdown-cheatsheet) - Markdown Cheatsheet
 ```
