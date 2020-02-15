@@ -13,5 +13,6 @@
 * **Egemen Kaplan**
 ## Communication Plan
 ## Meeting Notes
+* Meeting #1 (13.02.2020)
 ## Research
 * [Favorite GitHub Repositories](https://github.com/bounswe/bounswe2020group5/wiki/Research-on-GitHub-repositories)
