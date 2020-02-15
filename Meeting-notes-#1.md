@@ -16,8 +16,13 @@
   * Making a communication plan
   * Assigning tasks to group members
   * Deciding GitHub Wiki page format
+  * Deciding a meeting handler
 ## Discussion Notes
   * Weekly meetings decided to be on Wednesdays at 2 pm.
   * Slack is decided to use for communication between group members.
   * Trello is decided to use for task management
   * It is confirmed that everybody has access to GitHub.
+  * It is decided that everyone will have a personal Wiki page.
+  * Customizing and labeling issues are assigned.
+## Actions
+  | Person | Action | Deadline |
