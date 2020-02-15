@@ -1,17 +1,16 @@
 ![](https://github.com/sarismet/personal-html-website/blob/master/project-ibabe/personal/0.png)
 <br>big games easy than the other games</br>
 <br>I don't want to see the back I want to see the front.</br>
-{| class="wikitable"
-!colspan="6"|Shopping List
+{| class="wikitable" style="text-align: center; color: green;"
+|Orange
+|Apple
+|12,333.00
 |-
-|rowspan="2"|Bread & Butter
+|Bread
 |Pie
-|Buns
-|Danish
-|colspan="2"|Croissant
+|500.00
 |-
-|Cheese
-|colspan="2"|Ice cream
 |Butter
-|Yogurt
+|Ice cream
+|1.00
 |}
