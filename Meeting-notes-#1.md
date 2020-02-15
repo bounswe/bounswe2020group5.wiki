@@ -1,4 +1,4 @@
 ## Meeting Details 
-  *Location:
+  * Location:
 
  
