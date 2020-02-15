@@ -14,7 +14,7 @@
 * Egemen Kaplan
 
 ## Communication Plan
-{| class="wikitable"
+{|
 |-
 ! Header 1
 ! Header 2
