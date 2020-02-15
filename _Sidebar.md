@@ -5,7 +5,7 @@
 * **Muhammed Halas**
 * **[Emre Hoşer](https://github.com/bounswe/bounswe2020group5/wiki/Emre-Hoser)**
 * **[İsmet Sarı](https://github.com/bounswe/bounswe2020group5/wiki/sarismet)**
-* **Volkan Bulca**
+* **[Volkan Bulca](https://github.com/bounswe/bounswe2020group5/wiki/Volkan-Bulca)**
 * **Mısra Yavuz**
 * **Yaşar Selçuk Çalışkan**
 * **Zeynep Çayırçimen**
