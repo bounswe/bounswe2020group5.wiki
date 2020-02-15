@@ -1,1 +1,0 @@
-## Sertay's Page
