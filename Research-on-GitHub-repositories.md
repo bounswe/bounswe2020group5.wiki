@@ -1,7 +1,3 @@
-## What is GitHub?
-GitHub is a tool that every person in software development industry must be aware of its properties like repository hosting service for Git that also has a web-based graphical interface. GitHub can be divided into Git and Hub. The “Git” is a kind of a control system like a tool which provides the users with keeping the history of the revisions of their code. The “Hub” is the community of people who participate in reviewing, improving, and deriving new ideas to make the uploaded code better.
-
-
 We explored Github to discover useful repositories with good software engineering practices. Here are some notable repositories that we found:
 
 ## [Swift](https://github.com/raywenderlich/swift-algorithm-club)
@@ -16,3 +12,12 @@ By : [_Emre Hoser_](https://github.com/emrehoser)
 * It is a very good template to create a README page for beginner in .md format writer.
 
 _By : [Emre Hoser](https://github.com/emrehoser)_
+
+## [Vasu7052](https://github.com/Vasu7052/Data-Structures-And-Algorithms)
+Vasu7052 is place for those who started learning programming in java. It has many kinds of sorting and data-structure algorithm.
+* It has perfectly organized README.md file so that you can see whether or not there is the algorithm you are searching.
+* I personally used it so I vouch for it.
+_-Ismet Sarı_
+
+
+
