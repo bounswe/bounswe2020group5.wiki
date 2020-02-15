@@ -16,12 +16,12 @@
 ## Communication Plan
 | Audience  | Purpose | Time  | Place | Delivery Method  | Communicator |
 | ------------- | ------------- |------------- | ------------- |------------- | ------------- |
-| All team members  | Discussion about instant issues  |Always | Online  |Slack, WhatsApp, GitHub, Doodle  | None |
+| All team members  | Discussion about instant issues  |Anytime | Online  |Slack, WhatsApp, GitHub, Doodle  | None |
+| All team members  | Progress update  |Anytime | Online  |Slack, WhatsApp, GitHub, Trello  | None |
 | All team members  | Evaluation and weekly plan  |Every Tuesday 13.00 - 14.00  | BM Building  |Face-to-face  | Kayacan Vesek |
 | Available team members  | In case Tuesday meeting is cancelled |Every Wednesday 13.00 - 15.00 | BM Building  |Face-to-face  | Kayacan Vesek |
-| Available team members  | Performing the planned job together |Every Thursday 12.00 - 14.00 | BM Building  |Face-to-face  | Kayacan Vesek |
-
-
+| Available team members  | Performing the weekly tasks together if needed |Anytime | BM Building  |Face-to-face  | Kayacan Vesek |
+| All team members  | Deadline of weekly tasks |Every Monday 23.59 strict | Online | GitHub(Issues)  | None |
 
 ## Meeting Notes
 * Meeting #1 (13.02.2020)
