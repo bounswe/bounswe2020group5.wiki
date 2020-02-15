@@ -1,6 +1,6 @@
 # Welcome to CmpE 352 - Group 5 Wiki!
 
-## Our Group Members
+## Group Members
 * Kayacan Vesek (Communicator)
 * Sertay Akpınar
 * Muhammed Halas
