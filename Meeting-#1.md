@@ -36,6 +36,7 @@
   | Mısra Yavuz | Creating Trello account | 17 February 23.59 |
   | Muhammed Halas | Opening a Doodle to decide the meeting time | 17 February 23.59 |
   | Emre Hoşer | Creating Slack account for communication | 17 February 23.59 |
+  | Emre Hoşer | Adding labels | 17 February 23.59 |
   | Kayacan Vesek | Creating board on Trello and assigning tasks to group members | 17 February 23.59 |
   | Everybody | Creating personal Wiki page | 17 February 23.59 |
   | Everybody | Searching GitHub repositories | 17 February 23.59 |
