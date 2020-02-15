@@ -5,7 +5,7 @@
 * Sertay Akpınar
 * Muhammed Halas
 * [Emre Hoşer](https://github.com/bounswe/bounswe2020group5/wiki/Emre-Hoser)
-* İsmet Sarı
+* [İsmet Sarı](https://github.com/bounswe/bounswe2020group5/wiki/sarismet)
 * Volkan Bulca
 * Mısra Yavuz
 * Yaşar Selçuk Çalışkan
