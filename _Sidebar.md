@@ -1,5 +1,5 @@
 ## **[Group 5 Homepage](https://github.com/bounswe/bounswe2020group5/wiki)** 
-## **Group Members**
+## Group Members
 * **Kayacan Vesek (Communicator)**
 * **Sertay Akpınar**
 * **Muhammed Halas**
@@ -11,7 +11,7 @@
 * **Zeynep Çayırçimen**
 * **Umut Kocasarı**
 * **Egemen Kaplan**
-## **Communication Plan**
-## **Meeting Notes**
-## **Research**
+## Communication Plan
+## Meeting Notes
+## Research
 * [Favorite GitHub Repositories](https://github.com/bounswe/bounswe2020group5/wiki/Research-on-GitHub-repositories)
