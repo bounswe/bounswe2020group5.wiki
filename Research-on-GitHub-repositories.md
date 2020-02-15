@@ -20,6 +20,6 @@ Vasu7052 is place for those who started learning programming in java. It has man
 
 By : [_İsmet Sarı_](https://github.com/sarismet)
 
-##[IBM/MAX-Breast-Cancer-Mitosis-Detector](https://github.com/IBM/MAX-Breast-Cancer-Mitosis-Detector)
+## [IBM/MAX-Breast-Cancer-Mitosis-Detector](https://github.com/IBM/MAX-Breast-Cancer-Mitosis-Detector)
 
 
