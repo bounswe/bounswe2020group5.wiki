@@ -31,8 +31,8 @@
   | Person | Action | Deadline |
   | --- | --- | --- |
   | M. Zeynep Çayırçimen | Taking meeting notes | 17 February 23.59 |
-  | Volkan Bulca | Taking lecture notes | 17 February 23.59 |
-  | İsmet Sarı | Communication plan for README and home page | 17 February 23.59 |
+  | Volkan Bulca | Taking lecture notes and creating a wiki home page | 17 February 23.59 |
+  | İsmet Sarı | Customazing README.md file and creating a communication plan | 17 February 23.59 |
   | Mısra Yavuz | Creating Trello account | 17 February 23.59 |
   | Muhammed Halas | Opening a Doodle to decide the meeting time | 17 February 23.59 |
   | Emre Hoşer | Creating Slack account for communication | 17 February 23.59 |
