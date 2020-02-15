@@ -24,5 +24,5 @@
 | All team members  | Deadline of weekly tasks |Every Monday 23.59 strict | Online | GitHub  | None |
 
 ## Meeting Notes
-* Meeting #1 (13.02.2020)
+* [Meeting #1 (13.02.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-%231)
 
