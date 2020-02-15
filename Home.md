@@ -4,7 +4,7 @@
 * Kayacan Vesek (Communicator)
 * Sertay Akpınar
 * Muhammed Halas
-* Emre Hoşer
+* [Emre Hoşer](https://github.com/bounswe/bounswe2020group5/wiki/Emre-Hoser)
 * İsmet Sarı
 * Volkan Bulca
 * Mısra Yavuz
