@@ -15,18 +15,25 @@
 
 ## Communication Plan
 {|
+! style="text-align:left;"| Item
+! Amount
+! Cost
 |-
-! Header 1
-! Header 2
-! Header 3
+|Orange
+|10
+|7.00
 |-
-| row 1 cell 1
-| row 1 cell 2
-| row 1 cell 3
+|Bread
+|4
+|3.00
 |-
-| row 2 cell 1
-| row 2 cell 2
-| row 2 cell 3
+|Butter
+|1
+|5.00
+|-
+!Total
+|
+|15.00
 |}
 ## Meeting Notes
 * Meeting #1 (13.02.2020)
