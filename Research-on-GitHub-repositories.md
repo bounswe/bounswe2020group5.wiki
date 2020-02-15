@@ -4,6 +4,7 @@ We explored Github to discover useful repositories with good software engineerin
 
 * Here you'll find implementations of popular algorithms and data structures in everyone's favorite new language Swift, with detailed explanations of how they work.
 * It is very clear to explain the structures in Swift and how you can implement them in your code.
+
 By : [_Emre Hoser_](https://github.com/emrehoser)
 
 ## [Markdown](https://github.com/tchapi/markdown-cheatsheet)
