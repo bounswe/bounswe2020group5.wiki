@@ -1,4 +1,4 @@
-# Welcome to CmpE 352 - Group 5 HOME PAGE
+# Welcome to CmpE 352 - Group 5 Wiki!
 
 ## Our Group Members
 * Kayacan Vesek (Communicator)
