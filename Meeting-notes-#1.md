@@ -26,3 +26,4 @@
   * Customizing and labeling issues are assigned.
 ## Actions
   | Person | Action | Deadline |
+  | --- | --- | --- |
