@@ -1,4 +1,4 @@
-<div class="sa">
+
     <a href="url"><img
             src="https://github.com/sarismet/personal-html-website/blob/master/project-ibabe/family/ismet.jpg"
             height="225" width="185"></a>
@@ -9,7 +9,7 @@
         interest in Cloud Computing.</p>
 
 
-</div>
+
 
 ## Skills
 * Python
