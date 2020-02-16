@@ -1,9 +1,6 @@
-    <a href="url"><img src="https://github.com/sarismet/personal-html-website/blob/master/project-ibabe/family/ismet.jpg"
-            height="225" width="225"></a>
 
-    ## About Me
-    My name is İsmet Sarı and I am an undergraduate computer engineering student at Boğaziçi University. I have an
-    interest in Cloud Computing.
+## About Me
+My name is İsmet Sarı and I am an undergraduate computer engineering student at Boğaziçi University. I have an interest in Cloud Computing.
 
 
 ## Skills
