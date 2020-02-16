@@ -1,11 +1,13 @@
 <div class="sa">
     <a href="url"><img
             src="https://github.com/sarismet/personal-html-website/blob/master/project-ibabe/family/ismet.jpg"
-            align="left" height="225" width="185"></a>
+            height="225" width="185"></a>
 
-    ## About Me
-    My name is İsmet Sarı and I am an undergraduate computer engineering student at Boğaziçi University. I have an
-    interest in Cloud Computing.
+    <h3 style="text-align:left;">About Me</h3>
+    <p style="text-align:center;">My name is İsmet Sarı and I am an undergraduate computer engineering student at
+        Boğaziçi University. I have an
+        interest in Cloud Computing.</p>
+
 
 </div>
 
