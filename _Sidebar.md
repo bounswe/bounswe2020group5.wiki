@@ -11,7 +11,7 @@
 * **[M. Zeynep Çayırçimen](https://github.com/bounswe/bounswe2020group5/wiki/M.-Zeynep-%C3%87ay%C4%B1r%C3%A7imen)**
 * **Umut Kocasarı**
 * **Egemen Kaplan**
-###### Communication Plan
+#### Communication Plan
 [Our Communication Plan](https://github.com/bounswe/bounswe2020group5/wiki/Communication-Plan)
 ## Meeting Notes
 * [Meeting #1 (13.02.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-%231) 
