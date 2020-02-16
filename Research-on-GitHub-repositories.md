@@ -11,7 +11,7 @@ By : [_Emre Hoser_](https://github.com/emrehoser)
 
 * It is a very good template to create a README page for beginner in .md format writer.
 
-_By : [Emre Hoser](https://github.com/emrehoser)_
+By : [_Emre Hoser_](https://github.com/emrehoser)
 
 ## [Vasu7052](https://github.com/Vasu7052/Data-Structures-And-Algorithms)
 Vasu7052 is place for those who started learning programming in java. It has many kinds of sorting and data-structure algorithm.
@@ -33,5 +33,15 @@ By: [_M. Zeynep Çayırçimen_](https://github.com/findikbey)
 * It includes books, podcasts, websites, developer tools and many more.
 * A solid starting point when learning to code in a new language.
 
-By : [Muhammed Halas](https://github.com/thehalas)
+By : [_Muhammed Halas_](https://github.com/thehalas)
+
+## [The Algorithms/Python](https://github.com/TheAlgorithms/Python)
+
+* This is a repository where you can find most of the algorithms ever implemented in Python.
+* Very detailed coding is done for graphs, sorting, machine learning, blockchain etc.
+* The classification is very detailed in the code segment so that an algorithm can be found easily.
+* There is a nice directory given in the README.md file to look for the codes for algorithms.
+* I find it useful for people who wants to start Python, or improve their algorithm knowledge.
+
+By : [_Volkan Bulca_](https://github.com/volkanbulca)
 
