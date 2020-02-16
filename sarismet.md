@@ -1,4 +1,4 @@
-![](https://github.com/sarismet/personal-html-website/blob/master/project-ibabe/family/ismet.jpg)
+![](https://github.com/sarismet/personal-html-website/blob/master/project-ibabe/family/resized_ismet.jpg)
 
 ## About Me
 My name is İsmet Sarı and I am an undergraduate computer engineering student at Boğaziçi University. I have an interest in Cloud Computing.
