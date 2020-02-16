@@ -1,6 +1,4 @@
-![](https://github.com/sarismet/personal-html-website/blob/master/project-ibabe/family/resized_ismet.jpg)
-<br></br>
-<a href="url"><img src="https://github.com/sarismet/personal-html-website/blob/master/project-ibabe/family/ismet.jpg" align="left" height="48" width="48" ></a>
+<a href="url"><img src="https://github.com/sarismet/personal-html-website/blob/master/project-ibabe/family/ismet.jpg" align="left" height="85" width="85" ></a>
 
 ## About Me
 My name is İsmet Sarı and I am an undergraduate computer engineering student at Boğaziçi University. I have an interest in Cloud Computing.
