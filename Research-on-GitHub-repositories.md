@@ -27,3 +27,11 @@ It is a machine learning project that detects whether breast cancer tumor cells 
 
 By: [_M. Zeynep Çayırçimen_](https://github.com/findikbey)
 
+## [free-programming-books](https://github.com/EbookFoundation/free-programming-books)
+
+* A well organized list of free resources collected from many parts of the world. 
+* It includes books, podcasts, websites, developer tools and many more.
+* A solid starting point when learning to code in a new language.
+
+By : [Muhammed Halas](https://github.com/thehalas)
+
