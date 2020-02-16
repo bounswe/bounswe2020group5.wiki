@@ -14,7 +14,7 @@
 * Egemen Kaplan
 
 ## Communication Plan
-[Here]'s our communication plan (https://github.com/bounswe/bounswe2020group5/wiki/Communication-Plan)
+[Here](https://github.com/bounswe/bounswe2020group5/wiki/Communication-Plan)'s our communication plan 
 
 ## Meeting Notes
 * [Meeting #1 (13.02.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-%231)
