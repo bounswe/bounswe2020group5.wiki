@@ -47,7 +47,7 @@ By : [_Volkan Bulca_](https://github.com/volkanbulca)
 
 ## [Project Based Learning](https://github.com/tuvtran/project-based-learning)
 
-* A list of links to tutorials for popular projects written in different programming languages. 
+* A list of links to tutorials for popular projects implemented in different programming languages. 
 * There are plenty of resources and categorization is done clearly according to languages and topics.
 * I think it is helpful both for the need of guidance for specific projects or a search for a new one to build.
 
