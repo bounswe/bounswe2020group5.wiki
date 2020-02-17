@@ -1,7 +1,7 @@
 # Welcome to CmpE 352 - Group 5 Wiki!
 
 ## Group Members
-* Kayacan Vesek (Communicator)
+* [Kayacan Vesek (Communicator)](https://github.com/bounswe/bounswe2020group5/wiki/Kayacan-Vesek) 
 * Sertay Akpınar
 * [Muhammed Halas](https://github.com/bounswe/bounswe2020group5/wiki/Muhammed-Halas)
 * [Emre Hoşer](https://github.com/bounswe/bounswe2020group5/wiki/Emre-Hoser)
