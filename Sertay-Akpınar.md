@@ -1,1 +1,1 @@
-This is personal wiki-page of Sertay Akpınar
+This is personal wiki-page of Sertay Akpınar.
