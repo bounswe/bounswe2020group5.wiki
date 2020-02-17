@@ -70,7 +70,8 @@ By: [_Yaşar Selçuk Çalışkan_](https://github.com/yscaliskan)
 
 
 ## [Keras Gan](https://github.com/eriklindernoren/Keras-GAN)
-Keras is an open-source neural-network library written in Python. It is capable of running on top of TensorFlow, Microsoft Cognitive Toolkit, R, Theano, or PlaidML. Designed to enable fast experimentation with deep neural networks, it focuses on being user-friendly, modular, and extensible.
+
+Collection of Keras implementations of Generative Adversarial Networks (GANs) suggested in research papers. These models are in some cases simplified versions of the ones ultimately described in the papers, but It has chosen to focus on getting the core ideas covered instead of getting every layer configuration right. 
 
 Generative Adversarial Networks (GANs) are a powerful class of neural networks that are used for unsupervised learning. GANs are basically made up of a system of two competing neural network models which compete with each other and are able to analyze, capture and copy the variations within a dataset.
 
