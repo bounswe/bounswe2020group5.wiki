@@ -1,0 +1,1 @@
+This is personal wiki-page of Sertay Akpınar
