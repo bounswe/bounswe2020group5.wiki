@@ -1,1 +1,0 @@
-This is wiki page of Yaşar Selçuk Çalışkan.
