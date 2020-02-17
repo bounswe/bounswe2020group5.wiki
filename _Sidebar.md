@@ -1,7 +1,7 @@
 ## **[Group 5 Homepage](https://github.com/bounswe/bounswe2020group5/wiki)** 
 ## Group Members
 * **Kayacan Vesek (Communicator)**
-* **Sertay Akpınar**
+* **[Sertay Akpınar](https://github.com/bounswe/bounswe2020group5/wiki/Sertay-Akp%C4%B1nar)**
 * **[Muhammed Halas](https://github.com/bounswe/bounswe2020group5/wiki/Muhammed-Halas)**
 * **[Emre Hoşer](https://github.com/bounswe/bounswe2020group5/wiki/Emre-Hoser)**
 * **[İsmet Sarı](https://github.com/bounswe/bounswe2020group5/wiki/sarismet)**
