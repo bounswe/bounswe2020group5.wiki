@@ -67,3 +67,14 @@ A curated list of awesome ARKit projects and resources.
 * I think this is a really good list of ARKit resources for Swift that you can use freely for your own side projects. There are many good and fun examples to try!
 
 By: [_Yaşar Selçuk Çalışkan_](https://github.com/yscaliskan)
+
+
+## [Keras Gan](https://github.com/eriklindernoren/Keras-GAN)
+Keras is an open-source neural-network library written in Python. It is capable of running on top of TensorFlow, Microsoft Cognitive Toolkit, R, Theano, or PlaidML. Designed to enable fast experimentation with deep neural networks, it focuses on being user-friendly, modular, and extensible.
+
+Generative Adversarial Networks (GANs) are a powerful class of neural networks that are used for unsupervised learning. GANs are basically made up of a system of two competing neural network models which compete with each other and are able to analyze, capture and copy the variations within a dataset.
+
+* Keras makes it possible to develop deep learning models for Gan tasks without writing any code.
+* Besides its simplicity, its modular design gives you the ability to change or extend any built-in behavior.
+
+By: [_Kayacan Vesek_](https://github.com/kayacanv)
