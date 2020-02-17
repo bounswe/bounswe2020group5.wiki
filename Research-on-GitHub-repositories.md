@@ -52,3 +52,11 @@ By : [_Volkan Bulca_](https://github.com/volkanbulca)
 * I think it is helpful both for the need of guidance for specific projects or a search for a new one to build.
 
 By : [_Mısra Yavuz_](https://github.com/misraya)
+
+## [Face Recognition](https://github.com/ageitgey/face_recognition)
+It is a machine learning project that recognizes and manipulates faces from Python or from the command line with the world's simplest face recognition library.
+
+* I think that face recognition is one of most interesting ways of using machine learning. Since world has started using machine learning in a wide range of fields, we'd better start learning it.
+* This is a very comprehensive project about face recognition and I believe that you will have knowledge about something that most people didn't know.
+
+By: [_Sertay Akpınar_](https://github.com/sertayy)
