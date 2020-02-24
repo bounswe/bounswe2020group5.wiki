@@ -15,4 +15,5 @@
 15. After which stage, orders cannot be canceled?
 16. What is the expected maximum number of users to be served at the same time?
 17. What is the desirable response time?
+18. Can the user make comments or ratings without buying the product?
 
