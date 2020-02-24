@@ -144,6 +144,7 @@
 
 <details>
 <summary> <strong>2.3. Deployment </strong> </summary>
+
 <br>
 * **1.1.1. Deployment on a Server**
   * **1.1.1.1.** The system shall be deployed on Amazon EC2 server 
@@ -157,6 +158,7 @@
 <br>
 <details>
 <summary> <strong>2.4. Availability </strong> </summary>
+
 <br>
 * **2.4.1 Web Access**
   * **2.4.1.1** Chrome browser that supports all versions since 2011.
@@ -171,6 +173,7 @@
 <br>
 <details>
 <summary> <strong>2.5. Accessibility </strong> </summary>
+
 <br>
 * **2.5.1** The system must maintain itself every Monday between 3.00 am and 3.05 am regularly.
 * **2.5.2** If there is an ongoing maintenance and a user enter the website then the system redirect the user to a constructed youtube music list the user has interest by using cookies of the user until the system is ready.
