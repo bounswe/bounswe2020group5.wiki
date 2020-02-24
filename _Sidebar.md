@@ -13,6 +13,8 @@
 * **Egemen Kaplan**
 ## Communication Plan
 * Our plan is [here](https://github.com/bounswe/bounswe2020group5/wiki/Communication-Plan)
+## Project
+* [Requirements](https://github.com/bounswe/bounswe2020group5/wiki/Communication-Plan/Requirements)
 ## Meeting Notes
 * [Meeting #1 (13.02.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-%231) 
 ## Research
