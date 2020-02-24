@@ -158,10 +158,10 @@
 <br>
 <details>
 <summary> <strong>2.4. Availability and Accessibility </strong> </summary>
-* **2.4.1 Availability**
-  * **2.4.1.1 Web Access**
+* **2.4.1. Availability**
+  * **2.4.1.1. Web Access**
   * **2.4.1.2. Mobile Access**
-* **2.4.2 Accessibility**
+* **2.4.2. Accessibility**
 
 
 
