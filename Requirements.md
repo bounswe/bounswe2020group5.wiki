@@ -99,13 +99,13 @@
 <summary> <strong>1.5. Searching/Listing </strong> </summary>
 
 * **1.5.1. Search Bar**
-  * **1.5.1.1.** xxxx
+  * **1.5.1.1.** Users should be able to search for both product pages and vendor profiles using the search bar. Search results should also include semantic results, similar vendors and similar products.
 
 * **1.5.2. Filter**
-  * **1.5.2.1.** xxxx
+  * **1.5.2.1.** Users should be able to filter products based on brand, vendor, price range, rating, and discount rate.
 
 * **1.5.3. Sorting**
-  * **1.5.3.1.** xxxx
+  * **1.5.3.1.** Users should be able to sort products based on bestsellers, newest arrivals, price, number of customer reviews, rating, and number of comments.
 
 
 </details>
