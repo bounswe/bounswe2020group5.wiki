@@ -37,21 +37,27 @@
 <summary> <strong>1.2. User Interactions</strong> </summary>
 
 * **1.2.1. Rating The Product**
-  * **1.2.1.1.** xxxx
-  * **1.2.1.2.** xxxx
-
+  * **1.2.1.1.** Users should be able to rate the products.
 
 * **1.2.2. Commenting on Products**
-  * **1.2.2.1.** xxxx
-  * **1.2.2.2.** Users shall be able to comment xxxx
+  * **1.2.2.1.** Users should be able to comment on the products.
 
 * **1.2.3. Search**
-  * **1.2.3.1.** xxxx
-  * **1.2.3.2.** Users shall be able to comment xxxx
+  * **1.2.3.1.** Users should be able to search for products and vendors. See 1.5 for more info.
 
 * **1.2.4. Communication**
-  * **1.2.4.1.** xxxx
-  * **1.2.4.2.** Users shall be able to comment xxxx
+  * **1.2.4.1.** Users should be able to communicate with vendors through direct messaging.
+
+* **1.2.5. Carts**
+  * **1.2.5.1.** Users should be able to add products to their cart.
+
+* **1.2.6. Lists**
+  * **1.2.6.1.** Customers should be able to create, name, delete, private lists.
+  * **1.2.6.2.** They should be able to add/delete products to/from the lists.
+
+* **1.2.7. Orders**
+  * **1.2.7.1.** Customers should be able to make and cancel orders, and follow their orders. See 1.3 and 1.4 for more info.
+  
 
 
 
