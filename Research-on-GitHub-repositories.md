@@ -4,6 +4,10 @@ We explored Github to discover useful repositories with good software engineerin
 
 * It simplifies and abstracts very well, and though it doesn’t contain everything AFNetworking can do, it’s a promising start to HTTP networking in swift.
 * Alamofire is often compared to AFNetworking, the Objective-C equivalent framework for networking. At the time, networking was a lot harder without the URLsession API which only exists since iOS 7. Therefore, it was way more obvious to chose for a framework like AFNetworking to make your life a bit easier.
+* Using a framework such as Alamofire can and will greatly reduce boilerplate code in your project. Like already mentioned, it's incredibly easy to use and makes everything look a lot cleaner.
+* third party framework may stop being supported
+* your requirements can change within the time and framework can stop being sufficient
+* there is a possibility of security issues (very similar framework - AFNetworking had some vulnerabilities.)
 
 By : [_Emre Hoser_](https://github.com/emrehoser)
 
