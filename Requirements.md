@@ -169,6 +169,8 @@
   * **2.4.2.1** The system shall be compatible with Android 5.1 or higher version.
 
 </details>
+<br>
+<details>
 <summary> <strong>2.5. Accessibility </strong> </summary>
 
 * **2.5.1 The system must maintain itself every Monday between 3.00 am and 3.05 am regularly.**
@@ -176,7 +178,7 @@
 
 </details>
 
-
+<br>
 
 </ul>
 
