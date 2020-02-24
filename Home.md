@@ -18,6 +18,7 @@ You can find our communication plan [here](https://github.com/bounswe/bounswe202
 
 ## Project
 [Project Requirements](https://github.com/bounswe/bounswe2020group5/wiki/requirements)
+[Questions to Customers](https://github.com/bounswe/bounswe2020group5/wiki/Project-Questions)
 
 ## Meeting Notes
 * [Meeting #1 (13.02.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-%231)
