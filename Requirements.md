@@ -159,18 +159,18 @@
 <details>
 <summary> <strong>2.4. Availability and Accessibility </strong> </summary>
 * **2.4.1 Availability**
- * **2.4.1.1 Web Access**
+  * **2.4.1.1 Web Access**
     * **2.4.1.1.1 Chrome browser that supports all versions since 2011.**
     * **2.4.1.1.2 Firefox browser that supports latest version.**
     * **2.4.1.1.3 Safari browser that supports all versions since 2014.**
     * **2.4.1.1.4 Opera browser that supports all versions since 2016.**
 
- * **2.4.1.2. Mobile Access**
+  * **2.4.1.2. Mobile Access**
    * **2.4.2.1** The system shall be compatible with Android 5.1 or higher version.
  
 * **2.4.2 Accessibility**
-   * **2.4.2.1 The system must maintain itself every Monday between 3.00 am and 3.05 am regularly.**
-   * **2.4.2.2 If there is an ongoing maintenance and a user enter the website then the system redirect the user to a constructed youtube music list the user has interest by using cookies of the user until the system is ready.**
+  * **2.4.2.1 The system must maintain itself every Monday between 3.00 am and 3.05 am regularly.**
+  * **2.4.2.2 If there is an ongoing maintenance and a user enter the website then the system redirect the user to a constructed youtube music list the user has interest by using cookies of the user until the system is ready.**
 
 
 
