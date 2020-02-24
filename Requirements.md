@@ -1,0 +1,200 @@
+## 1. Functional Requirements
+
+<ul>
+
+<details>
+<summary> <strong>1.1. User Basics </strong> </summary>
+
+* **1.1.1. Sign Up**
+  * **1.1.1.1.** xxxx
+  * **1.1.1.2.** xxxx
+  * **1.1.1.3.** xxxx
+
+* **1.1.2. Sign In**
+  * **1.1.2.1.** xxxx
+  * **1.1.2.2.** xxxx
+  * **1.1.2.3.** xxxxx
+
+* **1.1.3. Profile**
+  * **1.1.3.1.** xxxx
+  * **1.1.3.2.** xxxx
+  * **1.1.3.3.** xxxx
+  * **1.1.3.4.** xxxx
+  * **1.1.3.5.** xxxx
+
+* **1.1.3. User Types**
+  * **1.1.3.1.** xxxx
+  * **1.1.3.2.** xxxx
+  * **1.1.3.3.** xxxx
+  * **1.1.3.4.** xxxx
+  * **1.1.3.5.** xxxx
+
+
+</details>
+<br>
+
+<details>
+<summary> <strong>1.2. User Interactions</strong> </summary>
+
+* **1.2.1. Rating The Product**
+  * **1.2.1.1.** xxxx
+  * **1.2.1.2.** xxxx
+
+
+* **1.2.2. Commenting on Products**
+  * **1.2.2.1.** xxxx
+  * **1.2.2.2.** Users shall be able to comment xxxx
+
+* **1.2.2. Search**
+  * **1.2.2.1.** xxxx
+  * **1.2.2.2.** Users shall be able to comment xxxx
+
+* **1.2.2. Communication**
+  * **1.2.2.1.** xxxx
+  * **1.2.2.2.** Users shall be able to comment xxxx
+
+
+
+</details>
+<br>
+
+<details>
+<summary> <strong>1.3. Vendor Specific Interactions </strong> </summary>
+
+* **1.3.1. Adding New Product**
+  * **1.3.1.1.** xxxx
+
+* **1.3.1. Product Sold by Different Vendors**
+  * **1.3.1.1.** xxxx
+
+* **1.3.1. Orders**
+  * **1.3.1.1.** xxxx
+
+
+</details>
+
+<br>
+
+<details>
+<summary> <strong>1.3. Customers Specific Interactions </strong> </summary>
+
+* **1.3.1. Customers' Lists**
+  * **1.3.1.1.** xxxx
+
+* **1.3.1. Orders**
+  * **1.3.1.1.** xxxx
+
+* **1.3.1. Notifications**
+  * **1.3.1.1.** xxxx
+
+* **1.5.1. Recommendation System**
+  * **1.5.1.1.** xxxx
+ 
+
+</details>
+
+
+<br>
+
+<details>
+<summary> <strong>1.5. Searching/Listing </strong> </summary>
+
+* **1.5.1. Search Bar**
+  * **1.5.1.1.** xxxx
+
+* **1.5.1. Filter**
+  * **1.5.1.1.** xxxx
+
+* **1.5.1. Sorting**
+  * **1.5.1.1.** xxxx
+
+
+</details>
+
+
+</ul>
+
+
+## 2. System Requirements
+
+<ul>
+<details>
+<summary> <strong>2.1. Security </strong> </summary>
+
+* **1.1.1. Sign Up**
+  * **1.1.1.1.** xxxx
+  * **1.1.1.2.** xxxx
+   **1.1.1.3.** xxxx
+
+
+</details>
+<br>
+
+
+<details>
+<summary> <strong>2.2. Performance </strong> </summary>
+
+* **1.1.1. Sign Up**
+  * **1.1.1.1.** xxxx
+  * **1.1.1.2.** xxxx
+   **1.1.1.3.** xxxx
+
+
+</details>
+<br>
+
+<details>
+<summary> <strong>2.3. Deployment </strong> </summary>
+
+* **1.1.1. Deployment on a Server**
+  * **1.1.1.1.** xxxx
+
+* **1.1.1. Docker**
+  * **1.1.1.1.** xxxx
+
+
+
+</details>
+
+<br>
+<details>
+<summary> <strong>2.4. Availability and Accessibility </strong> </summary>
+
+* **1.1.1. Web Access**
+  * **1.1.1.1.** xxxx
+
+* **1.1.1. Mobile Access**
+  * **1.1.1.1.** xxxx
+
+
+
+</details>
+
+
+</ul>
+
+
+## 3. Protocols and Annotations
+
+<ul>
+<details>
+<summary> <strong>3.1. W3C </strong> </summary>
+
+* **1.1.1. Sign Up**
+
+
+</details>
+<br>
+
+
+<details>
+<summary> <strong>3.2. Ethical Issues </strong> </summary>
+
+* **1.1.1. Sign Up**
+
+
+</details>
+<br>
+
+
+</ul>
