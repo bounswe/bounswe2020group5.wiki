@@ -145,6 +145,7 @@
 <details>
 <summary> <strong>2.3. Deployment </strong> </summary>
 
+
 * **1.1.1. Deployment on a Server**
   * **1.1.1.1.** The system shall be deployed on Amazon EC2 server 
 * **1.1.1. Docker**
@@ -157,6 +158,7 @@
 <br>
 <details>
 <summary> <strong>2.4. Availability </strong> </summary>
+
 
 * **2.4.1 Web Access**
   * **2.4.1.1** Chrome browser that supports all versions since 2011.
