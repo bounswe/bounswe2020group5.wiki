@@ -158,6 +158,7 @@
 <br>
 <details>
 <summary> <strong>2.4. Availability and Accessibility </strong> </summary>
+
 * **2.4.1. Web Access**
   * **2.4.1.1** The system shall be compatible with Android 5.1 or higher version.
 
