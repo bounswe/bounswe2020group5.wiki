@@ -158,11 +158,8 @@
 <br>
 <details>
 <summary> <strong>2.4. Availability and Accessibility </strong> </summary>
-* **2.4.1 Web Access**
-  * **2.4.1.1** Chrome browser that supports all versions since 2011.
-  * **2.4.1.2** Firefox browser that supports latest version.
-  * **2.4.1.3** Safari browser that supports all versions since 2014.
-  * **2.4.1.4** Opera browser that supports all versions since 2016.
+* **2.4.1. Web Access**
+  * **2.4.1.1** The system shall be compatible with Android 5.1 or higher version.
 
 
 </details>
