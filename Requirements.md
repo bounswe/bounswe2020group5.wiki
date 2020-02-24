@@ -21,7 +21,7 @@
   * **1.1.3.3.** Public profiles shall be visible to all users and guests.
   * **1.1.3.4.** If a user profile is private, then the profile shall only be visible to its followers.
   * **1.1.3.5.** Vendor's profile shall contains seller rating, type of products they sell, products' prices and contact info.
- * **1.1.3.5.** Customer's profile shall contains previous orders, assessments about the sellers and products, address and user info, discount coupons and saved credit cards.
+  * **1.1.3.5.** Customer's profile shall contains previous orders, assessments about the sellers and products, address and user info, discount coupons and saved credit cards.
   
 * **1.1.3. User Types**
   * **1.1.3.1.** Guest: A user who is using the platform but has not signed up yet.
