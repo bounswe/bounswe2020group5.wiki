@@ -31,8 +31,8 @@
 ## Actions
   | Person | Action | Deadline |
   | --- | --- | --- |
-  | M. Zeynep Çayırçimen | Taking meeting notes | 19 February 23.59 |
-  | Kayacan Vesek | Prepare the draft of the Requirements Page on Wiki and Create Issues for each team member according to their responsible section | 22 February 23.59 |
+  | M. Zeynep Çayırçimen | Taking meeting notes | 24 February 23.59 |
+  | Kayacan Vesek | Prepare the draft of the Requirements Page on Wiki and Create Issues for each team member according to their responsible section | 24 February 23.59 |
   | Ismet Sari | Prepare the Deployment / Availability Requirements | 24 February 23.59 |
   | Volkan Bulca | Prepare the Security Requirements | 24 February 23.59 | 
   | Mısra Yavuz | Prepare the Performance Requirements | 24 February 23.59 |
