@@ -6,29 +6,28 @@
 <summary> <strong>1.1. User Basics </strong> </summary>
 
 * **1.1.1. Sign Up**
-  * **1.1.1.1.** Guests shall be able to sign up by providing their name, surname, e-mail address, location and choosing a password.
-  * **1.1.1.2.** xxxx
-  * **1.1.1.3.** xxxx
+  * **1.1.1.1.** Guests shall be able to sign up as a customer by providing their name, surname, e-mail address, location and choosing a password and a user name. Location information shall be given using Google Maps.
+  * **1.1.1.2.** Guests shall be able to sign up with their Google or Facebook account.
+  * **1.1.1.3.** If the guests wants to sign up as vendor, they shall provide their phone number, tax identification number, commercial registry number, reference code(optional), type of the product to sell and IBAN of their bank account. 
+  * **1.1.1.4.** Vendors shall also provide their profile links at other e-commerce platforms or their own website links. (speeds up your application evaluation process, optional)
 
 * **1.1.2. Sign In**
-  * **1.1.2.1.** 
-  * **1.1.2.2.** xxxx
-  * **1.1.2.3.** xxxxx
+  * **1.1.2.1.** Users shall be able to sign in with their e-mail or user name and password.
+  * **1.1.2.2.** Users shall be able to sign in with their Google account or Facebook account.
 
 * **1.1.3. Profile**
-  * **1.1.3.1.** xxxx
-  * **1.1.3.2.** xxxx
-  * **1.1.3.3.** xxxx
-  * **1.1.3.4.** xxxx
-  * **1.1.3.5.** xxxx
-
+  * **1.1.3.1.** Each user shall have a profile page.
+  * **1.1.3.2.** Users shall be able to set their profile to be public or private.
+  * **1.1.3.3.** Public profiles shall be visible to all users and guests.
+  * **1.1.3.4.** If a user profile is private, then the profile shall only be visible to its followers.
+  * **1.1.3.5.** Vendor's profile shall contains seller rating, type of products they sell, products' prices and contact info.
+ * **1.1.3.5.** Customer's profile shall contains previous orders, assessments about the sellers and products, address and user info, discount coupons and saved credit cards.
+  
 * **1.1.3. User Types**
-  * **1.1.3.1.** xxxx
-  * **1.1.3.2.** xxxx
-  * **1.1.3.3.** xxxx
-  * **1.1.3.4.** xxxx
-  * **1.1.3.5.** xxxx
-
+  * **1.1.3.1.** Guest: A user who is using the platform but has not signed up yet.
+  * **1.1.3.2.** Customer: A user who is able to use all the functionality of the system other than selling products.
+  * **1.1.3.3.** Vendor: A user who is able to sell products on the platform, in addition to the features that customers have.
+  * **1.1.3.4.** Admin: An administrative user who is able to ban users and manage the whole system processes.
 
 </details>
 <br>
