@@ -168,9 +168,9 @@
  
 
 * **2.4.2. Mobile Access**
-  * **2.4.2.1.** The system shall be reachable from both Android and iOS applications
+  * **2.4.2.1.** The system shall has compatibility of Android OS
     * **2.4.1.1.1 Min API level for the application is 17(Android 4.2).**
-    * **2.4.1.1.2 Minimum ios version for ios application is ios 9.0.**
+
 
 
 
