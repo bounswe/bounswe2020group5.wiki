@@ -13,4 +13,6 @@
 13. In which stage of ordering should the payment is done?
 14. Which side will cover the shipping costs for shopping vendor or customers?
 15. After which stage, orders cannot be canceled?
+16. What is the expected maximum number of users to be served at the same time?
+17. What is the desirable response time?
 
