@@ -157,6 +157,7 @@
 <br>
 <details>
 <summary> <strong>2.4. Availability </strong> </summary>
+<br>
 
 * **2.4.1 Web Access**
   * **2.4.1.1** Chrome browser that supports all versions since 2011.
