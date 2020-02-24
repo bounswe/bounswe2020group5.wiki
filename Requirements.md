@@ -13,7 +13,8 @@
 
 * **1.1.2. Sign In**
   * **1.1.2.1.** Users shall be able to sign in with their e-mail or user name and password.
-  * **1.1.2.2.** Users shall be able to sign in with their Google account or Facebook account.
+  * **1.1.2.2.** There shall be a "forgotten password" button in case the user forgets the password.
+  * **1.1.2.3.** Users shall be able to sign in with their Google account or Facebook account.
 
 * **1.1.3. Profile**
   * **1.1.3.1.** Each user shall have a profile page.
