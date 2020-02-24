@@ -18,4 +18,6 @@
 16. What is the expected maximum number of users to be served at the same time?
 17. What is the desirable response time?
 18. Can the user make comments or ratings without buying the product?
-
+19. Should user comments be published instantly or be moderated?
+20. Is there a limit on how many lists can a customer have?
+21. Can customers choose between different color/size options of the same product?
