@@ -162,6 +162,7 @@
 
 * **1.1.1. Web Access**
   * **1.1.1.1.** The system shall be reachable from these four web browsers below
+
                  * **1.1.1.1.1 Chrome browser that supports all versions since 2011.
                  * **1.1.1.1.2 Firefox browser that supports latest version.
                  * **1.1.1.1.3 Safari browser that supports all versions since 2014.
