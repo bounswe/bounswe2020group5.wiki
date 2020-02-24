@@ -6,12 +6,12 @@
 <summary> <strong>1.1. User Basics </strong> </summary>
 
 * **1.1.1. Sign Up**
-  * **1.1.1.1.** xxxx
+  * **1.1.1.1.** Guests shall be able to sign up by providing their name, surname, e-mail address, location and choosing a password.
   * **1.1.1.2.** xxxx
   * **1.1.1.3.** xxxx
 
 * **1.1.2. Sign In**
-  * **1.1.2.1.** xxxx
+  * **1.1.2.1.** 
   * **1.1.2.2.** xxxx
   * **1.1.2.3.** xxxxx
 
