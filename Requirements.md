@@ -45,13 +45,13 @@
   * **1.2.2.1.** xxxx
   * **1.2.2.2.** Users shall be able to comment xxxx
 
-* **1.2.2. Search**
-  * **1.2.2.1.** xxxx
-  * **1.2.2.2.** Users shall be able to comment xxxx
+* **1.2.3. Search**
+  * **1.2.3.1.** xxxx
+  * **1.2.3.2.** Users shall be able to comment xxxx
 
-* **1.2.2. Communication**
-  * **1.2.2.1.** xxxx
-  * **1.2.2.2.** Users shall be able to comment xxxx
+* **1.2.4. Communication**
+  * **1.2.4.1.** xxxx
+  * **1.2.4.2.** Users shall be able to comment xxxx
 
 
 
@@ -64,11 +64,11 @@
 * **1.3.1. Adding New Product**
   * **1.3.1.1.** xxxx
 
-* **1.3.1. Product Sold by Different Vendors**
-  * **1.3.1.1.** xxxx
+* **1.3.2. Product Sold by Different Vendors**
+  * **1.3.2.1.** xxxx
 
-* **1.3.1. Orders**
-  * **1.3.1.1.** xxxx
+* **1.3.3. Orders**
+  * **1.3.3.1.** xxxx
 
 
 </details>
@@ -76,19 +76,19 @@
 <br>
 
 <details>
-<summary> <strong>1.3. Customers Specific Interactions </strong> </summary>
+<summary> <strong>1.4. Customers Specific Interactions </strong> </summary>
 
-* **1.3.1. Customers' Lists**
-  * **1.3.1.1.** xxxx
+* **1.4.1. Customers' Lists**
+  * **1.4.1.1.** xxxx
 
-* **1.3.1. Orders**
-  * **1.3.1.1.** xxxx
+* **1.4.2. Orders**
+  * **1.4.2.1.** xxxx
 
-* **1.3.1. Notifications**
-  * **1.3.1.1.** xxxx
+* **1.4.3. Notifications**
+  * **1.4.3.1.** xxxx
 
-* **1.5.1. Recommendation System**
-  * **1.5.1.1.** xxxx
+* **1.4.4. Recommendation System**
+  * **1.4.4.1.** xxxx
  
 
 </details>
@@ -102,11 +102,11 @@
 * **1.5.1. Search Bar**
   * **1.5.1.1.** xxxx
 
-* **1.5.1. Filter**
-  * **1.5.1.1.** xxxx
+* **1.5.2. Filter**
+  * **1.5.2.1.** xxxx
 
-* **1.5.1. Sorting**
-  * **1.5.1.1.** xxxx
+* **1.5.3. Sorting**
+  * **1.5.3.1.** xxxx
 
 
 </details>
@@ -121,10 +121,10 @@
 <details>
 <summary> <strong>2.1. Security </strong> </summary>
 
-* **1.1.1. Sign Up**
-  * **1.1.1.1.** xxxx
-  * **1.1.1.2.** xxxx
-   **1.1.1.3.** xxxx
+* **2.1.1. Sign Up**
+  * **2.1.1.1.** xxxx
+  * **2.1.1.2.** xxxx
+  * **2.1.1.3.** xxxx
 
 
 </details>
@@ -146,10 +146,10 @@
 <summary> <strong>2.3. Deployment </strong> </summary>
 
 
-* **1.1.1. Deployment on a Server**
-  * **1.1.1.1.** The system shall be deployed on Amazon EC2 server 
-* **1.1.1. Docker**
-  * **1.1.1.1.** The system shall has docker technology to ease the development and deployment processes.
+* **2.3.1. Deployment on a Server**
+  * **2.3.1.1.** The system shall be deployed on Amazon EC2 server 
+* **2.3.2. Docker**
+  * **2.3.2.1.** The system shall has docker technology to ease the development and deployment processes.
 
 
 
@@ -166,7 +166,7 @@
   * **2.4.1.3** Safari browser that supports all versions since 2014.
   * **2.4.1.4** Opera browser that supports all versions since 2016.
 
-* **2.4.1.2. Mobile Access**
+* **2.4.2. Mobile Access**
   * **2.4.2.1** The system shall be compatible with Android 5.1 or higher version.
 
 </details>
@@ -191,7 +191,7 @@
 <details>
 <summary> <strong>3.1. W3C </strong> </summary>
 
-* **1.1.1. Sign Up**
+* **3.1.1. Sign Up**
 
 
 </details>
@@ -201,7 +201,7 @@
 <details>
 <summary> <strong>3.2. Ethical Issues </strong> </summary>
 
-* **1.1.1. Sign Up**
+* **3.21.1. Sign Up**
 
 
 </details>
