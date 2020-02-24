@@ -122,11 +122,19 @@
 <summary> <strong>2.1. Security </strong> </summary>
 
 * **2.1.1. Sign Up**
-  * **2.1.1.1.** xxxx
-  * **2.1.1.2.** xxxx
-  * **2.1.1.3.** xxxx
+  * **2.1.1.1.** Every customer should receive an account verification email.
+  * **2.1.1.2.** Passwords should be at least 8 characters which must include at least one uppercase, one lowercase character and a number
+  * **2.1.1.3.** For safety, customers should enter their password twice while signing up.
 
+* **2.1.2. Sign In**
+  * **2.1.2.1.** Customers can only enter wrong password 3 consecutive times. After that, the account must get blocked and an email is sent for giving information about the trial.
+  * **2.1.2.2.** Customers must be reminded to change their passwords regularly.
 
+* **2.1.3. Payment**
+  * **2.1.3.1.** For the payment, all credit card information must be given, including proper card number with 16 characters, expiration date and CVV (3 character security code).
+
+* **2.1.4. Privacy**
+  * **2.1.4.1.** The rules for GDPR and KVKK must be followed to protect the private information of customers
 </details>
 <br>
 
@@ -201,7 +209,7 @@
 <details>
 <summary> <strong>3.2. Ethical Issues </strong> </summary>
 
-* **3.21.1. Sign Up**
+* **3.2.1. Sign Up**
 
 
 </details>
