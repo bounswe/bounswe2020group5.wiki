@@ -134,10 +134,9 @@
 <details>
 <summary> <strong>2.2. Performance </strong> </summary>
 
-* **1.1.1. Sign Up**
-  * **1.1.1.1.** xxxx
-  * **1.1.1.2.** xxxx
-   **1.1.1.3.** xxxx
+* **2.2.1** The system should be able to respond to requests in at most 5 seconds. 
+* **2.2.2** The system should be able to serve 500 users at the same time. 
+* **2.2.3** The system should cache frequently accessed contents to deliver faster and reduce response time. 
 
 
 </details>
