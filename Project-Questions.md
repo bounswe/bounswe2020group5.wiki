@@ -1,3 +1,5 @@
+**Questions to be asked in the next customer meeting:**
+
 1. What is the estimated daily usage of the app per user?
 2. How many users do you except to sign in?
 3. How many admins do you want to exist?
@@ -15,4 +17,5 @@
 15. After which stage, orders cannot be canceled?
 16. What is the expected maximum number of users to be served at the same time?
 17. What is the desirable response time?
+18. Can the user make comments or ratings without buying the product?
 
