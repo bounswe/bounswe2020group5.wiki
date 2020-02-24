@@ -205,8 +205,8 @@
 <details>
 <summary> <strong>3.1. W3C </strong> </summary>
 
-* **3.1.1.** To transport mechanism for creating, managing, and retrieving Annotations platform should follow the W3C protocol published by Web Annotation Working Group.
-* **3.1.2.** 
+* **3.1.1.** To transport mechanism for creating, managing, and retrieving Annotations, platform should follow the W3C protocol published by Web Annotation Working Group.
+* **3.1.2.** To enhance the functionality and interoperability of the Web, platform should follow the W3C Activity Streams protocol.
 
 
 </details>
@@ -216,8 +216,9 @@
 <details>
 <summary> <strong>3.2. Ethical Issues </strong> </summary>
 
-* **3.2.1.** While users sign up they should accept Privacy Policy
-* **3.2.2.** User data should be processed according to the rules specified by GDPR and KVKK.
+* **3.2.1.** When users sign up they should accept Privacy Policy.
+* **3.2.2.** When users sign up they should accept Terms of Use.
+* **3.2.3.** User data should be processed according to the rules specified by GDPR and KVKK.
 
 
 </details>
