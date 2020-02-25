@@ -56,7 +56,7 @@
   * **1.2.6.2.** They should be able to add/delete products to/from the lists.
 
 * **1.2.7. Orders**
-  * **1.2.7.1.** Customers should be able to make and cancel orders, and follow their orders. See 1.3 and 1.4 for more info.
+  * **1.2.7.1.** Customers should be able to make and cancel orders and follow their orders. See 1.3 and 1.4 for more info.
   
 
 
@@ -68,13 +68,20 @@
 <summary> <strong>1.3. Vendor Specific Interactions </strong> </summary>
 
 * **1.3.1. Adding New Product**
-  * **1.3.1.1.** xxxx
+  * **1.3.1.1.** Vendors shall be able to add a new product to the platform.
+ 
+* **1.3.2. Communication**
+  * **1.3.2.1.** Vendors shall be able to communicate with admins about orders.
+  * **1.3.2.2.** Vendors shall be able to communicate with customers that text themselves through direct message.
 
-* **1.3.2. Product Sold by Different Vendors**
-  * **1.3.2.1.** xxxx
+* **1.3.3. Product Sold by Different Vendors**
+  * **1.3.2.1.** Vendors shall be able to sell the same product with another vendors.
 
-* **1.3.3. Orders**
-  * **1.3.3.1.** xxxx
+* **1.3.4. Orders**
+  * **1.3.3.1.** Vendors shall be able to follow all processes about their ordered products as the customers.
+  * **1.3.3.2.** Vendors shall be able to cancel an order during the order processing stage.
+
+
 
 
 </details>
@@ -85,13 +92,24 @@
 <summary> <strong>1.4. Customers Specific Interactions </strong> </summary>
 
 * **1.4.1. Customers' Lists**
-  * **1.4.1.1.** xxxx
+  * **1.4.1.1.** Customers shall be able to create their own lists and carts.
+  * **1.4.1.2.** 
 
-* **1.4.2. Orders**
-  * **1.4.2.1.** xxxx
+* **1.4.2. Communication**
+  * **1.4.2.1.** Customers shall be able to communicate with vendors through direct messaging.
 
-* **1.4.3. Notifications**
-  * **1.4.3.1.** xxxx
+* **1.4.3. Orders**
+  * **1.4.3.1.** Customers shall be able to follow their orders via the orders page.
+  * **1.4.3.2.** Customers shall be able to see their active and delivered orders with sufficient information about the orders.
+  * **1.4.3.3.** Customers shall be able to cancel their active orders.
+  * **1.4.3.4.** Customers shall be able to return their delivered orders.
+
+* **1.4.4. Notifications**
+  * **1.4.4.1.** Customers shall be able to be notified about changes in products that are in their lists or favorites.
+  * **1.4.4.2.** Customers shall be able to set alarm for a certain price and choose to be notified if the price of product goes below the chosen price.
+
+
+
 
 * **1.4.4. Recommendation System**
   * **1.4.4.1.** xxxx
