@@ -84,7 +84,7 @@
   * **1.3.3.2.** Vendors shall be able to cancel an order during the order processing stage.
 
 * **1.3.5. Recommendation System**
-  * **1.4.4.1.** Customers shall be able to be recommended based on their interactions on the platform.
+  * **1.3.5.1.** Customers shall be able to be recommended based on their interactions on the platform.
 
 
 
