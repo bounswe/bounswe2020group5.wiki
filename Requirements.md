@@ -93,7 +93,7 @@
 
 * **1.4.1. Customers' Lists**
   * **1.4.1.1.** Customers shall be able to create their own lists and carts.
-  * **1.4.1.2.** 
+  * **1.4.1.2.** Customers shall be able to add as many products as they want to their baskets.
 
 * **1.4.2. Communication**
   * **1.4.2.1.** Customers shall be able to communicate with vendors through direct messaging.
