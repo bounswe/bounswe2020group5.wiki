@@ -81,6 +81,9 @@
   * **1.3.3.1.** Vendors shall be able to follow all processes about their ordered products as the customers.
   * **1.3.3.2.** Vendors shall be able to cancel an order during the order processing stage.
 
+* **1.3.5. Recommendation System**
+  * **1.4.4.1.** Customers shall be able to be recommended based on their interactions on the platform.
+
 
 
 
@@ -108,11 +111,8 @@
   * **1.4.4.1.** Customers shall be able to be notified about changes in products that are in their lists or favorites.
   * **1.4.4.2.** Customers shall be able to set alarm for a certain price and choose to be notified if the price of product goes below the chosen price.
 
-
-
-
 * **1.4.4. Recommendation System**
-  * **1.4.4.1.** xxxx
+  * **1.4.4.1.** Customers shall be able to be recommended based on their interactions on the platform.
  
 
 </details>
