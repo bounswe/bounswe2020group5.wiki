@@ -68,8 +68,10 @@
 <summary> <strong>1.3. Vendor Specific Interactions </strong> </summary>
 
 * **1.3.1. Adding New Product**
-  * **1.3.1.1.** Vendors shall be able to add a new product to the platform.
- 
+  * **1.3.1.1.** Vendors shall be able to add a new product to the platform with the necessary information of products(price, condition, category, etc.)
+  * **1.3.1.2.** Vendors shall be able to sell as many products as they want.
+  * **1.3.1.3.** Vendors shall be able to mention about the stock of a product.
+
 * **1.3.2. Communication**
   * **1.3.2.1.** Vendors shall be able to communicate with admins about orders.
   * **1.3.2.2.** Vendors shall be able to communicate with customers that text themselves through direct message.
