@@ -21,3 +21,5 @@
 19. Should user comments be published instantly or be moderated?
 20. Is there a limit on how many lists can a customer have?
 21. Can customers choose between different color/size options of the same product?
+22. What are the conditions for customers to return a product(Time, usage, etc.)?
+23. Should vendors mention about the stock of their products?
