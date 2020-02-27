@@ -2,15 +2,15 @@
   * Location : BM A2
   * Date : 26.02.2020
 ## Participants
-  * [ ] Kayacan Vesek
-  * Emre Hoşer
-  * M. Zeynep Çayırçimen
-  * Volkan Bulca
-  * Mısra Yavuz
-  * Sertay Akpınar
-  * İsmet Sarı 
-  * Muhammed Halas
-  * Yaşar Selçuk Çalışkan
+  * [x] Kayacan Vesek
+  * [x] Emre Hoşer
+  * [x] M. Zeynep Çayırçimen
+  * [x] Volkan Bulca
+  * [x] Mısra Yavuz
+  * [x] Sertay Akpınar
+  * [x] İsmet Sarı 
+  * [x] Muhammed Halas
+  * [ ] Yaşar Selçuk Çalışkan
 ## Agenda
   * Evaluating the feedbacks
   * Deciding a project name and logo
