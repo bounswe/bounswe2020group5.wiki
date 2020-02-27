@@ -2,3 +2,4 @@
 
 ## Muhammed Halas
 
+I am currently pursuing a computer engineering degree from Boğaziçi University.
