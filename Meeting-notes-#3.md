@@ -38,8 +38,13 @@
 ## Actions
   | Person | Action | Completion Time | Deadline |
   | --- | --- | --- | --- |
-  | M. Zeynep Çayırçimen | Taking meeting notes | 28 February | 2 March 2020 |
-  | Emre Hoşer, Sertay Akpınar | Reorganizing requirements | - | 2 March 2020 |
+  | M. Zeynep Çayırçimen | Taking meeting notes | 28 February | 2 March 2020 23.59 |
+  | Emre Hoşer, Sertay Akpınar | Reorganizing requirements | - | 2 March 2020 23.59 |
+  |  | Adding glossary to project requirement page | - | 2 March 2020 23.59 |
+  |  | Opening an issue for project name and logo | - | 2 March 2020 23.59 |
+  | Emre Hoşer, Mısra Yavuz | Communicating with customer | Not specified | Not specified |
+  | Kayacan Vesek | Communicating with assistant | - | 2 March 2020 23.59 | 
+  | Everybody | Improving personal wiki page | - | 2 March 2020 23.59 |
   | Everybody | Adding description to issues | Not specified | Not specified |
 
 
