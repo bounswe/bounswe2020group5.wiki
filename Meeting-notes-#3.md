@@ -22,14 +22,15 @@
   
 
 ## Discussion Notes
-  * We met on wednesday but since the assignment was not given yet we decided to share the parts online via communicating from whatsapp.
-  * We decided not to use Trello anymore.
-  * Project description was read and separated into subsections.
-  * We discussed how to decide requirements.
-  * It is decided that each requirement will be divided into subtitles and will be assigned different team members.
-  * It is decided to create a question page for things that we are not sure.
-  * Customer meeting will be arranged.
-  * Wiki home page and README will be updated.
+  * Review of last week has been done.
+  * Requirements will be reorganized by Emre and Sertay.
+  * Everybody will improve their personal wiki pages.
+  * Project name and logo will be opened as an issue.
+  * Emre and Mısra are selected for communicating with customer.
+  * Kayacan is selected for communicating with assistant.
+  * 3 scenarios are decided in general and each scenario is assigned to 3 group members.
+  * Deadline for writing scenarios is decided as 29.02.2020 to have enough time for mockups.
+  * Deadline for mockups is decided as 02.03.2020.
   
  
 ## Actions
