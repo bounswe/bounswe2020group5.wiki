@@ -18,8 +18,8 @@
   * Adding checklist and completion time to meeting notes
   * Discussion about adding description and comment to issues
   * Review of requirements and editing the mixed nonfunctional requirements
-  * Deciding scenarios and distributing 3 scenarios to group members
- 
+  * Deciding scenarios and assigning these 3 scenarios to group members
+  
 
 ## Discussion Notes
   * We met on wednesday but since the assignment was not given yet we decided to share the parts online via communicating from whatsapp.
@@ -33,8 +33,8 @@
   
  
 ## Actions
-  | Person | Action | Deadline |
-  | --- | --- | --- |
+  | Person | Action | Completion Time | Deadline |
+  | --- | --- | --- | --- |
   | M. Zeynep Çayırçimen | Taking meeting notes | 24 February 23.59 |
   | Kayacan Vesek | Prepare the draft of the Requirements Page on Wiki and Create Issues for each team member according to their responsible section | 24 February 23.59 |
   | Ismet Sari | Prepare the Deployment / Availability Requirements | 24 February 23.59 |
