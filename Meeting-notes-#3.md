@@ -2,7 +2,7 @@
   * Location : BM A2
   * Date : 26.02.2020
 ## Participants
-  * [] Kayacan Vesek
+  * [ ] Kayacan Vesek
   * Emre Hoşer
   * M. Zeynep Çayırçimen
   * Volkan Bulca
