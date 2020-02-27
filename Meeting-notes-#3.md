@@ -23,6 +23,7 @@
 
 ## Discussion Notes
   * Review of last week has been done.
+  * Glossary will be added to requirement page.
   * Requirements will be reorganized by Emre and Sertay.
   * Everybody will improve their personal wiki pages.
   * Project name and logo will be opened as an issue.
@@ -31,6 +32,7 @@
   * 3 scenarios are decided in general and each scenario is assigned to 3 group members.
   * Deadline for writing scenarios is decided as 29.02.2020 to have enough time for mockups.
   * Deadline for mockups is decided as 02.03.2020.
+  * Deciding a template for mockups will be opened as an issue.
   
  
 ## Actions
