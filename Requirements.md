@@ -50,10 +50,13 @@
 
 * **1.2.5. Carts**
   * **1.2.5.1.** Users should be able to add products to their cart.
+  * **1.2.5.2.** Users should be able to remove products from their cart.
 
 * **1.2.6. Lists**
-  * **1.2.6.1.** Customers should be able to create, name, delete, private lists.
-  * **1.2.6.2.** They should be able to add/delete products to/from the lists.
+  * **1.2.6.1.** Customers should be able to create private lists.
+  * **1.2.6.2.** Customers should be able to add products to their lists.
+  * **1.2.6.3.** Customers should be able to delete products from their lists.
+  * **1.2.6.4.** Customers should be able to delete their lists.
 
 * **1.2.7. Orders**
   * **1.2.7.1.** Customers should be able to make and cancel orders and follow their orders. See 1.3 and 1.4 for more info.
