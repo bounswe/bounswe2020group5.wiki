@@ -16,7 +16,7 @@
  these people did not show up.--->
 </details>
 
-## Communication Plan
+## :calling: Communication Plan
 * Our plan is [here](https://github.com/bounswe/bounswe2020group5/wiki/Communication-Plan)
 ## Project
 * [Project Requirements](https://github.com/bounswe/bounswe2020group5/wiki/requirements)
