@@ -10,6 +10,9 @@
 *
 *
 
-<img src="https://github.com/sarismet/personal-html-website/blob/master/project-ibabe/personal/group5.jpg">
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/scenario%201%20page%201.png">
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/scenario%201%20page%202.png">
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/scenario%201%20page%203.png">
+
 
 
