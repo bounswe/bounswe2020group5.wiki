@@ -17,7 +17,7 @@
 </details>
 
 ## :scroll: Project Plan
-* [communication plan](https://github.com/bounswe/bounswe2020group5/wiki/Communication-Plan)
+* [Communication Plan](https://github.com/bounswe/bounswe2020group5/wiki/Communication-Plan)
 ## :open_file_folder: Project
 * [Project Requirements](https://github.com/bounswe/bounswe2020group5/wiki/requirements)
 * [Questions To Customer](https://github.com/bounswe/bounswe2020group5/wiki/Project-Questions)
