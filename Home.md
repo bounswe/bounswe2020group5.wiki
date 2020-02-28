@@ -16,7 +16,7 @@
 ## Communication Plan
 You can find our communication plan [here](https://github.com/bounswe/bounswe2020group5/wiki/Communication-Plan).
 
-## :file_folder:Project
+## Project
 * [Project Requirements](https://github.com/bounswe/bounswe2020group5/wiki/requirements)
 * [Questions to Customers](https://github.com/bounswe/bounswe2020group5/wiki/Project-Questions)
 
