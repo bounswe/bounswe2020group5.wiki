@@ -16,12 +16,12 @@
  these people did not show up.--->
 </details>
 
-## :calling:Communication Plan
-* Our plan is [here](https://github.com/bounswe/bounswe2020group5/wiki/Communication-Plan)
+## :scroll: Project Plan
+* [communication plan](https://github.com/bounswe/bounswe2020group5/wiki/Communication-Plan)
 ## Project
-* [Project Requirements](https://github.com/bounswe/bounswe2020group5/wiki/requirements)
+* :open_file_folder: [Project Requirements](https://github.com/bounswe/bounswe2020group5/wiki/requirements)
 * [Questions To Customer](https://github.com/bounswe/bounswe2020group5/wiki/Project-Questions)
-## Meeting Notes
+## 📝 Meeting Notes
 * [Meeting #1 (13.02.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-%231)
 * [Meeting #2 (19.02.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-%232)
 * [Meeting #3 (26.02.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-%233)
