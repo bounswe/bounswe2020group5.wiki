@@ -1,1 +1,3 @@
 ## [1. Zeynep-Dağbayır](https://github.com/bounswe/bounswe2020group5/wiki/Zeynep-Da%C4%9Fbay%C4%B1r)
+
+Zeynep is 24 years old and she had been working for a casino as a croupier for 3 years. After 3 year she had been prometed and will earn 2400$ + tips in return for working nights. Just because she needed to sleep in the daytime, she decided to buy an eye patch and searched on google and she found our website(www.bombabomba.com). Our visual attributes and easy usage impressed her and from that moment she has used our side when she need something.
