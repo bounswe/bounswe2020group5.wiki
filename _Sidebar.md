@@ -1,6 +1,6 @@
 ## **[Group 5 Homepage](https://github.com/bounswe/bounswe2020group5/wiki)** 
 <details>
- <summary><strong>Group Members</strong></summary>
+ <summary><strong>:house: Group Members</strong></summary>
 
  * **[Kayacan Vesek (Communicator)](https://github.com/bounswe/bounswe2020group5/wiki/Kayacan-Vesek)**
  * **[Sertay Akpınar](https://github.com/bounswe/bounswe2020group5/wiki/Sertay-Akp%C4%B1nar)**
@@ -18,8 +18,8 @@
 
 ## :scroll: Project Plan
 * [communication plan](https://github.com/bounswe/bounswe2020group5/wiki/Communication-Plan)
-## Project
-* :open_file_folder: [Project Requirements](https://github.com/bounswe/bounswe2020group5/wiki/requirements)
+## :open_file_folder: Project
+* [Project Requirements](https://github.com/bounswe/bounswe2020group5/wiki/requirements)
 * [Questions To Customer](https://github.com/bounswe/bounswe2020group5/wiki/Project-Questions)
 ## 📝 Meeting Notes
 * [Meeting #1 (13.02.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-%231)
