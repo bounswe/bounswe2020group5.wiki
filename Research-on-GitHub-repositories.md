@@ -17,10 +17,16 @@ By : [_Emre Hoser_](https://github.com/emrehoser)
 
 By : [_Emre Hoser_](https://github.com/emrehoser)
 
-## [Vasu7052](https://github.com/Vasu7052/Data-Structures-And-Algorithms)
-Vasu7052 is place for those who started learning programming in java. It has many kinds of sorting and data-structure algorithm.
-* It has perfectly organized README.md file so that you can see whether or not there is the algorithm you are searching.
-* I personally used it so I vouch for it.
+## [ageitgey/face_recognition](https://github.com/ageitgey/face_recognition)
+This is a kind of data analyzing project that you give some particular photos and the program analyze the photo and say who the person is in the photo.
+
+* There four different README.md files written in English, Korean, Japanese, and Chinese so that people from different countries can understand what the code is about.
+* The README.md pages are also supported by animations and photos.
+* It tells you what the requirements you need to have before you run the code such as version of python, which operation systems you need to run in and modules.
+* It also explain some part of the code in README.md page by screenshots so that you understand the code.
+* It is very useful for those who have interest in data science.
+* It is also written in python so the code is readable.
+
 
 By : [_İsmet Sarı_](https://github.com/sarismet)
 
