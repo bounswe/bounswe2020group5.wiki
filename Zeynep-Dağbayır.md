@@ -1,7 +1,6 @@
 ## Story
 
-***
-***
+**
 
 
 * She want to get sleep well.
