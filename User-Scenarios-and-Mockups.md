@@ -1,3 +1,45 @@
-## [1. Zeynep-Dağbayır](https://github.com/bounswe/bounswe2020group5/wiki/Zeynep-Da%C4%9Fbay%C4%B1r)
+## Persona
 
-Zeynep is 24 years old and she had been working for a casino as a croupier for 3 years. After 3 year she had been prometed and started earning 2400$ + tips in return for working nights. Just because she needed to sleep in the daytime, she decided to buy a sleep mask and searched on google and she found our website(www.bounswegroup5.com). Our visual attributes and easy usage impressed her and she bought the eye patch from us.
+* 22 years old
+* Student
+* Currently pursuing bachelor's degree
+* A night owl 
+* Part-time software developer
+* Enthusiastic about VR Technology, Computer Science
+
+## Story
+
+* Zeynep is a junior computer engineering student at Boğaziçi University. 
+* She is a very hard-working and ambitious student.
+* She wants to be the most successful student in the department.
+* Zeynep studies at nights because she feels comfort when all others go to sleep and can study more than others.
+* Besides, Zeynep must take short naps during the day so that she can be awake until late at night. However, daylights keep her from a relaxing nap.
+
+## Goals
+
+* Zeynep wants to sleep well during the day. 
+* Zeynep decides to buy a sleep mask.
+
+## Acceptance Criteria
+
+*
+*
+*
+*
+*
+
+## Scenario with Mackups
+
+Zeynep was a guest customer, so she did not sign up yet. She wanted to see and buy a sleep mask. She wrote "sleep mask" on Google and click the first website. Since our site allow a guest user to see products, she could easily see related products. She took a quick look at the site page and all products and realized that there were a lot of different products and vendors. So, she understood that it might obviously hard to choose one. Then, she decided to use a listing and searching bar. She selected the most familiar brand and the highest-ranked vendors on the search bar, then listed products from the lowest price to the highest price. She didn't want to give money to the mask because she had spent all her money on books. 
+
+##### Zeynep entered the website and saw the all product.
+
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/scenario%201%20page%201.png">
+
+##### Chose the a famous vendor brand and price-range.
+
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/scenario%201%20page%202.png">
+
+##### Analyzed the product and then pressed add to chart button.
+
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/scenario%201%20page%203.png">
