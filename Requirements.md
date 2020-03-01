@@ -14,7 +14,7 @@
 <ul>
 
 <details>
-<summary> <strong>1.1. User Basics </strong> </summary>
+<summary> <strong>1.1.1 User Basics </strong> </summary>
 
 * **1.1.1.1 Sign Up**
   * **1.1.1.1.1.** Guests shall be able to sign up as a customer by providing their name, surname, e-mail address, location and choosing a password and a user name. Location information shall be given using Google Maps.
@@ -45,32 +45,32 @@
 <br>
 
 <details>
-<summary> <strong>1.2. User Interactions</strong> </summary>
+<summary> <strong>1.1.2. User Interactions</strong> </summary>
 
-* **1.2.1. Rating The Product**
-  * **1.2.1.1.** Users should be able to rate the products.
+* **1.1.2.1. Rating The Product**
+  * **1.1.2.1.1.** Users should be able to rate the products.
 
-* **1.2.2. Commenting on Products**
-  * **1.2.2.1.** Users should be able to comment on the products.
+* **1.1.2.2. Commenting on Products**
+  * **1.1.2.2.1.** Users should be able to comment on the products.
 
-* **1.2.3. Search**
-  * **1.2.3.1.** Users should be able to search for products and vendors. See 1.5 for more info.
+* **1.1.2.3. Search**
+  * **1.1.2.3.1.** Users should be able to search for products and vendors. See 1.5 for more info.
 
-* **1.2.4. Communication**
-  * **1.2.4.1.** Users should be able to communicate with vendors through direct messaging.
+* **1.1.2.4. Communication**
+  * **1.1.2.4.1.** Users should be able to communicate with vendors through direct messaging.
 
-* **1.2.5. Carts**
-  * **1.2.5.1.** Users should be able to add products to their cart.
-  * **1.2.5.2.** Users should be able to remove products from their cart.
+* **1.1.2.5. Carts**
+  * **1.1.2.5.1.** Users should be able to add products to their cart.
+  * **1.1.2.5.2.** Users should be able to remove products from their cart.
 
-* **1.2.6. Lists**
-  * **1.2.6.1.** Customers should be able to create private lists.
-  * **1.2.6.2.** Customers should be able to add products to their lists.
-  * **1.2.6.3.** Customers should be able to delete products from their lists.
-  * **1.2.6.4.** Customers should be able to delete their lists.
+* **1.1.2.6. Lists**
+  * **1.1.2.6.1.** Customers should be able to create private lists.
+  * **1.1.2.6.2.** Customers should be able to add products to their lists.
+  * **1.1.2.6.3.** Customers should be able to delete products from their lists.
+  * **1.1.2.6.4.** Customers should be able to delete their lists.
 
-* **1.2.7. Orders**
-  * **1.2.7.1.** Customers should be able to make and cancel orders and follow their orders. See 1.3 and 1.4 for more info.
+* **1.1.2.7. Orders**
+  * **1.1.2.7.1.** Customers should be able to make and cancel orders and follow their orders. See 1.3 and 1.4 for more info.
   
 
 
