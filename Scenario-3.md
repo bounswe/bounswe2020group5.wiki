@@ -1,8 +1,8 @@
 ## Persona
 
 * Name: Emre Hoşaf
-* 24 years old
-* Student at Bogazici University
+* Age: 24
+* School: Bogazici University
 * Currently pursuing bachelor's degree in management department
 * Addicted to mobile phone
 
