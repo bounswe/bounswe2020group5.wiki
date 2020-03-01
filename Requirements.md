@@ -236,12 +236,12 @@
 
 <br>
 
-</ul>
+
 
 
 ## 2. Non-Functional Requirements
 
-
+<ul>
 <details>
 <summary> <strong>2.1. W3C </strong> </summary>
 
@@ -263,5 +263,5 @@
 
 </details>
 <br>
-
+</ul>
 
