@@ -79,26 +79,26 @@
 <br>
 
 <details>
-<summary> <strong>1.3. Vendor Specific Interactions </strong> </summary>
+<summary> <strong>1.1.3. Vendor Specific Interactions </strong> </summary>
 
-* **1.3.1. Adding New Product**
-  * **1.3.1.1.** Vendors shall be able to add a new product to the platform with the necessary information of products(price, condition, category, etc.)
-  * **1.3.1.2.** Vendors shall be able to sell as many products as they want.
-  * **1.3.1.3.** Vendors shall be able to mention about the stock of a product.
+* **1.1.3.1. Adding New Product**
+  * **1.1.3.1.1.** Vendors shall be able to add a new product to the platform with the necessary information of products(price, condition, category, etc.)
+  * **1.1.3.1.2.** Vendors shall be able to sell as many products as they want.
+  * **1.1.3.1.3.** Vendors shall be able to mention about the stock of a product.
 
-* **1.3.2. Communication**
-  * **1.3.2.1.** Vendors shall be able to communicate with admins about orders.
-  * **1.3.2.2.** Vendors shall be able to communicate with customers that text themselves through direct message.
+* **1.1.3.2. Communication**
+  * **1.1.3.2.1.** Vendors shall be able to communicate with admins about orders.
+  * **1.1.3.2.2.** Vendors shall be able to communicate with customers that text themselves through direct message.
 
-* **1.3.3. Product Sold by Different Vendors**
-  * **1.3.2.1.** Vendors shall be able to sell the same product with another vendors.
+* **1.1.3.3. Product Sold by Different Vendors**
+  * **1.1.3.2.1.** Vendors shall be able to sell the same product with another vendors.
 
-* **1.3.4. Orders**
-  * **1.3.3.1.** Vendors shall be able to follow all processes about their ordered products as the customers.
-  * **1.3.3.2.** Vendors shall be able to cancel an order during the order processing stage.
+* **1.1.3.4. Orders**
+  * **1.1.3.3.1.** Vendors shall be able to follow all processes about their ordered products as the customers.
+  * **1.1.3.3.2.** Vendors shall be able to cancel an order during the order processing stage.
 
-* **1.3.5. Recommendation System**
-  * **1.3.5.1.** Customers shall be able to be recommended based on their interactions on the platform.
+* **1.1.3.5. Recommendation System**
+  * **1.1.3.5.1.** Customers shall be able to be recommended based on their interactions on the platform.
 
 
 
@@ -108,27 +108,27 @@
 <br>
 
 <details>
-<summary> <strong>1.4. Customers Specific Interactions </strong> </summary>
+<summary> <strong>1.1.4. Customers Specific Interactions </strong> </summary>
 
-* **1.4.1. Customers' Lists**
-  * **1.4.1.1.** Customers shall be able to create their own lists and carts.
-  * **1.4.1.2.** Customers shall be able to add as many products as they want to their baskets.
+* **1.1.4.1. Customers' Lists**
+  * **1.1.4.1.1.** Customers shall be able to create their own lists and carts.
+  * **1.1.4.1.2.** Customers shall be able to add as many products as they want to their baskets.
 
-* **1.4.2. Communication**
-  * **1.4.2.1.** Customers shall be able to communicate with vendors through direct messaging.
+* **1.1.4.2. Communication**
+  * **1.1.4.2.1.** Customers shall be able to communicate with vendors through direct messaging.
 
-* **1.4.3. Orders**
-  * **1.4.3.1.** Customers shall be able to follow their orders via the orders page.
-  * **1.4.3.2.** Customers shall be able to see their active and delivered orders with sufficient information about the orders.
-  * **1.4.3.3.** Customers shall be able to cancel their active orders.
-  * **1.4.3.4.** Customers shall be able to return their delivered orders.
+* **1.1.4.3. Orders**
+  * **1.1.4.3.1.** Customers shall be able to follow their orders via the orders page.
+  * **1.1.4.3.2.** Customers shall be able to see their active and delivered orders with sufficient information about the orders.
+  * **1.1.4.3.3.** Customers shall be able to cancel their active orders.
+  * **1.1.4.3.4.** Customers shall be able to return their delivered orders.
 
-* **1.4.4. Notifications**
-  * **1.4.4.1.** Customers shall be able to be notified about changes in products that are in their lists or favorites.
-  * **1.4.4.2.** Customers shall be able to set alarm for a certain price and choose to be notified if the price of product goes below the chosen price.
+* **1.1.4.4. Notifications**
+  * **1.1.4.4.1.** Customers shall be able to be notified about changes in products that are in their lists or favorites.
+  * **1.1.4.4.2.** Customers shall be able to set alarm for a certain price and choose to be notified if the price of product goes below the chosen price.
 
-* **1.4.4. Recommendation System**
-  * **1.4.4.1.** Customers shall be able to be recommended based on their interactions on the platform.
+* **1.1.4.4. Recommendation System**
+  * **1.1.4.4.1.** Customers shall be able to be recommended based on their interactions on the platform.
  
 
 </details>
@@ -137,16 +137,16 @@
 <br>
 
 <details>
-<summary> <strong>1.5. Searching/Listing </strong> </summary>
+<summary> <strong>1.1.5. Searching/Listing </strong> </summary>
 
-* **1.5.1. Search Bar**
-  * **1.5.1.1.** Users should be able to search for both product pages and vendor profiles using the search bar. Search results should also include semantic results, similar vendors and similar products.
+* **1.1.5.1. Search Bar**
+  * **1.1.5.1.1.** Users should be able to search for both product pages and vendor profiles using the search bar. Search results should also include semantic results, similar vendors and similar products.
 
-* **1.5.2. Filter**
-  * **1.5.2.1.** Users should be able to filter products based on brand, vendor, price range, rating, and discount rate.
+* **1.1.5.2. Filter**
+  * **1.1.5.2.1.** Users should be able to filter products based on brand, vendor, price range, rating, and discount rate.
 
-* **1.5.3. Sorting**
-  * **1.5.3.1.** Users should be able to sort products based on bestsellers, newest arrivals, price, number of customer reviews, rating, and number of comments.
+* **1.1.5.3. Sorting**
+  * **1.1.5.3.1.** Users should be able to sort products based on bestsellers, newest arrivals, price, number of customer reviews, rating, and number of comments.
 
 
 </details>
@@ -154,8 +154,8 @@
 
 </ul>
 
-
-## 2. System Requirements
+<details>
+<summary> <strong>1.2 System Requirements </strong> </summary>
 
 <ul>
 <details>
