@@ -1,28 +1,28 @@
 # Persona
 
- ### Jane Doe
-Jane Doe is a 32 year old woman who runs a boutique shop in Istanbul.
+ ### Asuman Ilıcalı
+Asuman is a 32 year old woman who runs a boutique shop in Istanbul.
 She makes and sells jewelry. She also sells jewelry making materials which she imports form China. In addition to her shop in İstanbul she also sell her products on e-commerce platforms.
 
 # Situation 
 
-Jane Doe has received a new shipment of jewelry materials from China. 
+Asuman has received a new shipment of jewelry materials from China. 
 She has already sold these products before on our platform, she just needs to increase the number in stock. These new products are "resin" and "necklace chain".
 She has also just finished making a new one of a kind necklace which she has never sold on our platform before. She has a photo of the necklace on her desktop. She is already logged in to the platform. 
 
 # Goals
 
-* Jane Doe wants to increase the stock of the products which came with the new shipment.
-* Jane Doe wants to add her new, one of a kind necklace to her stock to sell it.
+* Asuman wants to increase the stock of the products which came with the new shipment.
+* Asuman wants to add her new, one of a kind necklace to her stock to sell it.
 
 # Acceptance Criteria
 
-* Jane Doe must be able to increase the stocks of her products successfully.
-* Jane Doe must be able to add a new custom product successfully.  
+* Asuman must be able to increase the stocks of her products successfully.
+* Asuman must be able to add a new custom product successfully.  
 
 # Scenario
 
-* Jane Doe is already signed in to our platform.
+* Asuman is already signed in to our platform.
 * She clicks on "My Stock" to go to her stock page.
 * She looks at her products in stock and finds "resin".
 * She clicks on the product name and now she is in the product details page.
