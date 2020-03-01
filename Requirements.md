@@ -12,6 +12,7 @@
 ## 1. Functional Requirements
 
 <ul>
+
 <details>
 <summary> <strong>1.1 User Requirements</strong> </summary>
 
