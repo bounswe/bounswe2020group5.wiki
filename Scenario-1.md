@@ -1,4 +1,3 @@
-# Zeynep Deretepe (Guest User)
 ## Persona
 
 * 22 years old
@@ -29,15 +28,15 @@
 *
 *
 
-## Scenario with Mackups
+## Scenario with Makeups
 
-Zeynep was a guest customer, so she did not sign up yet. She wanted to see and buy a sleep mask. She wrote "sleep mask" on Google and click the first website. Since our site allow a guest user to see products, she could easily see related products. She took a quick look at the site page and all products and realized that there were a lot of different products and vendors. So, she understood that it might obviously hard to choose one. Then, she decided to use a listing and searching bar. She selected the most familiar brand and the highest-ranked vendors on the search bar, then listed products from the lowest price to the highest price. She didn't want to give money to the mask because she had spent all her money on books. 
+Zeynep was a guest customer, so she did not sign up yet. She wanted to see and buy a sleep mask. She wrote "sleep mask" on Google and click the first website. Since our site allow a guest user to see products, she could easily see related products. She took a quick look at the site page and all products and realized that there were a lot of different products and vendors. So, she understood that it might obviously hard to choose one. Then, she decided to use a listing and searching bar. She selected the most familiar brand and the highest-ranked vendors on the search bar, then listed products from the lowest price to the highest price. She didn't want to give money to the mask because she had spent all her money on books. When the page is renewed, Zeynep found a product how is exactly she wants, a sleep mask with a rabbit picture on it. She opened the product page and looked at the details of it. She checked and liked the mask and tried to add it to the chart. However, because she was a guest user, the site did not allow the action and navigate her to the register page. She typed her name, surname, e-mail and password and clicked, approved the confidentiality agreement button. After that, the e-mail verification page was opened. Zeynep opened a new tap on her browser and checked her mailbox, then saw the e-mail coming from the site. She clicked the link for verification and the site navigated her to purchase page with a verified new user account. 
 
-##### Zeynep entered the website and saw the all product.
+##### Zeynep entered the website and saw the all product
 
 <img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/scenario%201%20page%201.png">
 
-##### Chose the a famous vendor brand and price-range.
+##### Chose a famous vendor brand and price range.
 
 <img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/scenario%201%20page%202.png">
 
