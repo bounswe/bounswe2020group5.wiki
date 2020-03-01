@@ -44,6 +44,15 @@ By: [_M. Zeynep Çayırçimen_](https://github.com/findikbey)
 
 By : [_Muhammed Halas_](https://github.com/thehalas)
 
+## [coding-interview-university](https://github.com/jwasham/coding-interview-university)
+
+* I like it because it has thorough explanations.
+* Table of content is extensive. 
+* It has a lot of good resources linked.
+
+By : [_Muhammed Halas_](https://github.com/thehalas)
+
+
 ## [The Algorithms/Python](https://github.com/TheAlgorithms/Python)
 
 * This is a repository where you can find most of the algorithms ever implemented in Python.
