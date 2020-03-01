@@ -7,6 +7,7 @@
 *  **Sign In:** Entering to the application by providing correct email and password
 *  **Sign Up:** Creating an account to be a member of application
 *  **User:** A person that interacts with the application
+*  **Docker:** It is a tool designed to make it easier to create, deploy, and run applications by using containers.
 
 ## 1. Functional Requirements
 
