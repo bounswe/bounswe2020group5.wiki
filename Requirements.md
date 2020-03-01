@@ -239,14 +239,14 @@
 </ul>
 
 
-## 3. Protocols and Annotations
+## 2. Non-Functional Requirements
 
 <ul>
 <details>
-<summary> <strong>3.1. W3C </strong> </summary>
+<summary> <strong>2.1. W3C </strong> </summary>
 
-* **3.1.1.** To transport mechanism for creating, managing, and retrieving Annotations, platform should follow the W3C protocol published by Web Annotation Working Group.
-* **3.1.2.** To enhance the functionality and interoperability of the Web, platform should follow the W3C Activity Streams protocol.
+* **2.1.1.** To transport mechanism for creating, managing, and retrieving Annotations, platform should follow the W3C protocol published by Web Annotation Working Group.
+* **2.1.2.** To enhance the functionality and interoperability of the Web, platform should follow the W3C Activity Streams protocol.
 
 
 </details>
@@ -254,11 +254,11 @@
 
 
 <details>
-<summary> <strong>3.2. Ethical Issues </strong> </summary>
+<summary> <strong>2.2. Ethical Issues </strong> </summary>
 
-* **3.2.1.** When users sign up they should accept Privacy Policy.
-* **3.2.2.** When users sign up they should accept Terms of Use.
-* **3.2.3.** User data should be processed according to the rules specified by GDPR and KVKK.
+* **2.2.1.** When users sign up they should accept Privacy Policy.
+* **2.2.2.** When users sign up they should accept Terms of Use.
+* **2.2.3.** User data should be processed according to the rules specified by GDPR and KVKK.
 
 
 </details>
