@@ -40,10 +40,10 @@
   | --- | --- | --- | --- |
   | M. Zeynep Çayırçimen | Taking meeting notes | 28 February 2020 | 2 March 2020 23.59 |
   | Emre Hoşer, Sertay Akpınar | Reorganizing requirements | - | 2 March 2020 23.59 |
-  |  | Adding glossary to project requirement page | - | 2 March 2020 23.59 |
-  |  | Opening an issue for project name and logo | - | 2 March 2020 23.59 |
-  |  | Opening an issue for mockup template | - | 2 March 2020 23.59 |
-  | Emre Hoşer, İsmet Sarı, Volkan Bulca | Creating scenario 1 | - | 2 March 2020 23.59 |
+  | Everyone | Adding glossary to project requirement page | - | 2 March 2020 23.59 |
+  | İsmet Sarı | Opening an issue for project name and logo | 26 February 2020 | 2 March 2020 23.59 |
+  | Sertay Akpınar | Opening an issue for mockup template | 28 February 2020 | 2 March 2020 23.59 |
+  | Emre Hoşer, İsmet Sarı, Volkan Bulca | Creating scenario 1 | 29 February 2020  | 2 March 2020 23.59 |
   | Muhammed Halas, Yaşar Selçuk Çalışkan, Kayacan Vesek | Creating scenario 2 | - | 2 March 2020 23.59 |
   | M. Zeynep Çayırçimen, Mısra Yavuz, Sertay Akpınar | Creating scenario 3 | 27 February 2020 | 2 March 2020 23.59 |
   | Emre Hoşer, İsmet Sarı, Volkan Bulca | Mockup for scenario 1 | - | 2 March 2020 23.59 |
