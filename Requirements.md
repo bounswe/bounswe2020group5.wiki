@@ -1,5 +1,5 @@
 ## Glossary
-*  Amazon-EC2: by allowing users to rent virtual computers on which to run their own computer applications.
+*  **Amazon-EC2:** by allowing users to rent virtual computers on which to run their own computer applications.
 *  Admin User: A person who is responsible for system sustainability and management in general
 *  Guest User: A person who does not have an account and have restricted access to the application
 *  Search: A tool to help the users find the relevant contents for given input words in the application
