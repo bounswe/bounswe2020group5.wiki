@@ -247,7 +247,7 @@
 
 <ul>
 <details>
-<summary> <strong>2.1. W3C </strong> </summary>
+<summary> <strong>2.1. Protocol</strong> </summary>
 
 * **2.1.1.** The system should meet the standards written in the W3C protocol published by Web Annotation Working Group.
 
