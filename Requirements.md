@@ -159,7 +159,6 @@
 <br>
 
 
-</ul>
 
 <details>
 <summary> <strong>1.2 System Requirements </strong> </summary>
