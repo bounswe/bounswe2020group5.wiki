@@ -1,3 +1,10 @@
+## Glossary
+*
+*
+*
+*
+*
+
 ## 1. Functional Requirements
 
 <ul>
