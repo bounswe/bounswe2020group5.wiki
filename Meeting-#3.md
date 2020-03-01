@@ -49,8 +49,8 @@
   | Emre Hoşer, İsmet Sarı, Volkan Bulca | Mockup for scenario 1 | - | 2 March 2020 23.59 |
   | Muhammed Halas, Yaşar Selçuk Çalışkan, Kayacan Vesek | Mockup for scenario 2 | - | 2 March 2020 23.59 |
   | M. Zeynep Çayırçimen, Mısra Yavuz, Sertay Akpınar | Mockup for scenario 3 | - | 2 March 2020 23.59 |
-  | Emre Hoşer, Mısra Yavuz | Communicating with customer | Not specified | Not specified |
-  | Kayacan Vesek | Setting up a meeting with assistant | - | 2 March 2020 23.59 | 
+  | Emre Hoşer, Mısra Yavuz | Communicating with customer | 3 March 2020 | Not specified |
+  | Kayacan Vesek | Setting up a meeting with assistant | 28 February 2020 | 2 March 2020 23.59 | 
   | Everybody | Improving personal wiki page | - | 2 March 2020 23.59 |
   | Everybody | Adding description to issues | Not specified | Not specified |
 
