@@ -39,9 +39,8 @@ By: [_M. Zeynep Çayırçimen_](https://github.com/findikbey)
 
 ## [free-programming-books](https://github.com/EbookFoundation/free-programming-books)
 
-* A well organized list of free resources collected from many parts of the world. 
+* I like it because it has resources in many languages including Turkish. 
 * It includes books, podcasts, websites, developer tools and many more.
-* A solid starting point when learning to code in a new language.
 
 By : [_Muhammed Halas_](https://github.com/thehalas)
 
