@@ -1,6 +1,6 @@
 ## Glossary
-*
-*
+*  Amazon-EC2 by allowing users to rent virtual computers on which to run their own computer applications.
+*  Server is sharing data or resources among multiple clients, or performing computation for a client
 *
 *
 *
