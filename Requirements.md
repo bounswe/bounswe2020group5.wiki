@@ -165,45 +165,45 @@
 
 <ul>
 <details>
-<summary> <strong>2.1. Security </strong> </summary>
+<summary> <strong>1.2.1 Security </strong> </summary>
 
-* **2.1.1. Sign Up**
-  * **2.1.1.1.** Every customer should receive an account verification email.
-  * **2.1.1.2.** Passwords should be at least 8 characters which must include at least one uppercase, one lowercase character and a number
-  * **2.1.1.3.** For safety, customers should enter their password twice while signing up.
+* **1.2.1.1. Sign Up**
+  * **1.2.1.1.1.** Every customer should receive an account verification email.
+  * **1.2.1.1.2.** Passwords should be at least 8 characters which must include at least one uppercase, one lowercase character and a number
+  * **1.2.1.1.3.** For safety, customers should enter their password twice while signing up.
 
-* **2.1.2. Sign In**
-  * **2.1.2.1.** Customers can only enter wrong password 3 consecutive times. After that, the account must get blocked and an email is sent for giving information about the trial.
-  * **2.1.2.2.** Customers must be reminded to change their passwords regularly.
+* **1.2.1.2. Sign In**
+  * **1.2.1.2.1.** Customers can only enter wrong password 3 consecutive times. After that, the account must get blocked and an email is sent for giving information about the trial.
+  * **1.2.1.2.2.** Customers must be reminded to change their passwords regularly.
 
-* **2.1.3. Payment**
-  * **2.1.3.1.** For the payment, all credit card information must be given, including proper card number with 16 characters, expiration date and CVV (3 character security code).
+* **1.2.1.3. Payment**
+  * **1.2.1.3.1.** For the payment, all credit card information must be given, including proper card number with 16 characters, expiration date and CVV (3 character security code).
 
-* **2.1.4. Privacy**
-  * **2.1.4.1.** The rules for GDPR and KVKK must be followed to protect the private information of customers
+* **1.2.1.4. Privacy**
+  * **1.2.1.4.1.** The rules for GDPR and KVKK must be followed to protect the private information of customers
 </details>
 <br>
 
 
 <details>
-<summary> <strong>2.2. Performance </strong> </summary>
+<summary> <strong>1.2.2. Performance </strong> </summary>
 
-* **2.2.1** The system should be able to respond to requests in at most 5 seconds. 
-* **2.2.2** The system should be able to serve 500 users at the same time. 
-* **2.2.3** The system should cache frequently accessed contents to deliver faster and reduce response time. 
+* **1.2.2.1** The system should be able to respond to requests in at most 5 seconds. 
+* **1.2.2.2** The system should be able to serve 500 users at the same time. 
+* **1.2.2.3** The system should cache frequently accessed contents to deliver faster and reduce response time. 
 
 
 </details>
 <br>
 
 <details>
-<summary> <strong>2.3. Deployment </strong> </summary>
+<summary> <strong>1.2.3. Deployment </strong> </summary>
 
 
-* **2.3.1. Deployment on a Server**
-  * **2.3.1.1.** The system shall be deployed on Amazon EC2 server 
-* **2.3.2. Docker**
-  * **2.3.2.1.** The system shall has docker technology to ease the development and deployment processes.
+* **1.2.3.1. Deployment on a Server**
+  * **1.2.3.1.1.** The system shall be deployed on Amazon EC2 server 
+* **1.2.3.2. Docker**
+  * **1.2.3.2.1.** The system shall has docker technology to ease the development and deployment processes.
 
 
 
@@ -211,26 +211,26 @@
 
 <br>
 <details>
-<summary> <strong>2.4. Availability </strong> </summary>
+<summary> <strong>1.2.4. Availability </strong> </summary>
 
 
-* **2.4.1 Web Access**
-  * **2.4.1.1** Chrome browser that supports all versions since 2011.
-  * **2.4.1.2** Firefox browser that supports latest version.
-  * **2.4.1.3** Safari browser that supports all versions since 2014.
-  * **2.4.1.4** Opera browser that supports all versions since 2016.
+* **1.2.4.1 Web Access**
+  * **1.2.4.1.1** Chrome browser that supports all versions since 2011.
+  * **1.2.4.1.2** Firefox browser that supports latest version.
+  * **1.2.4.1.3** Safari browser that supports all versions since 2014.
+  * **1.2.4.1.4** Opera browser that supports all versions since 2016.
 
-* **2.4.2. Mobile Access**
-  * **2.4.2.1** The system shall be compatible with Android 5.1 or higher version.
+* **1.2.4.2. Mobile Access**
+  * **1.2.4.2.1** The system shall be compatible with Android 5.1 or higher version.
 
 </details>
 <br>
 <details>
-<summary> <strong>2.5. Accessibility </strong> </summary>
+<summary> <strong>1.2.5. Accessibility </strong> </summary>
 
 
-* **2.5.1** The system must maintain itself every Monday between 3.00 am and 3.05 am regularly.
-* **2.5.2** Every user shall receive an alert message 1 hour before the maintenance of the system stars.  
+* **1.2.5.1** The system must maintain itself every Monday between 3.00 am and 3.05 am regularly.
+* **1.2.5.2** Every user shall receive an alert message 1 hour before the maintenance of the system stars.  
 
 </details>
 
