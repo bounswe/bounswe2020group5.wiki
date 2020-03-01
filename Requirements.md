@@ -1,9 +1,12 @@
 ## Glossary
-*  Amazon-EC2 by allowing users to rent virtual computers on which to run their own computer applications.
-*  Server is sharing data or resources among multiple clients, or performing computation for a client
-*
-*
-*
+*  Amazon-EC2: by allowing users to rent virtual computers on which to run their own computer applications.
+*  Admin User: A person who is responsible for system sustainability and management in general
+*  Guest User: A person who does not have an account and have restricted access to the application
+*  Search: A tool to help the users find the relevant contents for given input words in the application
+*  Server: something that shares data or resources among multiple clients or performing computation for a client
+*  Sign In: Entering to the application by providing correct email and password
+*  Sign Up: Creating an account to be a member of application
+*  User: A person that interacts with the application
 
 ## 1. Functional Requirements
 
