@@ -249,8 +249,10 @@
 <details>
 <summary> <strong>2.1. W3C </strong> </summary>
 
-* **2.1.1.** To transport mechanism for creating, managing, and retrieving Annotations, platform should follow the W3C protocol published by Web Annotation Working Group.
-* **2.1.2.** To enhance the functionality and interoperability of the Web, platform should follow the W3C Activity Streams protocol.
+* **2.1.1.** The system should meet the standards written in the W3C protocol published by Web Annotation Working Group.
+
+* **2.1.2.** In order to increase the functionality of the system, it should also follow the W3C Activity Streams protocol.
+
 
 
 </details>
