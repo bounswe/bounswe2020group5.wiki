@@ -168,19 +168,17 @@
 <summary> <strong>1.2.1 Security </strong> </summary>
 
 * **1.2.1.1. Sign Up**
-  * **1.2.1.1.1.** Every customer should receive an account verification email.
-  * **1.2.1.1.2.** Passwords should be at least 8 characters which must include at least one uppercase, one lowercase character and a number
-  * **1.2.1.1.3.** For safety, customers should enter their password twice while signing up.
+  * **1.2.1.1.1.** System shall send a verification email when a customer signs up.
+  * **1.2.1.1.2.** System shall allow the passwords to be at least 8 characters which must include at least one uppercase, one lowercase character and a number
+  * **1.2.1.1.3.** System shall ask customer to enter their password twice while signing up.
 
 * **1.2.1.2. Sign In**
-  * **1.2.1.2.1.** Customers can only enter wrong password 3 consecutive times. After that, the account must get blocked and an email is sent for giving information about the trial.
-  * **1.2.1.2.2.** Customers must be reminded to change their passwords regularly.
+  * **1.2.1.2.1.** System shall allow customers to enter wrong password only 3 consecutive times. After that, system shall block the account and send an email to customer for giving information about the trial.
+  * **1.2.1.2.2.** System shall remind customers to change their passwords regularly.
 
 * **1.2.1.3. Payment**
-  * **1.2.1.3.1.** For the payment, all credit card information must be given, including proper card number with 16 characters, expiration date and CVV (3 character security code).
+  * **1.2.1.3.1.** System shall ask all credit card information before any transaction, including proper card number with 16 characters, expiration date and CVV (3 character security code).
 
-* **1.2.1.4. Privacy**
-  * **1.2.1.4.1.** The rules for GDPR and KVKK must be followed to protect the private information of customers
 </details>
 <br>
 
