@@ -33,8 +33,7 @@
 
 ## Scenario with Mockups
 
-Zeynep was a guest user, so she did not sign up yet. She wanted to see and buy a sleep mask. She wrote "sleep mask" on Google and click the first website. Since our site allow a guest user to see products, she could easily see related products. She took a quick look at the site page and all products and realized that there were a lot of different products and vendors. So, she understood that it might obviously hard to choose one. Then, she decided to use filtering. She selected the most familiar brand and the highest-ranked vendors on the search bar, then sorted products from the lowest price to the highest price. She didn't want to give money to the mask because she had spent all her money on books. When the page is renewed, Zeynep found a product how is exactly she wants, a sleep mask with a rabbit picture on it. She opened the product page and looked at the details of it. She checked and liked the mask and tried to add it to the cart. However, because she was a guest user, the site did not allow the action and navigate her to the register page. She typed her name, surname, e-mail and password and clicked, approved the confidentiality agreement button. After that, the e-mail verification page was opened. Zeynep opened a new tab on her browser and checked her mailbox, then saw the e-mail coming from the site. She clicked the link for verification and the site navigated her to purchase page with a verified new user account. 
-
+Zeynep was a guest user, so she did not sign up yet. She wanted to see and buy a sleep mask. She wrote "sleep mask" on Google and click the first website. Since our site allow a guest user to see products, she could easily see related products. She took a quick look at the site page and all products and realized that there were a lot of different products and vendors. So, she understood that it might obviously hard to choose one. Then, she decided to use filtering. She selected the most familiar brand and the highest-ranked vendors on the search bar, then sorted products from the lowest price to the highest price. She didn't want to give money to the mask because she had spent all her money on books. When the page is renewed, Zeynep found a product how is exactly she wants, a sleep mask with a rabbit picture on it. She opened the product page and looked at the details of it. She checked and liked the mask and tried to add it to the cart. However, because she was a guest user, the site did not allow the action and navigate her to the register page. She typed her name, surname, e-mail and password and clicked, approved the confidentiality agreement button. After that, the e-mail verification page was opened. Zeynep opened a new tab on her browser and checked her mailbox, then saw the e-mail coming from the site. She clicked the link for verification and the site navigated her to purchase page with a verified new user account. She checked the product and the price last time clicked the order button to pass the delivery address page. She typed her address information and pass to the credit card information page. She typed her credit card information and clicked the button to complete the shopping.
 
 ##### Zeynep entered the website and saw all the related product
 
@@ -55,4 +54,9 @@ Zeynep was a guest user, so she did not sign up yet. She wanted to see and buy a
 ##### Verification page
 
 <img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/verificationpage.png">
+##### Verification page
 
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/verificationpage.png">
+##### Verification page
+
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/verificationpage.png">
