@@ -15,7 +15,7 @@
 * Emre wants his phone battery not be dead so fast.
 * Emre decides to buy a powerful powerbank.
 
-##Acceptance Criteria
+## Acceptance Criteria
 
 * Emre must be able to search for a product, sort the results according to bestseller criteria, view the details of a product and read the comments.
 * Emre must have the option to send a message to the seller about the product.
