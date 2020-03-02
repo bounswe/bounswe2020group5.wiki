@@ -39,10 +39,10 @@ Zeynep was a guest user, so she did not sign up yet. She wanted to see and buy a
 
 <img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/scenario%201%20page%201.png">
 
-##### Chose a famous vendor brand and price range.
+##### Zeynep chose a famous vendor brand and price range.
 
 <img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/scenario%201%20page%202.png">
 
-##### Analyzed the product and then pressed add to cart button.
+##### Zeynep analyzed the product and then pressed add to cart button.
 
 <img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/scenario%201%20page%203.png">
