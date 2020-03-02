@@ -63,3 +63,11 @@ Zeynep was a guest user, so she did not sign up yet. She wanted to see and buy a
 
 <img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/deliverypage.png">
 
+##### Credit Card page
+
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/creditcardinfopage.png">
+
+##### Complete shopping page
+
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/completepage.png">
+
