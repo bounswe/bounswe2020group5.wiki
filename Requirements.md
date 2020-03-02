@@ -2,6 +2,7 @@
 *  **Amazon-EC2:** by allowing users to rent virtual computers on which to run their own computer applications.
 *  **Admin User:** A person who is responsible for system sustainability and management in general
 *  **Guest User:** A person who does not have an account and have restricted access to the application
+*  **Vendor:** A person who supply products to customers.
 *  **Search:** A tool to help the users find the relevant contents for given input words in the application
 *  **Server:** something that shares data or resources among multiple clients or performing computation for a client
 *  **Sign In:** Entering to the application by providing correct email and password
