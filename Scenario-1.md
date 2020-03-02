@@ -45,4 +45,4 @@ Zeynep was a guest user, so she did not sign up yet. She wanted to see and buy a
 
 ##### Zeynep analyzed the product and then pressed add to cart button.
 
-<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/scenario%201%20page%202.png">
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/scenario%201%20page%203.png">
