@@ -1,6 +1,6 @@
-## **[Group 5 Homepage](https://github.com/bounswe/bounswe2020group5/wiki)** 
+## 🏠 **[Group 5 Homepage](https://github.com/bounswe/bounswe2020group5/wiki)** 
 <details>
- <summary><strong>:house: Group Members</strong></summary>
+ <summary><strong> 👨‍👧‍👦 Group Members</strong></summary>
 
  * **[Kayacan Vesek (Communicator)](https://github.com/bounswe/bounswe2020group5/wiki/Kayacan-Vesek)**
  * **[Sertay Akpınar](https://github.com/bounswe/bounswe2020group5/wiki/Sertay-Akp%C4%B1nar)**
@@ -16,9 +16,9 @@
  these people did not show up.--->
 </details>
 
-## :scroll: Project Plan
+## 📜 Project Plan
 * [Communication Plan](https://github.com/bounswe/bounswe2020group5/wiki/Communication-Plan)
-## :open_file_folder: Project
+## 💻 Project
 * [Project Requirements](https://github.com/bounswe/bounswe2020group5/wiki/requirements)
 * [Questions To Customer](https://github.com/bounswe/bounswe2020group5/wiki/Project-Questions)
 * [User Scenarios and Mockups](https://github.com/bounswe/bounswe2020group5/wiki/User-Scenarios-and-Mockups)
@@ -26,5 +26,5 @@
 * [Meeting #1 (13.02.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-%231)
 * [Meeting #2 (19.02.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-%232)
 * [Meeting #3 (26.02.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-%233)
-## :file_folder: Research
+## 📁 Research
 * [Favorite GitHub Repositories](https://github.com/bounswe/bounswe2020group5/wiki/Research-on-GitHub-repositories)
