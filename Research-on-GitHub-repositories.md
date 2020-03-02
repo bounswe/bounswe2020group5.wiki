@@ -79,7 +79,7 @@ It is a machine learning project that recognizes and manipulates faces from Pyth
 
 By: [_Sertay Akpınar_](https://github.com/sertayy)
 
-## [Awesome-ARKit](https://github.com/ageitgey/face_recognition)
+## [Awesome-ARKit](https://github.com/olucurious/Awesome-ARKit)
 A curated list of awesome ARKit projects and resources.
 
 * I think this is a really good list of ARKit resources for Swift that you can use freely for your own side projects. There are many good and fun examples to try!
