@@ -54,9 +54,12 @@ Zeynep was a guest user, so she did not sign up yet. She wanted to see and buy a
 ##### Verification page
 
 <img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/verificationpage.png">
-##### Verification page
 
-<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/verificationpage.png">
-##### Verification page
+##### Payment page
 
-<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/verificationpage.png">
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/paymentpage.png">
+
+##### Delivery page
+
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/deliverypage.png">
+
