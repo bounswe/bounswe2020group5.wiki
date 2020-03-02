@@ -8,11 +8,17 @@
 
 ## Story
 * Emre Hoşaf is a senior management student at Bogazici University.
-* He uses his mobile phone for anything from watching tv series to doing homework
-* He spends at least 5 hours a day on screen so his phone charge is draining fast
+* He uses his mobile phone for anything from watching tv series to doing homework.
+* He spends at least 5 hours a day on screen so his phone charge is draining fast.
 
 ## Goals
 * Emre wants his phone battery not be dead so fast.
 * Emre decides to buy a powerful powerbank.
+
+##Acceptance Criteria
+
+* Emre must be able to search for a product, sort the results according to bestseller criteria, view the details of a product and read the comments.
+* Emre must have the option to send a message to the seller about the product.
+* Emre must be able to see the reply from the customer in his account later on.
 
 ## Scenario
