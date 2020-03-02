@@ -1,8 +1,8 @@
 # Persona
 
  ### Asuman Ilıcalı
-Asuman is a 32 year old woman who runs a boutique shop in Istanbul.
-She makes and sells jewelry. She also sells jewelry making materials which she imports form China. In addition to her shop in İstanbul she also sell her products on e-commerce platforms.
+Asuman is a 32-year-old woman who runs a boutique shop in Istanbul.
+She crafts and sells jewelry. She also sells jewelry making materials which she imports from China. In addition to her shop in İstanbul, she also uses e-commerce platforms to market her products.
 
 # Situation 
 
@@ -25,15 +25,15 @@ She has also just finished making a new one of a kind necklace which she has nev
 * Asuman is already signed in to our platform.
 * She clicks on "My Stock" to go to her stock page.
 * She looks at her products in stock and finds "resin".
-* She clicks on the product name and now she is in the product details page.
+* She clicks on the product name and now she is on the product details page.
 * She clicks on the edit button.
 * She writes down the new stock number and clicks the save button.
 * She sees the stock is now increased to the value she entered.
-* She once again clicks "My Stock" button.
+* She once again clicks the "My Stock" button.
 * She looks down the list of products she has in stock and finds "Necklace Chain" and she clicks on it.
-* She clicks on edit button, inputs the new stock, and hits save.
+* She clicks on the edit button, inputs the new stock, and hits save.
 * She sees that the stock is successfully edited.
-* She clicks the "My Stock" button again. She clicks on "Add New Product" button.
+* She clicks the "My Stock" button again. She clicks on the "Add New Product" button.
 * She enters the product name "Handmade Necklace". She clicks on the "upload photo" button.
 * She selects the photo of the necklace from the explorer window which comes up.
 * She sees that the photo is uploaded and it shows up on her screen.
