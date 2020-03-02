@@ -44,15 +44,15 @@ She has also just finished making a new one of a kind necklace which she has nev
 * She clicks on it and she is satisfied with the result so he closes her browser.
 * End of Scenario.
 
-##### Mock 2.1 : Mock Name
+##### Mock 2.1 : Asuman entered the website and saw all her product stock
 
-<img src="">
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/my-stock.png">
 
-##### Mock 2.2 : Mock Name
+##### Mock 2.2 : Asuman clicked add new product button
 
-<img src="">
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/add%20new%20product.png">
 
-##### Mock 2.x : Mock Name
+##### Mock 2.3 : Asuman searched for her product
 
 
-<img src="">
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/search.png">
