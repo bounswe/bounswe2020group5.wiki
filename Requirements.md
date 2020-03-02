@@ -269,5 +269,83 @@
 
 </details>
 <br>
+
+
+## 2. Non-Functional Requirements
+
+<ul>
+<details>
+<summary> <strong>2.1. Protocol</strong> </summary>
+
+* **2.1.1.** The system should meet the standards written in the W3C protocol published by Web Annotation Working Group.
+
+* **2.1.2.** In order to increase the functionality of the system, it should also follow the W3C Activity Streams protocol.
+
+
+
+</details>
+<br>
+
+
+<details>
+<summary> <strong>2.2. Ethical Issues </strong> </summary>
+
+* **2.2.1.** When users sign up they should accept Privacy Policy.
+* **2.2.2.** When users sign up they should accept Terms of Use.
+* **2.2.3.** User data should be processed according to the rules specified by GDPR and KVKK.
+
+
+</details>
+
+<br>
+
+<details>
+<summary> <strong>1.2.3. Deployment </strong> </summary>
+
+
+* **1.2.3.1. Deployment on a Server**
+  * **1.2.3.1.1.** The system shall be deployed on Amazon EC2 server 
+* **1.2.3.2. Docker**
+  * **1.2.3.2.1.** The system shall has docker technology to ease the development and deployment processes.
+
+
+
+</details>
+
+<br>
+<details>
+<summary> <strong>1.2.4. Availability </strong> </summary>
+
+
+* **1.2.4.1 Web Access**
+  * **1.2.4.1.1** Chrome browser that supports all versions since 2011.
+  * **1.2.4.1.2** Firefox browser that supports latest version.
+  * **1.2.4.1.3** Safari browser that supports all versions since 2014.
+  * **1.2.4.1.4** Opera browser that supports all versions since 2016.
+
+* **1.2.4.2. Mobile Access**
+  * **1.2.4.2.1** The system shall be compatible with Android 5.1 or higher version.
+
+</details>
+<br>
+
+
+<details>
+<summary> <strong>1.2.5. Accessibility </strong> </summary>
+
+
+* **1.2.5.1** The system must maintain itself every Monday between 3.00 am and 3.05 am regularly.
+* **1.2.5.2** Every user shall receive an alert message 1 hour before the maintenance of the system stars.  
+
+</details>
+
+<br>
+
+</details>
+
+
+<br>
+
+
 </ul>
 
