@@ -45,9 +45,16 @@
 ##### Emre clicks the comments section to read the reviews
 ![](https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/comments.png)
 
-##### Emre wants to ask a question to seller and clicks the ask to seller button
+##### Emre wants to ask a question to seller and clicks the send message to seller button
 ![](https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/sendmessage.png)
 
-##### Emre wants to ask a question to seller and clicks the ask to seller button
+##### His message is sent successfully
+![](https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/successfulsent.png)
+
+##### Next day he checks his messages
+![](https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/checkmessage.png)
+
+##### Seller received his message and replied
+![](https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/reply.png)
 
 
