@@ -42,28 +42,3 @@
 * Messages page opens up, with a **new message** from the vendor. His questions are answered. 
 ![](https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/reply.png)
  
-##### Emre signs in the website
-![](https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/login.png)
-
-##### Emre searchs for powerbank and sorts the results
-![](https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/searchandsort.png)
-
-##### Emre clicks the first product to see it in detail
-![](https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/productpage.png)
-
-##### Emre clicks the comments section to read the reviews
-![](https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/comments.png)
-
-##### Emre wants to ask a question to seller and clicks the send message to seller button
-![](https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/sendmessage.png)
-
-##### His message is sent successfully
-![](https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/successfulsent.png)
-
-##### Next day he checks his messages
-![](https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/checkmessage.png)
-
-##### Seller received his message and replied
-![](https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/reply.png)
-
-
