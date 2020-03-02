@@ -33,7 +33,6 @@
 * Next day, he opens our platform again to check his messages. He clicks on **My Account/Messages** button. 
 * Messages page opens up, with a **new message** from the vendor. His questions are answered. 
  
-
-
-
+##### Emre sign in the website
+![](https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/login.png)
 
