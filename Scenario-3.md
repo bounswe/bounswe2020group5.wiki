@@ -30,7 +30,7 @@
 * There are no comments related to his questions, he returns back to the product page and decides to ask to the vendor. He clicks on the **Send a message to seller** button.
 * **Contact us** page comes up, he writes the subject of his message and asks the questions in his mind.
 * He clicks **Send** button and a **verification** comes up to inform that message is successfully sent.
-* Next day, he opens our platform again to check his messages. He clicks on **My Account - Messages **button. 
+* Next day, he opens our platform again to check his messages. He clicks on **My Account/Messages** button. 
 * Messages page opens up, with a **new message** from the vendor. His questions are answered. 
  
 
