@@ -271,35 +271,6 @@
 <br>
 
 
-## 2. Non-Functional Requirements
-
-<ul>
-<details>
-<summary> <strong>2.1. Protocol</strong> </summary>
-
-* **2.1.1.** The system should meet the standards written in the W3C protocol published by Web Annotation Working Group.
-
-* **2.1.2.** In order to increase the functionality of the system, it should also follow the W3C Activity Streams protocol.
-
-
-
-</details>
-<br>
-
-
-<details>
-<summary> <strong>2.2. Ethical Issues </strong> </summary>
-
-* **2.2.1.** When users sign up they should accept Privacy Policy.
-* **2.2.2.** When users sign up they should accept Terms of Use.
-* **2.2.3.** User data should be processed according to the rules specified by GDPR and KVKK.
-
-
-</details>
-
-<br>
-
-<details>
 <summary> <strong>1.2.3. Deployment </strong> </summary>
 
 
