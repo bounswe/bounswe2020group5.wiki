@@ -196,49 +196,6 @@
 </details>
 <br>
 
-<details>
-<summary> <strong>1.2.3. Deployment </strong> </summary>
-
-
-* **1.2.3.1. Deployment on a Server**
-  * **1.2.3.1.1.** The system shall be deployed on Amazon EC2 server 
-* **1.2.3.2. Docker**
-  * **1.2.3.2.1.** The system shall has docker technology to ease the development and deployment processes.
-
-
-
-</details>
-
-<br>
-<details>
-<summary> <strong>1.2.4. Availability </strong> </summary>
-
-
-* **1.2.4.1 Web Access**
-  * **1.2.4.1.1** Chrome browser that supports all versions since 2011.
-  * **1.2.4.1.2** Firefox browser that supports latest version.
-  * **1.2.4.1.3** Safari browser that supports all versions since 2014.
-  * **1.2.4.1.4** Opera browser that supports all versions since 2016.
-
-* **1.2.4.2. Mobile Access**
-  * **1.2.4.2.1** The system shall be compatible with Android 5.1 or higher version.
-
-</details>
-<br>
-<details>
-<summary> <strong>1.2.5. Accessibility </strong> </summary>
-
-
-* **1.2.5.1** The system must maintain itself every Monday between 3.00 am and 3.05 am regularly.
-* **1.2.5.2** Every user shall receive an alert message 1 hour before the maintenance of the system stars.  
-
-</details>
-
-<br>
-
-</details>
-
-<br>
 </ul>
 
 
@@ -271,13 +228,13 @@
 <br>
 
 <details>
-<summary> <strong>1.2.3. Deployment </strong> </summary>
+<summary> <strong>2.3. Deployment </strong> </summary>
 
 
-* **1.2.3.1. Deployment on a Server**
-  * **1.2.3.1.1.** The system shall be deployed on Amazon EC2 server 
-* **1.2.3.2. Docker**
-  * **1.2.3.2.1.** The system shall has docker technology to ease the development and deployment processes.
+* **2.3.1. Deployment on a Server**
+  * **2.3.1.1.** The system shall be deployed on Amazon EC2 server 
+* **2.3.2. Docker**
+  * **2.3.2.1.** The system shall has docker technology to ease the development and deployment processes.
 
 
 
@@ -285,28 +242,28 @@
 
 <br>
 <details>
-<summary> <strong>1.2.4. Availability </strong> </summary>
+<summary> <strong>2.4. Availability </strong> </summary>
 
 
-* **1.2.4.1 Web Access**
-  * **1.2.4.1.1** Chrome browser that supports all versions since 2011.
-  * **1.2.4.1.2** Firefox browser that supports latest version.
-  * **1.2.4.1.3** Safari browser that supports all versions since 2014.
-  * **1.2.4.1.4** Opera browser that supports all versions since 2016.
+* **2.4.1 Web Access**
+  * **2.4.1.1** Chrome browser that supports all versions since 2011.
+  * **2.4.1.2** Firefox browser that supports latest version.
+  * **2.4.1.3** Safari browser that supports all versions since 2014.
+  * **2.4.1.4** Opera browser that supports all versions since 2016.
 
-* **1.2.4.2. Mobile Access**
-  * **1.2.4.2.1** The system shall be compatible with Android 5.1 or higher version.
+* **2.4.2. Mobile Access**
+  * **2.4.2.1** The system shall be compatible with Android 5.1 or higher version.
 
 </details>
 <br>
 
 
 <details>
-<summary> <strong>1.2.5. Accessibility </strong> </summary>
+<summary> <strong>2.5. Accessibility </strong> </summary>
 
 
-* **1.2.5.1** The system must maintain itself every Monday between 3.00 am and 3.05 am regularly.
-* **1.2.5.2** Every user shall receive an alert message 1 hour before the maintenance of the system stars.  
+* **2.5.1** The system must maintain itself every Monday between 3.00 am and 3.05 am regularly.
+* **2.5.2** Every user shall receive an alert message 1 hour before the maintenance of the system stars.  
 
 </details>
 
