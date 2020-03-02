@@ -178,7 +178,7 @@
   * **1.2.1.2.2.** System shall remind customers to change their passwords regularly.
 
 * **1.2.1.3. Payment**
-  * **1.2.1.3.1.** System shall ask all credit card information before any transaction, including proper card number with 16 characters, expiration date and CVV (3 character security code).
+  * **1.2.1.3.1.** System shall ask all credit card information before any transaction if no credit card information is given or no information is saved. The information shall include proper card number with 16 characters, expiration date and CVV (3 character security code).
 
 </details>
 <br>
