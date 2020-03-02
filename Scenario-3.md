@@ -33,6 +33,21 @@
 * Next day, he opens our platform again to check his messages. He clicks on **My Account/Messages** button. 
 * Messages page opens up, with a **new message** from the vendor. His questions are answered. 
  
-##### Emre sign in the website
+##### Emre signs in the website
 ![](https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/login.png)
+
+##### Emre searchs for powerbank and sorts the results
+![](https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/searchandsort.png)
+
+##### Emre clicks the first product to see it in detail
+![](https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/productpage.png)
+
+##### Emre clicks the comments section to read the reviews
+![](https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/comments.png)
+
+##### Emre wants to ask a question to seller and clicks the ask to seller button
+![](https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/sendmessage.png)
+
+##### Emre wants to ask a question to seller and clicks the ask to seller button
+
 
