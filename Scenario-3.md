@@ -25,20 +25,28 @@
 
 * Emre is in search for a powerful powerbank. He is already a customer of our platform and uses it often. So, he **logins** to his account. 
 ![](https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/login.png)
+
 * He **searches** for powerbanks. Since there are lots of options, he decides to **sort** the results by bestsellers.
 ![](https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/searchandsort.png)
+
 * He clicks on the first one to view the **details of the product**. 
 ![](https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/productpage.png)
+
 * He wants to know how long the powerbank can last and how many times it can charge his phone fully, but he is not familiar with technology terms. He looks at the **comments** section to find an answer.
 ![](https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/comments.png)
+
 * There are no comments related to his questions, he returns back to the product page and decides to ask to the vendor. He clicks on the **Send a message to seller** button.
 ![](https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/productpage.png)
+
 * **Contact us** page comes up, he writes the subject of his message and asks the questions in his mind.
 ![](https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/sendmessage.png)
+
 * He clicks **Send** button and a **verification** comes up to inform that message is successfully sent.
 ![](https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/successfulsent.png)
+
 * Next day, he opens our platform again to check his messages. He clicks on **My Account/Messages** button. 
 ![](https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/checkmessage.png)
+
 * Messages page opens up, with a **new message** from the vendor. His questions are answered. 
 ![](https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/reply.png)
  
