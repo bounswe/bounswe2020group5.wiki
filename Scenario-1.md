@@ -1,5 +1,6 @@
 ## Persona
 
+* Zeynep Deretepe
 * 22 years old
 * Student
 * Currently pursuing bachelor's degree
