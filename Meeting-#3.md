@@ -46,7 +46,7 @@
   | Emre Hoşer, İsmet Sarı, Volkan Bulca | Creating scenario 1 | 29 February 2020  | 2 March 2020 23.59 |
   | Muhammed Halas, Yaşar Selçuk Çalışkan, Kayacan Vesek | Creating scenario 2 | 1 March 2020 | 2 March 2020 23.59 |
   | M. Zeynep Çayırçimen, Mısra Yavuz, Sertay Akpınar | Creating scenario 3 | 27 February 2020 | 2 March 2020 23.59 |
-  | Emre Hoşer, İsmet Sarı, Volkan Bulca | Mockup for scenario 1 | - | 2 March 2020 23.59 |
+  | Emre Hoşer, İsmet Sarı, Volkan Bulca | Mockup for scenario 1 | 2 March 2020 | 2 March 2020 23.59 |
   | Muhammed Halas, Yaşar Selçuk Çalışkan, Kayacan Vesek | Mockup for scenario 2 | - | 2 March 2020 23.59 |
   | M. Zeynep Çayırçimen, Mısra Yavuz, Sertay Akpınar | Mockup for scenario 3 | 2 March 2020 | 2 March 2020 23.59 |
   | Emre Hoşer, Mısra Yavuz | Communicating with customer | 3 March 2020 | Not specified |
