@@ -24,11 +24,8 @@
 ## Scenario
 
 * Emre is in search for a powerful powerbank. He is already a customer of our platform and uses it often. So, he logins to his account. 
-/Users/misrayavuz/Desktop/Ekran Resmi 2020-03-02 18.21.57.png
 * He searches for powerbanks and since there are lots of options, he decides to sort the results by bestsellers.
-/Users/misrayavuz/Desktop/Ekran Resmi 2020-03-02 18.22.11.png
 * He clicks on the first one to view the details. 
-/Users/misrayavuz/Desktop/Ekran Resmi 2020-03-02 18.22.20.png
  
 
 
