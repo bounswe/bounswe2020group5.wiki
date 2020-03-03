@@ -28,7 +28,7 @@
 * **(1.1.5.2.1)** Users should be able to filter products based on brand, vendor, price range, rating, and discount rate.
 * **(1.1.5.3.1)** Users should be able to sort products based on bestsellers, newest arrivals, price, number of customer reviews, rating, and number of comments.
 * **(1.1.2.5.1)** Users should be able to add products to their cart.
-* **(1.1.1.1.1)** Guests shall be able to sign up as a customer by providing their name, surname, e-mail address, location and choosing a password and a user name. Location information shall be given using Google Maps.
+* **(1.1.1.1.1)** Guests shall be able to sign up as a customer by providing their name, surname, e-mail address, choosing a password and a user name.
 * **(1.2.1.1.1)** System shall send a verification email when a customer signs up.
 * **(1.2.1.3.1)** System shall ask all credit card information before any transaction if no credit card information is given or no card has already been saved. The information shall include proper card number with 16 characters, expiration date and CVV (3 character security code).
 
