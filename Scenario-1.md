@@ -47,7 +47,8 @@
 * After that, the e-mail verification page was opened.
 * Zeynep opened a new tab on her browser and checked her mailbox, then saw the e-mail coming from the site. 
 * She clicked the link for verification and the site navigated her to purchase page with a verified new user account.
-* She checked the product and the price for the last time and clicked the order button to pass the delivery address page. * She typed her address information and pass to the credit card information page. 
+* She checked the product and the price for the last time and clicked the order button to pass the delivery address page.
+* She typed her address information and pass to the credit card information page. 
 * She typed her credit card information and clicked the button to complete the shopping.
 
 ##### Zeynep entered the website and saw all the related product
