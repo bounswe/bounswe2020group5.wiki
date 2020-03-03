@@ -21,7 +21,7 @@
 <summary> <strong>1.1.1 User Basics </strong> </summary>
 
 * **1.1.1.1 Sign Up**
-  * **1.1.1.1.1.** Guests shall be able to sign up as a customer by providing their name, surname, e-mail address and choosing a password and a user name.
+  * **1.1.1.1.1.** Guests shall be able to sign up as a customer by providing their name, surname, e-mail address, choosing a password and a user name.
   * **1.1.1.1.2.** Guests shall be able to sign up with their Google or Facebook account.
   * **1.1.1.1.3.** If the guests wants to sign up as vendor, in addition to the information to sign up as a customer, they shall provide their phone number, location and type of the product to sell. 
   * **1.1.1.1.4.** Vendors shall also provide their profile links at other e-commerce platforms or their own website links. (speeds up your application evaluation process, optional)
