@@ -49,8 +49,8 @@
   * **Q9.3:** Can a product remain in customers' lists when it's out of stock?<br/>
   **A9.3:** Yes.
 
-* **Q10:** Is a user be able to be both a vendor and a customer?<br/>
-**A10:** No. If a customer wants to be a vendor, he/she should open another account.
+* **Q10.1:** Is a user be able to be both a vendor and a customer?<br/>
+**A10.1:** No. If a customer wants to be a vendor, he/she should open another account.
   * **Q10.2:** How to deal with e-mail duplications in that case?<br/>
   **A10.2:** You can keep e-mail informations on different sections for customers/vendors. When checking if the e-mail is used on sign up before, you can check if that e-mail is used as a customer sign up before and so, rather than checking all e-mails.
 
