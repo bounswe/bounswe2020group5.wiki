@@ -29,7 +29,7 @@
   * Project logo will be decided after choosing a project name.
   * Project logo will be designed by Emre.
   * Customer meeting page will be created by Mısra.
-
+  * Team photo is taken and will be added to READ.ME.
   
  
 ## Actions
@@ -43,4 +43,5 @@
   | Muhammed Halas | Survey for project name | - | 8 March 2020 23.59 |
   | Emre Hoşer | Logo design | Not specified | Not specified |
   | Mısra Yavuz | Customer Meeting page | - | 9 March 2020 23.59 | 
+  | İsmet Sarı | Adding team photo to READ.ME | - | 9 March 2020 23.59 |
   
