@@ -39,7 +39,7 @@
   | Person | Action | Completion Time | Deadline |
   | --- | --- | --- | --- |
   | M. Zeynep Çayırçimen | Taking meeting notes | 28 February 2020 | 2 March 2020 23.59 |
-  | Emre Hoşer, Sertay Akpınar | Reorganizing requirements | - | 2 March 2020 23.59 |
+  | Emre Hoşer,Sertay Akpınar | Reorganizing requirements | - | 2 March 2020 23.59 |
   | Everyone | Adding glossary to project requirement page | - | 2 March 2020 23.59 |
   | İsmet Sarı | Opening an issue for project name and logo | 26 February 2020 | 2 March 2020 23.59 |
   | Sertay Akpınar | Opening an issue for mockup template | 28 February 2020 | 2 March 2020 23.59 |
