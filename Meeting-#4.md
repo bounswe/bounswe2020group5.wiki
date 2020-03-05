@@ -37,7 +37,7 @@
   | --- | --- | --- | --- |
   | M. Zeynep Çayırçimen | Taking meeting notes | 5 March 2020 | 9 March 2020 23.59 |
   | Everybody | Adding definition to the glossary part | - | 8 March 2020 23.59 |
-  | Everybody | Reviewing the requirements(everybody should review their part) | - | 8 March 2020 23.59 |
+  | Everybody | Reviewing the requirements (everybody should review own part) | - | 8 March 2020 23.59 |
   | Everybody | Improving personal wiki page | - | 9 March 2020 23.59 |
   | Kayacan Vesek | Final check for requirements | - | 8 March 2020 23.59 |
   | Muhammed Halas | Survey for project name | - | 8 March 2020 23.59 |
