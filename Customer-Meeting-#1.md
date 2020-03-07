@@ -87,4 +87,4 @@
 **A20:** There is no limitation on the number of lists that a customer can have but it would be nice if there is an option for adding whole list to the cart.
 
 * **Q21:** What are the conditions for customers to return a product(Time, usage, etc.)? <br/>
-**A21:** Customers should directly communicate with the vendors if they want to return a product. Platform shouldn't be involved the return process. If customer and vendor cannot come to an agreement, they should be able to open a dispute. Messages between customers and vendors should be recorded.
+**A21:** Customers should directly communicate with the vendors if they want to return a product. Platform shouldn't be involved the return process. If customer and vendor cannot come to an agreement, they should be able to open a dispute. Messages between customers and vendors should be recorded in case of a dispute.
