@@ -83,3 +83,8 @@
 * **Q19:** Should user comments be published instantly or be moderated? <br/>
 **A19:** You can add moderation to the process later if you encounter some problems. Yet, adding it later can be hard to implement. It's up to your choice.
 
+* **Q20:** Is there a limit on how many lists can a customer have? <br/>
+**A20:** There is no limitation on the number of lists that a customer can have but it would be nice if there is an option for adding whole list to the cart.
+
+* **Q21:** What are the conditions for customers to return a product(Time, usage, etc.)? <br/>
+**A21:** Customers should directly communicate with the vendors if they want to return a product. Platform shouldn't be involved the return process. If customer and vendor cannot come to an agreement, they should be able to open a dispute. Messages between customers and vendors should be recorded.
