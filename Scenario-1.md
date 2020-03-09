@@ -42,7 +42,8 @@
 * When the page is renewed, Zeynep found a product how is exactly she wants, a sleep mask with a rabbit picture on it.
 * She opened the product page and looked at the details of it.
 * She checked and liked the mask and tried to add it to the cart.
-* However, because she was a guest user, the site did not allow the action and navigate her to the register page.
+* However, because she was a guest user, the site did not allow the action and navigate her to the sign-in page.
+* Since she does not have account to sign-in she click to sign-up page.
 * She typed her name, surname, e-mail and password and clicked, approved the confidentiality agreement button.
 * After that, the e-mail verification page was opened.
 * Zeynep opened a new tab on her browser and checked her mailbox, then saw the e-mail coming from the site. 
@@ -53,15 +54,21 @@
 
 ##### Zeynep entered the website and saw all the related product
 
-<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/scenario%201%20page%201.png">
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/Entering_the_site.png">
 
 ##### Zeynep chose a famous vendor brand and price range.
 
-<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/scenario%201%20page%202.png">
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/Filtering_Senario_1.png">
 
 ##### Zeynep analyzed the product and then pressed add to cart button.
 
-<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/scenario%201%20page%20333.png">
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/looking_to_item.png">
+
+
+##### Directed to sign-in page
+
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/log%20in%20copy.png">
+
 
 ##### Navigation to register page
 
