@@ -17,11 +17,11 @@
   * Creating a page for customer meeting notes
   * Taking a team photo
   * Reviewing the requirements and completing totally
-  * Improving personel wiki pages
+  * Improving personal wiki pages
   
 
 ## Discussion Notes
-  * Glossary will be extended by eveybody.
+  * Glossary will be extended by everybody.
   * Requirements will take its final shape.
   * Requirements will be checked by Kayacan.
   * Everybody will improve their personal wiki pages.
@@ -40,7 +40,7 @@
   | Everybody | Reviewing the requirements (everybody should review own part) | - | 8 March 2020 23.59 |
   | Everybody | Improving personal wiki page | - | 9 March 2020 23.59 |
   | Kayacan Vesek | Final check for requirements | - | 8 March 2020 23.59 |
-  | Muhammed Halas | Survey for project name | - | 8 March 2020 23.59 |
+  | Muhammed Halas | Survey for project name | 9 March 2020 | 8 March 2020 23.59 |
   | Emre Hoşer | Logo design | Not specified | Not specified |
   | Mısra Yavuz | Customer Meeting page | 6 March 2020 | 9 March 2020 23.59 | 
   | İsmet Sarı | Adding team photo to READ.ME | 8 March 2020 | 9 March 2020 23.59 |
