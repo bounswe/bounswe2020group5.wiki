@@ -187,9 +187,8 @@
 <details>
 <summary> <strong>1.2.2. Performance </strong> </summary>
 
-* **1.2.2.1** The system should be able to respond to requests in at most 5 seconds. 
-* **1.2.2.2** The system should be able to serve 500 users at the same time. 
-* **1.2.2.3** The system should cache frequently accessed contents to deliver faster and reduce response time. 
+* **1.2.2.1** The system shall be able to respond to requests within 10 ms in general. Maximum response time should not exceed 1s.
+* **1.2.2.2** The system shall cache frequently accessed contents to deliver faster and reduce response time. 
 
 
 </details>
