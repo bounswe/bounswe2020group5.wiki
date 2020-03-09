@@ -42,6 +42,6 @@
   | Kayacan Vesek | Final check for requirements | - | 8 March 2020 23.59 |
   | Muhammed Halas | Survey for project name | - | 8 March 2020 23.59 |
   | Emre Hoşer | Logo design | Not specified | Not specified |
-  | Mısra Yavuz | Customer Meeting page | - | 9 March 2020 23.59 | 
+  | Mısra Yavuz | Customer Meeting page | 6 March 2020 | 9 March 2020 23.59 | 
   | İsmet Sarı | Adding team photo to READ.ME | - | 9 March 2020 23.59 |
   
