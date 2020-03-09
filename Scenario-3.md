@@ -15,11 +15,15 @@
 * Emre wants his phone battery not be dead so fast.
 * Emre decides to buy a powerful powerbank.
 
+## Precondition
+* Emre has already signed up as a customer to our platform.
+
 ## Acceptance Criteria
 
-* Emre must be able to search for a product, sort the results according to bestseller criteria, view the details of a product and read the comments.
-* Emre must have the option to send a message to the seller about the product.
-* Emre must be able to see the reply from the customer in his account later on.
+* Emre shall be able to search for a product and sort the results according to bestseller criteria. (1.1.5.) 
+* Emre shall be able to view the details of a product and read the comments. (1.1.2.2.)
+* Emre shall have the option to send a message to the seller about the product. (1.1.4.2.1.)
+* Emre shall be able to see the reply from the customer in his account later on. (1.1.3.2.2.)
 
 ## Scenario
 
