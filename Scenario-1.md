@@ -80,15 +80,15 @@
 
 ##### Payment page
 
-<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/paymentpage.png">
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/buying_1.png">
 
 ##### Delivery page
 
-<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/deliverypage.png">
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/writing_address.png">
 
 ##### Credit Card page
 
-<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/creditcardinfopage.png">
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/Complate_shopping.png">
 
 ##### Complete shopping page
 
