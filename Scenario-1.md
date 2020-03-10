@@ -16,6 +16,9 @@
 * Zeynep studies at nights because she feels comfort when all others go to sleep and can study more than others.
 * Besides, Zeynep must take short naps during the day so that she can be awake until late at night. However, daylights keep her from a relaxing nap.
 
+## Prerequisites
+* Zeynep is not a registered user of our site.
+
 ## Goals
 
 * Zeynep wants to sleep well during the day. 
