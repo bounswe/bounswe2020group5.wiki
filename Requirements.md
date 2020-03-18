@@ -206,7 +206,7 @@
 
 * **2.1.1.** The system should meet the standards written in the W3C protocol.
 
-* **2.1.2.** In order to increase the functionality of the system, it should also follow the W3C Activity Streams protocol.
+* **2.1.2.** The system should follow the W3C Activity Streams protocol.
 
 
 
