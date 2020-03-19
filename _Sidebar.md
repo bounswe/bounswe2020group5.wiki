@@ -22,7 +22,7 @@
 * [Project Requirements](https://github.com/bounswe/bounswe2020group5/wiki/requirements)
 * [Questions To Customer](https://github.com/bounswe/bounswe2020group5/wiki/Project-Questions)
 * [User Scenarios and Mockups](https://github.com/bounswe/bounswe2020group5/wiki/User-Scenarios-and-Mockups)
-* [UML Diagrams]
+* [Use Case Diagram](https://github.com/bounswe/bounswe2020group5/wiki/Use-Case-Diagram)
 ## 📝 Meeting Notes
 * [Meeting #1 (13.02.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-%231)
 * [Meeting #2 (19.02.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-%232)
