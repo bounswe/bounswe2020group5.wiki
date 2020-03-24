@@ -9,6 +9,8 @@
 *  **Sign Up:** Creating an account to be a member of application
 *  **User:** A person that interacts with the application
 *  **Docker:** It is a tool designed to make it easier to create, deploy, and run applications by using containers.
+*  **Public Profile:** A profile type which shall be visible to all users and guests.
+*  **Private Profile:** A profile type which shall be visible to limited users and guests.
 
 ## 1. Functional Requirements
 
@@ -31,12 +33,10 @@
   * **1.1.1.2.3.** Users should be able to sign in with their Google account or Facebook account.
 
 * **1.1.1.3. Profile**
-  * **1.1.1.3.1.** Each user shall have a profile page.
+  * **1.1.1.3.1.** Vendor and customer users shall have a profile page.
   * **1.1.1.3.2.** Users shall be able to set their profile to be public or private.
-  * **1.1.1.3.3.** Public profiles shall be visible to all users and guests.
-  * **1.1.1.3.4.** If a user profile is private, then the profile shall only be visible to its followers.
-  * **1.1.1.3.5.** Vendor's profile shall contains seller rating, types of the products he sell, products' prices and a contact info.
-  * **1.1.1.3.6.** Customer's profile shall contains an address, a user info, the saved credit cards, the previous orders and the assessments about the vendors and the products.
+  * **1.1.1.3.3.** Vendor's profile shall contains user's rating, types of the products user sell, products' prices and user's contact info.
+  * **1.1.1.3.4.** Customer's profile shall contains user's address, user's info (age, sex etc.), the saved credit cards, user's previous orders and user's assessments about the vendors and the products.
   
 * **1.1.1.4. User Types**
   * **1.1.1.4.1.** Guest: A user who is using the platform but has not signed up yet.
