@@ -1,6 +1,6 @@
 
 
-Hi, I'm Kayacan.
+Hi, I'm Emre.
 
 I am a student at Boğaziçi University.
 
