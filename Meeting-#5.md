@@ -32,7 +32,7 @@
   | M. Zeynep Çayırçimen | Taking meeting notes | 12 March 2020 | 22 March 2020 23.59 |
   | Kayacan Vesek | Final check for requirements | - | 22 March 2020 23.59 |
   | Muhammed Halas | Tool selection issue | - | 22 March 2020 23.59 |
-  | Emre Hoşer | Logo design | - | 22 March 2020 23.59 |
+  | Emre Hoşer | Logo design | 30 March 2020 12.19 | 22 March 2020 23.59 |
   | Mısra, Zeynep | Designing use case diagram | 19 March 2020 | 20 March 2020 23.59 | 
   | Kayacan, Volkan, İsmet  | Designing class diagram | - | 22  March 2020 23.59 |
   | Halas, Sertay, Yaşar, Emre  | Designing sequence diagrams | - | 23  March 2020 23.59 |
