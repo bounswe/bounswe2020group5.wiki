@@ -2,3 +2,4 @@
 ![sign_in_img](https://raw.githubusercontent.com/bounswe/bounswe2020group5/master/mockup-image/sign_up_sequence.png)
 
 ## Add to Chart 
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/Add_to_Cart_Diagram.png">
