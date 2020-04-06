@@ -23,6 +23,7 @@ You can find our communication plan [here](https://github.com/bounswe/bounswe202
 * [User Scenarios and Mockups](https://github.com/bounswe/bounswe2020group5/wiki/User-Scenarios-and-Mockups)
 * [Use Case Diagram](https://github.com/bounswe/bounswe2020group5/wiki/Use-Case-Diagram)
 * [Class Diagram](https://github.com/bounswe/bounswe2020group5/wiki/Class-Diagram)
+* [Sequence Diagrams](https://github.com/bounswe/bounswe2020group5/wiki/Sequence-Diagrams)
 
 ## Meeting Notes
 * [Meeting #1 (13.02.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-%231)
