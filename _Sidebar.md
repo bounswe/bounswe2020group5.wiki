@@ -32,5 +32,6 @@
 * [Customer Meeting #1 (03.03.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Customer-Meeting-%231)
 * [Meeting #4 (04.03.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-%234)
 * [Meeting #5 (12.03.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-%235)
+* [Meeting #6 (07.04.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-%236)
 ## 📁 Research
 * [Favorite GitHub Repositories](https://github.com/bounswe/bounswe2020group5/wiki/Research-on-GitHub-repositories)
