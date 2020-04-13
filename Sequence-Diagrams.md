@@ -6,3 +6,6 @@
 
 ## Add to Chart 
 <img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/Add_to_Cart_Diagram.png">
+
+## Vendor add new product
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/Basic%20Sequence%20Diagram.png">
