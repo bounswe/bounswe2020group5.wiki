@@ -1,1 +1,1 @@
-<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/diagrams/UML%20Class%20CMPE352.png">
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/diagrams/Class_Diagram.png">
