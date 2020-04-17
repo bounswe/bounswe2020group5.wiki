@@ -16,7 +16,7 @@
   * Completing the missing sequence diagrams
   * Updating class diagram
   * Reading the assignment and doing the job sharing 
-  * Going over the e-mail 
+  * Going over the e-mail related to the project plan
 
 ## Discussion Notes
   * Missing diagrams will definitely be completed.
