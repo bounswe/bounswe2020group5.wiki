@@ -1,1 +1,1 @@
-<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/copy2%20(2).png">
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/diagrams/Use_Case_Diagram.png">
