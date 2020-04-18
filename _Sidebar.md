@@ -35,5 +35,6 @@
 * [Meeting #4 (04.03.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-%234)
 * [Meeting #5 (12.03.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-%235)
 * [Meeting #6 (07.04.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-%236)
+* [Meeting #7 (17.04.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-%237)
 ## 📁 Research
 * [Favorite GitHub Repositories](https://github.com/bounswe/bounswe2020group5/wiki/Research-on-GitHub-repositories)
