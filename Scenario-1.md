@@ -61,39 +61,39 @@
 
 ##### Zeynep chose a famous vendor brand and price range.
 
-<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/Filtering_Senario_1.png">
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/Scenario_1/Filtering_Senario_1.png">
 
 ##### Zeynep analyzed the product and then pressed add to cart button.
 
-<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/looking_to_item.png">
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/Scenario_1/looking_to_item.png">
 
 
 ##### Directed to sign-in page
 
-<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/log%20in%20copy.png">
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/Scenario_1/log%20in%20copy.png">
 
 
 ##### Navigation to register page
 
-<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/registerpage.png">
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/Scenario_1/registerpage.png">
 
 ##### Verification page
 
-<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/verificationpage.png">
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/Scenario_1/verificationpage.png">
 
 ##### Payment page
 
-<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/buying_1.png">
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/Scenario_1/buying_1.png">
 
 ##### Delivery page
 
-<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/writing_address.png">
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/Scenario_1/writing_address.png">
 
 ##### Credit Card page
 
-<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/Complate_shopping.png">
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/Scenario_1/Complate_shopping.png">
 
 ##### Complete shopping page
 
-<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/completepage.png">
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/Scenario_1/completepage.png">
 
