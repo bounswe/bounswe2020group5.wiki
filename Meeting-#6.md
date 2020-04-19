@@ -31,6 +31,6 @@
   | --- | --- | --- | --- |
   | M. Zeynep Çayırçimen | Taking meeting notes | 8 April 2020 | 13 April 2020 23.59 |
   | İsmet Sarı | Categorizing the files | - | 13 April 2020 23.59 |
-  | Kayacan Vesek, İsmet Sarı, Volkan Bulca | Updating class diagram | - | 13 April 2020 23.59 |
+  | Kayacan Vesek, İsmet Sarı, Volkan Bulca | Updating class diagram | 13 April 2020 | 13 April 2020 23.59 |
   | M. Emre Demir| Adding project logo | - | 13 April 2020 23.59 |
-  | Halas, Sertay, Yaşar, Emre  | Creating missing sequence diagrams | 13 April 2020| 13 April 2020 23.59 |
+  | Halas, Sertay, Yaşar, Emre  | Creating missing sequence diagrams | 13 April 2020 | 13 April 2020 23.59 |
