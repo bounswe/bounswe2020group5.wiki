@@ -50,13 +50,13 @@ Asuman is already logged in to the platform.
 
 ##### Mock 2.1 : Asuman entered the website and saw all her product stock
 
-<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/my-stock.png">
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/Scenario_2/my-stock.png">
 
 ##### Mock 2.2 : Asuman clicked add new product button
 
-<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/add%20new%20product.png">
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/Scenario_2/add%20new%20product.png">
 
 ##### Mock 2.3 : Asuman searched for her product
 
 
-<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/search.png">
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/Scenario_2/search.png">
