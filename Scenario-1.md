@@ -57,7 +57,7 @@
 
 ##### Zeynep entered the website and saw all the related product
 
-<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/Entering_the_site.png">
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/Scenario_1/Entering_the_site.png">
 
 ##### Zeynep chose a famous vendor brand and price range.
 
