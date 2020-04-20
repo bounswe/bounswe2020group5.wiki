@@ -20,7 +20,9 @@
 
 ## 📜 Communication Plan
 * [Communication Plan](https://github.com/bounswe/bounswe2020group5/wiki/Communication-Plan)
-## 📜 [Project Plan](https://github.com/bounswe/bounswe2020group5/wiki/Project-Plan)
+## 📜 Project Plan
+* [Project Plan](https://github.com/bounswe/bounswe2020group5/wiki/Project-Plan)
+* Responsibility Assignment Matrix (RAM)
 ## 💻 Project
 * [Project Requirements](https://github.com/bounswe/bounswe2020group5/wiki/requirements)
 * [Questions To Customer](https://github.com/bounswe/bounswe2020group5/wiki/Project-Questions)
