@@ -18,9 +18,9 @@
  these people did not show up.--->
 </details>
 
-* [Communication Plan](https://github.com/bounswe/bounswe2020group5/wiki/Communication-Plan)
+
 ## 📜 Project Plan
-* [Project Plan](https://github.com/bounswe/bounswe2020group5/wiki/Project-Plan)
+* [Communication Plan](https://github.com/bounswe/bounswe2020group5/wiki/Communication-Plan)
 * [Responsibility Assignment Matrix (RAM)](https://github.com/bounswe/bounswe2020group5/blob/master/Project%20Plan%20-RAM.pdf)
 ## 💻 Project
 * [Project Requirements](https://github.com/bounswe/bounswe2020group5/wiki/requirements)
