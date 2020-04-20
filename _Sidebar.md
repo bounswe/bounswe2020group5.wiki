@@ -20,6 +20,7 @@
 
 ## 📜 Project Plan
 * [Communication Plan](https://github.com/bounswe/bounswe2020group5/wiki/Communication-Plan)
+* [Project Plan](https://github.com/bounswe/bounswe2020group5/wiki/Project-Plan)
 ## 💻 Project
 * [Project Requirements](https://github.com/bounswe/bounswe2020group5/wiki/requirements)
 * [Questions To Customer](https://github.com/bounswe/bounswe2020group5/wiki/Project-Questions)
