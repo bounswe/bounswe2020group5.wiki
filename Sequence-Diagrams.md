@@ -5,7 +5,7 @@
 ![sign_in_img](https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/diagrams/sign_up_sequence_diagram.png)
 
 ## Add to Cart 
-<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/diagrams/Add_to_Cart_Diagram.png">
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/project_plan/plan1.png">
 
 ## Remove from Cart 
 <img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/diagrams/Remove_from_Cart_Diagram.png">
