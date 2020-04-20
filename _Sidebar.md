@@ -1,4 +1,4 @@
-## 🏠 **[Group 5 Homepage](https://github.com/bounswe/bounswe2020group5/wiki)** 
+## 🏠 **[Group 5](https://github.com/bounswe/bounswe2020group5/wiki)** 
 <details>
  <summary><strong> 👨‍👧‍👦 Group Members</strong></summary>
 
@@ -18,7 +18,6 @@
  these people did not show up.--->
 </details>
 
-## 📜 Communication Plan
 * [Communication Plan](https://github.com/bounswe/bounswe2020group5/wiki/Communication-Plan)
 ## 📜 Project Plan
 * [Project Plan](https://github.com/bounswe/bounswe2020group5/wiki/Project-Plan)
