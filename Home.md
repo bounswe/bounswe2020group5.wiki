@@ -14,9 +14,12 @@
 <!---* Umut Kocasarı
 * Egemen Kaplan--->
 
-## Plans
-You can find our communication plan [here](https://github.com/bounswe/bounswe2020group5/wiki/Communication-Plan).
-You can find our project plan and RAM [here](https://github.com/bounswe/bounswe2020group5/wiki/Project-Plan).
+## Communication Plan
+* You can find our communication plan [here](https://github.com/bounswe/bounswe2020group5/wiki/Communication-Plan).
+
+## Project Plan
+* You can find our project plan [here](https://github.com/bounswe/bounswe2020group5/wiki/Project-Plan).
+* You can find our Responsibility Assignment Matrix (RAM) [here](https://github.com/bounswe/bounswe2020group5/blob/master/Project%20Plan%20-RAM.pdf).
 
 ## Project
 * [Project Requirements](https://github.com/bounswe/bounswe2020group5/wiki/requirements)
