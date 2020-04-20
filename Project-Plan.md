@@ -1,3 +1,3 @@
 # Project Plan
-# [RAM](https://github.com/bounswe/bounswe2020group5/blob/master/CMPE352_Spring20192020_ECommercePlatform.pdf).
+# [RAM](https://github.com/bounswe/bounswe2020group5/blob/master/Project%20Plan%20-RAM.pdf).
 
