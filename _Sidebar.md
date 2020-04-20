@@ -18,7 +18,7 @@
  these people did not show up.--->
 </details>
 
-## 📜 [Communication Plan](https://github.com/bounswe/bounswe2020group5/wiki/Communication-Plan)
+## 📜 Communication Plan
 * [Communication Plan](https://github.com/bounswe/bounswe2020group5/wiki/Communication-Plan)
 ## 📜 [Project Plan](https://github.com/bounswe/bounswe2020group5/wiki/Project-Plan)
 ## 💻 Project
