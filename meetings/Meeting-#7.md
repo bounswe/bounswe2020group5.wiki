@@ -29,7 +29,7 @@
   | Person | Action | Completion Time | Deadline |
   | --- | --- | --- | --- |
   | M. Zeynep Çayırçimen | Taking meeting notes | 18 April 2020 | 20 April 2020 23.59 |
-  | M. Zeynep Çayırçimen, Mısra Yavuz | Project plan - part 1 | 18 April  | 19 April 2020 09.00 |
-  | Sertay Akpınar, Yaşar Selçuk Çalışkan | Project plan - part 2 | - | 19 April 2020 23.59 |
-  | Kayacan Vesek, Emre Demir | Project plan - part 3 | 19 April | 19 April 2020 23.59 |
-  | Emre Hoşer, İsmet Sarı, Muhammed Halas, Volkan Bulca | Creating responsbility assignment matrix | - | 20 April 2020 23.59 |
+  | M. Zeynep Çayırçimen, Mısra Yavuz | Project Plan - Part 1 | 18 April 2020 | 19 April 2020 09.00 |
+  | Sertay Akpınar, Yaşar Selçuk Çalışkan | Project Plan - Part 2 | - | 19 April 2020 23.59 |
+  | Kayacan Vesek, Emre Demir | Project Plan - Part 3 | 19 April 2020 | 19 April 2020 23.59 |
+  | Emre Hoşer, İsmet Sarı, Muhammed Halas, Volkan Bulca | Creating responsbility assignment matrix | 20 April 2020 | 20 April 2020 23.59 |
