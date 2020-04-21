@@ -2,16 +2,16 @@
 <details>
  <summary><strong> 👨‍👧‍👦 Group Members</strong></summary>
 
- * **[Kayacan Vesek (Communicator)](https://github.com/bounswe/bounswe2020group5/wiki/Kayacan-Vesek)**
- * **[Sertay Akpınar](https://github.com/bounswe/bounswe2020group5/wiki/Sertay-Akp%C4%B1nar)**
- * **[Muhammed Halas](https://github.com/bounswe/bounswe2020group5/wiki/Muhammed-Halas)**
- * **[Emre Hoşer](https://github.com/bounswe/bounswe2020group5/wiki/Emre-Hoser)**
- * **[İsmet Sarı](https://github.com/bounswe/bounswe2020group5/wiki/sarismet)**
- * **[Volkan Bulca](https://github.com/bounswe/bounswe2020group5/wiki/Volkan-Bulca)**
- * **[Mısra Yavuz](https://github.com/bounswe/bounswe2020group5/wiki/Mısra-Yavuz)**
- * **[M.Emre Demir](https://github.com/bounswe/bounswe2020group5/wiki/M.-Emre-Demir)**
- * **[Yaşar Selçuk Çalışkan](https://github.com/bounswe/bounswe2020group5/wiki/Yasar-Selcuk-Caliskan)**
- * **[M. Zeynep Çayırçimen](https://github.com/bounswe/bounswe2020group5/wiki/M.-Zeynep-%C3%87ay%C4%B1r%C3%A7imen)**
+ * **[Kayacan Vesek (Communicator)](https://github.com/bounswe/bounswe2020group5/wiki/people/Kayacan-Vesek)**
+ * **[Sertay Akpınar](https://github.com/bounswe/bounswe2020group5/wiki/people/Sertay-Akp%C4%B1nar)**
+ * **[Muhammed Halas](https://github.com/bounswe/bounswe2020group5/wiki/people/Muhammed-Halas)**
+ * **[Emre Hoşer](https://github.com/bounswe/bounswe2020group5/wiki/people/Emre-Hoser)**
+ * **[İsmet Sarı](https://github.com/bounswe/bounswe2020group5/wiki/people/sarismet)**
+ * **[Volkan Bulca](https://github.com/bounswe/bounswe2020group5/wiki/people/Volkan-Bulca)**
+ * **[Mısra Yavuz](https://github.com/bounswe/bounswe2020group5/wiki/people/Mısra-Yavuz)**
+ * **[M.Emre Demir](https://github.com/bounswe/bounswe2020group5/wiki/people/M.-Emre-Demir)**
+ * **[Yaşar Selçuk Çalışkan](https://github.com/bounswe/bounswe2020group5/wiki/people/Yasar-Selcuk-Caliskan)**
+ * **[M. Zeynep Çayırçimen](https://github.com/bounswe/bounswe2020group5/wiki/people/M.-Zeynep-%C3%87ay%C4%B1r%C3%A7imen)**
 
  <!---* **Umut Kocasarı**
  * **Egemen Kaplan**
