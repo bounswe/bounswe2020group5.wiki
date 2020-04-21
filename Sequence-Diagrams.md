@@ -12,3 +12,7 @@
 
 ## Vendor add new product
 <img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/diagrams/Basic%20Sequence%20Diagram.png">
+
+## Customer make order
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/diagrams/sequence_make_order.png">
+
