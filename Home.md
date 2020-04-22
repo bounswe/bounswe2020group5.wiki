@@ -19,7 +19,7 @@
 
 ## Project Plan
 * You can find our project plan [here](https://github.com/bounswe/bounswe2020group5/wiki/Project-Plan).
-* You can find our Responsibility Assignment Matrix (RAM) [here](https://github.com/bounswe/bounswe2020group5/blob/master/Project%20Plan%20-RAM.pdf).
+* You can find our Responsibility Assignment Matrix (RAM) [here](https://github.com/bounswe/bounswe2020group5/wiki/Responsibility-Assignment-Matrix-(RAM)).
 
 ## Project
 * [Project Requirements](https://github.com/bounswe/bounswe2020group5/wiki/requirements)
