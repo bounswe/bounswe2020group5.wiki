@@ -1,1 +1,1 @@
-Image will be added soon.
+![](https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/RAM.png)
