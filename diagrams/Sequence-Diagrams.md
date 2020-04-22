@@ -16,3 +16,6 @@
 ## Customer make order
 <img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/diagrams/sequence_make_order.png">
 
+## Search
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/diagrams/search_sequence_diagram.png">
+
