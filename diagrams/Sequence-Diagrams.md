@@ -19,3 +19,9 @@
 ## Search
 <img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/diagrams/search_sequence_diagram.png">
 
+## Create Chat
+<img src="https://raw.githubusercontent.com/bounswe/bounswe2020group5/master/mockup-image/diagrams/Registered%20User%20Create%20Chat.png">
+
+## Create Comment
+<img src="https://raw.githubusercontent.com/bounswe/bounswe2020group5/master/mockup-image/diagrams/Customer%20Create%20Comment.png">
+
