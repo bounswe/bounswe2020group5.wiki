@@ -1,7 +1,7 @@
 ## TABLE
 | Member Name | Contributions |
 | --- | --- |
-| Kayacan Vesek | *asd |
+| Kayacan Vesek ||
 | Emre Hoşer ||
 | Volkan Bulca ||
 | M. Zeynep Çayırçimen ||
