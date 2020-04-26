@@ -23,10 +23,11 @@
   * After the PS, we will have another meeting for API and Milestone2 report.
   * Milestone1 parts are shared.
   * Volkan, Sertay and Emre will write Executive Summary.
-  * İsmet and Emre Hoşer will prepare the deliverables table.
+  * İsmet and Emre Hoşer will prepare list and status of deliverables.
   * Mısra will write Evaluation of tools.
   * Zeynep will prepare the table for Work done by each member and everyone will fill the table itself.
-
+  * Kayacan will put together Milestone1 report and all deliverables.
+  * Kayacan will upload the Milestone1 to Moodle.
 ## Actions
   | Person | Action | Completion Time | Deadline |
   | --- | --- | --- | --- |
@@ -38,5 +39,6 @@
   | M. Zeynep Çayırçimen | Preparing Work done by members table | - | 28 April 2020 23.59 |
   | Everybody | Filling the Work done table | - | 28 April 2020 23.59 |
   | Volkan Bulca | Adding logo to Wiki and project description | - | 28 April 2020 23.59 |
+  | Kayacan Vesek | Putting together report and deliverables | - | 28 April 2020 23.59 |
   | Muhammed Halas | Organizing/Managing the issues | - | 28 April 2020 23.59 |
   
