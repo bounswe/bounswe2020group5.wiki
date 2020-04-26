@@ -36,7 +36,7 @@
   | Sertay Akpınar | Writing project status | - | 28 April 2020 23.59 |
   | Emre Demir | Writing moving forward part | - | 28 April 2020 23.59 |
   | İsmet Sarı, Emre Hoşer | Preparing deliverables | - | 28 April 2020 23.59 |
-  | M. Zeynep Çayırçimen | Preparing Work done by members table | - | 28 April 2020 23.59 |
+  | M. Zeynep Çayırçimen | Preparing Work done by members table | 26 April 2020 | 28 April 2020 23.59 |
   | Everybody | Filling the Work done table | - | 28 April 2020 23.59 |
   | Volkan Bulca | Adding logo to Wiki and project description | - | 28 April 2020 23.59 |
   | Kayacan Vesek | Putting together report and deliverables | - | 28 April 2020 23.59 |
