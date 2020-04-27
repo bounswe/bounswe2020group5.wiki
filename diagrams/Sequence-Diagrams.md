@@ -25,3 +25,6 @@
 ## Create Comment
 <img src="https://raw.githubusercontent.com/bounswe/bounswe2020group5/master/mockup-image/diagrams/Customer%20Create%20Comment.png">
 
+## Customer Cancel an Order
+<img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/diagrams/Customer%20cancel%20an%20order.PNG">
+
