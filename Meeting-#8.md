@@ -33,7 +33,7 @@
   | --- | --- | --- | --- |
   | M. Zeynep Çayırçimen | Taking meeting notes | 26 April 2020 |  28 April 2020 23.59 |
   | Volkan Bulca | Writing project description | - | 28 April 2020 23.59 |
-  | Sertay Akpınar | Writing project status | - | 28 April 2020 23.59 |
+  | Sertay Akpınar | Writing project status | 2 May 2020 | 28 April 2020 23.59 |
   | Emre Demir | Writing moving forward part | - | 28 April 2020 23.59 |
   | İsmet Sarı, Emre Hoşer | Preparing deliverables | - | 28 April 2020 23.59 |
   | M. Zeynep Çayırçimen | Preparing Work done by members table | 26 April 2020 | 28 April 2020 23.59 |
