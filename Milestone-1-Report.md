@@ -1,4 +1,4 @@
-# **Executive Summar`**
+# **Executive Summary**
 
 ## Project Status
 
@@ -10,4 +10,4 @@ Third, we created user scenarios and mockups related to these scenarios. Thanks 
 
 Fourth, we started to work on software design of the project. We prepared project diagrams in an object-oriented manner to shed light on how the project will be done. These diagrams are consisting of use case diagram, sequence diagrams and class diagram. Since software design is one of most important parts of the project, we spent a 2-3 weeks working on it.
 
-Last, we prepared our project plan which also includes the future part of the project. We created the RAM (Responsiblity Assignment Matrix) to see each person’s responsibilities and contribution to the project. We revised what has been done each week and discussed if there is anything to be add or change. Each one us documented our contribution to the project. So far, we can proudly say that we overcame the difficulties encountered during the process and completed all of the duties.
+Last, we prepared our project plan which also includes the future part of the project. We created the RAM (Responsibility Assignment Matrix) to see each person’s responsibilities and contribution to the project. We revised what has been done each week and discussed if there is anything to be add or change. Each one us documented our contribution to the project. So far, we can proudly say that we overcame the difficulties encountered during the process and completed all of the duties.
