@@ -24,7 +24,7 @@
   * First part of the project plan will be done by Mısra and Zeynep.
   * Second part of the project plan will be done by Sertay and Yaşar.
   * Third part of the project plan will be done by Kayacan and Emre Demir.
-  * Responsbility assignment matrix will be created by Emre Hoşer, İsmet, Muhammed Halas, and Volkan.
+  * Responsibility assignment matrix will be created by Emre Hoşer, İsmet, Muhammed Halas, and Volkan.
 ## Actions
   | Person | Action | Completion Time | Deadline |
   | --- | --- | --- | --- |
