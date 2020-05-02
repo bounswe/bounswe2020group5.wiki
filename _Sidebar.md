@@ -43,4 +43,4 @@
 ## 📁 Research
 * [Favorite GitHub Repositories](https://github.com/bounswe/bounswe2020group5/wiki/Research-on-GitHub-repositories)
 ## 📈 Milestones
-[Milestone 1 Report](https://github.com/bounswe/bounswe2020group5/wiki/MILESTONE-1-REPORT)
+* [Milestone 1 Report](https://github.com/bounswe/bounswe2020group5/wiki/MILESTONE-1-REPORT)
