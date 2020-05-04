@@ -7,7 +7,7 @@ Bupazar's functionalities changes for various user types. A non-registered user 
 
 Last but not least, while implementation of the bupazar platform, W3C standards for web must be followed and the ethical considerations must be taken into account. Privacy of all users are important. Bupazar platform requires for customers and vendors to share some personal as well as payment, credit card and bank account information with the system so that the purchases and the shipments are done. Therefore, during sign up phase, the system asks both customers and vendors to accept the terms of use document that follows all the rules that GDPR and KVKK oblige. All registered users are expected to read the that document before signing up.
 
-For more detailed information and functionalities, please refer to Requirements Section in our GitHub page.
+For more detailed information and functionalities, please refer to Project Requirements section in our GitHub wiki page.
 
 ## Project Status
 
