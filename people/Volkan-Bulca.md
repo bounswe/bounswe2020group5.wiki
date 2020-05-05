@@ -1,4 +1,12 @@
-## Volkan's Page
+## About Me
+Hi, My name is Volkan BULCA and I'm an undergraduate computer engineering student at Bogazici University. My personal interests are Machine Learning and AI, although I have a very little information about those topics.
 
-Hi I’m Volkan. I’m a computer engineering student in Bogazici University.
-You can contact me via: volkan.bulca98@gmail.com
+## Skills
+* Java
+* Python
+* C/C++
+* Android Development
+
+## Contact
+* **E-mail:** volkan.bulca98@gmail.com
+* **Github:** [Volkan BULCA](https://github.com/volkanbulca)
