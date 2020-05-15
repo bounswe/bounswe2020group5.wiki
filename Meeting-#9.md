@@ -29,7 +29,7 @@
 ## Actions
   | Person | Action | Completion Time | Deadline |
   | --- | --- | --- | --- |
-  | M. Zeynep Çayırçimen | Taking meeting notes | 10 May 2020 | 18 May 2020 23.59 |
+  | M. Zeynep Çayırçimen | Taking meeting notes | 16 May 2020 | 18 May 2020 23.59 |
   | Everybody | Searching APIs related to our project | - | 18 May 2020 23.59 |
   | Muhammed Halas | Creating survey for API language | 11 May 2020 | 18 May 2020 23.59 |
   | Kayacan Vesek | Creating practice-app folder | 11 May 2020 | 18 May 2020 23.59 |
