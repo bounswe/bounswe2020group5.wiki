@@ -37,5 +37,6 @@
   | Mısra Yavuz | Implementing mentioned tweets of a vendor by a critic | - | 26 May 2020 23.59 |
   | Zeynep Çayırçimen | Implementing search trend for a product | 18 May 2020 | 26 May 2020 23.59 |
   | Volkan Bulca | Implementing search trend for a vendor| - | 26 May 2020 23.59 |
+  | Yaşar Selçuk Çalışkan | Implementing exchange rates| - | 26 May 2020 23.59 |
   | M. Emre Demir, Muhammed Halas | Implementing top 20 ratings of a product | - | 26 May 2020 23.59 |
   | Kayacan Vesek, Sertay Akpınar | Implementing front-end part | - | 26 May 2020 23.59 |
