@@ -26,6 +26,7 @@
   * Zeynep will implement search trend of the last month for a certain product.
   * Volkan will implement search trend of the last month for a certain vendor.
   * M.Emre Demir and Muhammed Halas will implement searching top 20 ratings of a certain product.
+  * Yaşar will implement exchange rates endpoint.
   * Kayacan and Sertay will implement the front-end part.
 
 ## Actions
