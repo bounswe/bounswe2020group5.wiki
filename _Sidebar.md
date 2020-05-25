@@ -42,6 +42,8 @@
 * [Meeting #8 (25.04.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-%238)
 * [Meeting #9 (10.05.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-%239)
 * [Meeting #10 (13.05.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-%2310)
+* [Meeting #11 (25.05.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-%2311)
+
 ## 📁 Research
 * [Favorite GitHub Repositories](https://github.com/bounswe/bounswe2020group5/wiki/Research-on-GitHub-repositories)
 ## 📈 Milestones
