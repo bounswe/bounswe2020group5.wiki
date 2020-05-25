@@ -18,7 +18,7 @@ We are the group 5 gathered for the course CMPE352 Fundamentals of Software Engi
 * [M. Zeynep Çayırçimen](https://github.com/bounswe/bounswe2020group5/wiki/M.-Zeynep-%C3%87ay%C4%B1r%C3%A7imen)
 * [M.Emre Demir](https://github.com/bounswe/bounswe2020group5/wiki/M.-Emre-Demir)
 
-## Communication Plan
+## 📱 Communication Plan
 * You can find our communication plan [here](https://github.com/bounswe/bounswe2020group5/wiki/Communication-Plan).
 
 ## 📜 Project Plan
@@ -35,6 +35,10 @@ We are the group 5 gathered for the course CMPE352 Fundamentals of Software Engi
 
 ## 📁 Research
 * [Favorite GitHub Repositories](https://github.com/bounswe/bounswe2020group5/wiki/Research-on-GitHub-repositories)
+
+## 📈 Milestones
+* [Milestone 1 Report](https://github.com/bounswe/bounswe2020group5/blob/master/deliverables/M1-Group5.pdf)
+* [Milestone 2 Report]
 
 ## 📝  Meeting Notes
 * [Meeting #1 (13.02.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-%231)
