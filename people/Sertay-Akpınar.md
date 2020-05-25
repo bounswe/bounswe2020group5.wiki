@@ -1,4 +1,4 @@
-<a href="url"><img src="https://github.com/sertayy/personal-html-website/blob/master/project-ibabe/family/sertay.jpeg" height="225" width="225"></a>
+<img src="https://avatars3.githubusercontent.com/u/44103341?s=400&u=eadfbe24af748d86439c1b79c6b8bb3f1ea02026&v=4">
 
 Hi, I'm Sertay.
 
