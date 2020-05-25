@@ -1,5 +1,15 @@
 Hi, I'm Sertay.
 
-I am a student at Boğaziçi University. You can check out my LinkedIn profile here.
+I am a student at Boğaziçi University. 
 
-Contact me: sertayakpinar@gmail.com
+## Programming Languages
+* C++
+* Python
+* Java 
+##
+
+## Contact me
+
+* [LinkedIn](https://www.linkedin.com/in/sertay-akp%C4%B1nar-004b06155/)
+* [GitHub](https://github.com/sertayy)
+* sertayakpinar@gmail.com
