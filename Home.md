@@ -32,6 +32,7 @@ We are the group 5 gathered for the course CMPE352 Fundamentals of Software Engi
 * [Use Case Diagram](https://github.com/bounswe/bounswe2020group5/wiki/Use-Case-Diagram)
 * [Class Diagram](https://github.com/bounswe/bounswe2020group5/wiki/Class-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2020group5/wiki/Sequence-Diagrams)
+* [Description of APIs introduced](https://github.com/bounswe/bounswe2020group5/wiki/Description-of-APIs-introduced)
 
 ## 📁 Research
 * [Favorite GitHub Repositories](https://github.com/bounswe/bounswe2020group5/wiki/Research-on-GitHub-repositories)
