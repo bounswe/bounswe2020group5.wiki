@@ -8,6 +8,6 @@
 
 * **Yaşar Selçuk Çalışkan**: I implemented [exchangerates](https://github.com/bounswe/bounswe2020group5/blob/exchangeRates/practice-app/back-end/routes/exchangerates.js) endpoint. It makes an HTTP request to the exchange rates API I used and sends the results to the front-end. I used a promise-based HTTP client for node.js called Axios. Using Axios, real-time exhchange rates for 33 currencies based on the Turkish lira are obtained.
 
-  * İsmet Sarı 
+* **İsmet Sarı**: I implemented [twittercomments](https://github.com/bounswe/bounswe2020group5/blob/master/practice-app/back-end/routes/twittercomments.js) endpoint. It requires from user only what parameter which is the name of product and search all 100 tweets and takes all of them with text and other properties of the tweets. After all sort the tweets by the number of favorite count and return the top 10 popular tweets. 
   * Muhammed Halas
   * M. Emre Demir
