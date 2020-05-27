@@ -39,7 +39,7 @@ We are the group 5 gathered for the course CMPE352 Fundamentals of Software Engi
 
 ## 📈 Milestones
 * [Milestone 1 Report](https://github.com/bounswe/bounswe2020group5/blob/master/deliverables/M1-Group5.pdf)
-* [Milestone 2 Report]
+* [Milestone 2 Report](https://github.com/bounswe/bounswe2020group5/blob/master/deliverables/M2-Group5.pdf)
 
 ## 📝  Meeting Notes
 * [Meeting #1 (13.02.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-%231)
