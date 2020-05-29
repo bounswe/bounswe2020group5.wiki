@@ -42,4 +42,4 @@
   | Yaşar Selçuk Çalışkan | Implementing exchange rates| 25 May 2020 | 26 May 2020 23.59 |
   | Sertay Akpınar | Implementing follower count of a user| 24 May 2020 | 26 May 2020 23.59 |
   | M. Emre Demir, Muhammed Halas | Implementing top 20 ratings of a product | - | 26 May 2020 23.59 |
-  | Kayacan Vesek, Sertay Akpınar | Implementing front-end part | - | 26 May 2020 23.59 |
+  | Kayacan Vesek, Sertay Akpınar | Implementing front-end part | 26 May 2020 | 26 May 2020 23.59 |
