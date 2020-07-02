@@ -260,7 +260,7 @@
 
 
 * **2.5.1** The system must maintain itself every Monday between 3.00 am and 3.05 am regularly.
-* **2.5.2** Every user shall receive an alert message 1 hour before the maintenance of the system stars.  
+* **2.5.2** Every user shall receive an alert message 1 hour before the maintenance of the system starts.  
 
 </details>
 
