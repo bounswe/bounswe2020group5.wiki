@@ -1,5 +1,5 @@
 ## About Me
-Hi, My name is Yusuf Yüksel and I'm an senior undergraduate computer engineering student at Boğaziçi University. I have interest in Machine Learning, Natural Language Processing and Low Latency System Design.
+Hi, My name is Yusuf Yüksel and I'm a senior undergraduate computer engineering student at Boğaziçi University. I have interest in Machine Learning, Natural Language Processing and Low Latency System Design.
 
 ## Skills
 * C++
