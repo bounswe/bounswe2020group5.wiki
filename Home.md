@@ -17,6 +17,7 @@ We are the group 5 gathered for the course CMPE352 Fundamentals of Software Engi
 * [Yaşar Selçuk Çalışkan](https://github.com/bounswe/bounswe2020group5/wiki/Yasar-Selcuk-Caliskan)
 * [M. Zeynep Çayırçimen](https://github.com/bounswe/bounswe2020group5/wiki/M.-Zeynep-%C3%87ay%C4%B1r%C3%A7imen)
 * [M.Emre Demir](https://github.com/bounswe/bounswe2020group5/wiki/M.-Emre-Demir)
+* [Yusuf Yüksel](https://github.com/bounswe/bounswe2020group5/wiki/Yusuf-Yuksel)
 
 ## 📱 Communication Plan
 * You can find our communication plan [here](https://github.com/bounswe/bounswe2020group5/wiki/Communication-Plan).
