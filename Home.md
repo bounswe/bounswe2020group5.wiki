@@ -4,6 +4,12 @@
 ## About
 We are the group 5 gathered for the course CMPE352 Fundamentals of Software Engineering. In this course, we will create an E-Commerce Platform in accordance with our customer's desires. This platform enables users to sell or buy all kind of products(e.g., electronic, home). 
 
+We decide to use following frameworks in our project:
+Frontend: React
+Backend: Django
+Mobil: Kotlin
+Database: MongoDB
+
 <img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/Group_Photo.jpg">
 
 ## 👨‍👧‍👦 Group Members
