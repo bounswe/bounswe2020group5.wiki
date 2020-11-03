@@ -203,9 +203,9 @@
 <details>
 <summary> <strong>2.1. Protocol</strong> </summary>
 
-* **2.1.1.** The system should meet the standards written in the W3C protocol.
+* **2.1.1.** The system shall meet the standards written in the W3C protocol.
 
-* **2.1.2.** The system should follow the W3C Activity Streams protocol.
+* **2.1.2.** The system shall follow the W3C Activity Streams protocol.
 
 
 
@@ -216,9 +216,9 @@
 <details>
 <summary> <strong>2.2. Ethical Issues </strong> </summary>
 
-* **2.2.1.** When users sign up they should accept Privacy Policy.
-* **2.2.2.** When users sign up they should accept Terms of Use.
-* **2.2.3.** User data should be processed according to the rules specified by GDPR and KVKK.
+* **2.2.1.** When users sign up they must accept Privacy Policy.
+* **2.2.2.** When users sign up they must accept Terms of Use.
+* **2.2.3.** User data shall be processed according to the rules specified by GDPR and KVKK.
 
 
 </details>
