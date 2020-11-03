@@ -57,7 +57,7 @@
   * **1.1.2.2.1.** Users shall be able to comment on the products.
 
 * **1.1.2.3. Search**
-  * **1.1.2.3.1.** Users shall be able to search for products and vendors. See 1.5 for more info.
+  * **1.1.2.3.1.** Users shall be able to search for products and vendors. See 1.1.5 for more info.
 
 * **1.1.2.4. Communication**
   * **1.1.2.4.1.** Users shall be able to communicate with vendors through direct messaging.
@@ -73,7 +73,7 @@
   * **1.1.2.6.4.** Customers shall be able to delete their lists.
 
 * **1.1.2.7. Orders**
-  * **1.1.2.7.1.** Customers shall be able to make and cancel orders and follow their orders. See 1.3 and 1.4 for more info.
+  * **1.1.2.7.1.** Customers shall be able to make and cancel orders and follow their orders. See 1.1.3 and 1.1.4 for more info.
   
 
 
