@@ -17,12 +17,11 @@
 <ul>
 
 <details>
-<summary> <strong>1.1 User Requirements</strong> </summary>
+<summary> <strong>1.1. User Requirements</strong> </summary>
 
-<details>
-<summary> <strong>1.1.1 User Basics </strong> </summary>
+<summary> <strong>1.1.1. User Basics </strong> </summary>
 
-* **1.1.1.1 Sign Up**
+* **1.1.1.1. Sign Up**
   * **1.1.1.1.1.** Guests shall be able to sign up as a customer by providing their name, surname, e-mail address, choosing a password and a user name.
   * **1.1.1.1.2.** Guests should be able to sign up with their Google or Facebook account.
   * **1.1.1.1.3.** Guests shall be able to sign up as a vendor by providing their name, surname, e-mail address, choosing a password, a user name and their location (at least one).
@@ -42,12 +41,10 @@
   * **1.1.1.4.1.** Guest: A user who is using the platform but has not signed up yet.
   * **1.1.1.4.2.** Customer: A user who is able to use all the functionality of the system other than selling products.
   * **1.1.1.4.3.** Vendor: A user who is able to sell products on the platform, in addition to the features that customers have.
-  * **1.1.1.3.4.** Admin: An administrative user who is able to ban users and manage the whole system processes.
+  * **1.1.1.4.4.** Admin: An administrative user who is able to ban users and manage the whole system processes.
 
-</details>
 <br>
 
-<details>
 <summary> <strong>1.1.2. User Interactions</strong> </summary>
 
 * **1.1.2.1. Rating The Product**
@@ -76,12 +73,8 @@
   * **1.1.2.7.1.** Customers shall be able to make and cancel orders and follow their orders. See 1.1.3 and 1.1.4 for more info.
   
 
-
-
-</details>
 <br>
 
-<details>
 <summary> <strong>1.1.3. Vendor Specific Interactions </strong> </summary>
 
 * **1.1.3.1. Adding New Product**
@@ -94,23 +87,18 @@
   * **1.1.3.2.2.** Vendors shall be able to communicate with customers that text themselves through direct message.
 
 * **1.1.3.3. Product Sold by Different Vendors**
-  * **1.1.3.2.1.** Vendors shall be able to sell the same product with another vendors.
+  * **1.1.3.3.1.** Vendors shall be able to sell the same product with another vendors.
 
 * **1.1.3.4. Orders**
-  * **1.1.3.3.1.** Vendors shall be able to follow all processes about their ordered products as the customers.
-  * **1.1.3.3.2.** Vendors shall be able to cancel an order during the order processing stage.
+  * **1.1.3.4.1.** Vendors shall be able to follow all processes about their ordered products as the customers.
+  * **1.1.3.4.2.** Vendors shall be able to cancel an order during the order processing stage.
 
 * **1.1.3.5. Recommendation System**
   * **1.1.3.5.1.** Customers shall be able to be recommended based on their interactions on the platform.
 
 
-
-
-</details>
-
 <br>
 
-<details>
 <summary> <strong>1.1.4. Customers Specific Interactions </strong> </summary>
 
 * **1.1.4.1. Customers' Lists**
@@ -130,16 +118,12 @@
   * **1.1.4.4.1.** Customers shall be able to be notified about changes in products that are in their lists or favorites.
   * **1.1.4.4.2.** Customers shall be able to set alarm for a certain price and choose to be notified if the price of product goes below the chosen price.
 
-* **1.1.4.4. Recommendation System**
-  * **1.1.4.4.1.** Customers shall be able to be recommended based on their interactions on the platform.
+* **1.1.4.5. Recommendation System**
+  * **1.1.4.5.1.** Customers shall be able to be recommended based on their interactions on the platform.
  
-
-</details>
-
 
 <br>
 
-<details>
 <summary> <strong>1.1.5. Searching/Listing </strong> </summary>
 
 * **1.1.5.1. Search Bar**
@@ -151,8 +135,6 @@
 * **1.1.5.3. Sorting**
   * **1.1.5.3.1.** Users shall be able to sort products based on bestsellers, newest arrivals, price, number of customer reviews, rating, and number of comments.
 
-
-</details>
 <br>
 
 </details>
@@ -161,10 +143,9 @@
 
 
 <details>
-<summary> <strong>1.2 System Requirements </strong> </summary>
+<summary> <strong>1.2. System Requirements </strong> </summary>
 
 <ul>
-<details>
 <summary> <strong>1.2.1 Security </strong> </summary>
 
 * **1.2.1.1. Sign Up**
@@ -179,18 +160,13 @@
 * **1.2.1.3. Payment**
   * **1.2.1.3.1.** System shall ask all credit card information before any transaction if no credit card information is given or no card has already been saved. The information shall include proper card number with 16 characters, expiration date and CVV (3 character security code).
 
-</details>
 <br>
 
-
-<details>
 <summary> <strong>1.2.2. Performance </strong> </summary>
 
 * **1.2.2.1** The system shall be able to respond to requests within 10 ms in general. Maximum response time should not exceed 1s.
 * **1.2.2.2** The system shall cache frequently accessed contents to deliver faster and reduce response time. 
 
-
-</details>
 <br>
 </details>
 </ul>
