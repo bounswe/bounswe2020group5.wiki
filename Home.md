@@ -6,7 +6,7 @@ We are the group 5 gathered for the course CMPE352 Fundamentals of Software Engi
 
 We decide to use following frameworks in our project:
 
-Frontend: React
+Frontend Tool: React
 
 Backend: Django
 
@@ -33,8 +33,9 @@ Database: MongoDB
 ## 📱 Communication Plan
 * You can find our communication plan [here](https://github.com/bounswe/bounswe2020group5/wiki/Communication-Plan).
 
-## 📜 Project Plan
-* You can find our project plan [here](https://github.com/bounswe/bounswe2020group5/wiki/Project-Plan).
+## 📜 Project Plans
+* You can find our 352-project plan [here](https://github.com/bounswe/bounswe2020group5/blob/master/project-plans/352/projectPlan.pdf).
+* You can find our 451-project plan [here](https://github.com/bounswe/bounswe2020group5/blob/master/project-plans/451/project-plan-451.pdf).
 * You can find our Responsibility Assignment Matrix (RAM) [here](https://github.com/bounswe/bounswe2020group5/wiki/Responsibility-Assignment-Matrix-(RAM)).
 
 ## 💻  Project
