@@ -35,8 +35,8 @@
 * **1.1.1.3. Profile**
   * **1.1.1.3.1.** Vendor and customer users shall have a profile page.
   * **1.1.1.3.2.** Users shall be able to set their profile to be public or private.
-  * **1.1.1.3.3.** Vendor's profile shall contains user's rating, types of the products that user sell, products' prices and user's contact info.
-  * **1.1.1.3.4.** Customer's profile shall contains user's address, user's info (age, sex etc.), the saved credit cards, user's previous orders and user's assessments about the vendors and the products.
+  * **1.1.1.3.3.** Vendor's profile shall contain vendor's rating, types of the products that vendor sell, products' prices and vendor's contact info.
+  * **1.1.1.3.4.** Customer's profile shall contain user's address, user's info (age, sex etc.), the saved credit cards, user's previous orders and user's assessments about the vendors and the products.
   
 * **1.1.1.4. User Types**
   * **1.1.1.4.1.** Guest: A user who is using the platform but has not signed up yet.
@@ -143,13 +143,13 @@
 <summary> <strong>1.1.5. Searching/Listing </strong> </summary>
 
 * **1.1.5.1. Search Bar**
-  * **1.1.5.1.1.** Users should be able to search for both product pages and vendor profiles using the search bar. Search results should also include semantic results, similar vendors and similar products.
+  * **1.1.5.1.1.** Users shall be able to search for both product pages and vendor profiles using the search bar. Search results should also include semantic results, similar vendors and similar products.
 
 * **1.1.5.2. Filter**
-  * **1.1.5.2.1.** Users should be able to filter products based on brand, vendor, price range, rating, and discount rate.
+  * **1.1.5.2.1.** Users shall be able to filter products based on brand, vendor, price range, rating, and discount rate.
 
 * **1.1.5.3. Sorting**
-  * **1.1.5.3.1.** Users should be able to sort products based on bestsellers, newest arrivals, price, number of customer reviews, rating, and number of comments.
+  * **1.1.5.3.1.** Users shall be able to sort products based on bestsellers, newest arrivals, price, number of customer reviews, rating, and number of comments.
 
 
 </details>
@@ -259,7 +259,7 @@
 <summary> <strong>2.5. Accessibility </strong> </summary>
 
 
-* **2.5.1** The system must maintain itself every Monday between 3.00 am and 3.05 am regularly.
+* **2.5.1** The system shall maintain itself every Monday between 3.00 am and 3.05 am regularly.
 * **2.5.2** Every user shall receive an alert message 1 hour before the maintenance of the system starts.  
 
 </details>
