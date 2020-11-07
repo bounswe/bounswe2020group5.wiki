@@ -14,7 +14,7 @@ Mobile: Kotlin
 
 Database: MongoDB
 
-## Frontend Team:
+# Frontend Team:
 * Algı Kanar
 * Mısra Yavuz
 * Müslüme Zeynep Çayırçimen
