@@ -14,11 +14,24 @@ Mobile: Kotlin
 
 Database: MongoDB
 
-# Frontend Team:
+## Frontend Team:
 * Algı Kanar
 * Mısra Yavuz
 * Müslüme Zeynep Çayırçimen
 * Ramiz Dündar
+
+## Backend Team:
+* Muhammed Halas
+* Sertay Akpınar
+* Volkan Bulca
+* Yusuf Yüksel
+* İsmet Sarı
+
+## Android Team:
+* Emre Hoşer
+* Kayacan Vesek
+* Volkan Bulca
+* Yaşar Selçuk Çalışkan
 
 <img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/Group_Photo.jpg">
 
