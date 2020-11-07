@@ -32,7 +32,7 @@
 * [Use Case Diagram](https://github.com/bounswe/bounswe2020group5/wiki/Use-Case-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2020group5/wiki/Sequence-Diagrams)
 * [Description of APIs introduced](https://github.com/bounswe/bounswe2020group5/wiki/Description-of-APIs-introduced)
-## 📝 Meeting Notes
+## 📝 352 Meeting Notes 
 * [Meeting #1 (13.02.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-%231)
 * [Meeting #2 (19.02.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-%232)
 * [Meeting #3 (26.02.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-%233)
@@ -45,6 +45,9 @@
 * [Meeting #9 (10.05.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-%239)
 * [Meeting #10 (13.05.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-%2310)
 * [Meeting #11 (25.05.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-%2311)
+
+## 📝 451 Meeting Notes 
+* [Meeting 1 (27.10.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-1)
 
 ## 📁 Research
 * [Favorite GitHub Repositories](https://github.com/bounswe/bounswe2020group5/wiki/Research-on-GitHub-repositories)
