@@ -14,22 +14,23 @@ Mobile: Kotlin
 
 Database: MongoDB
 
-## Frontend Team:
+## Frontend Team
 * Algı Kanar
 * Mısra Yavuz
 * Müslüme Zeynep Çayırçimen
 * Ramiz Dündar
 
-## Backend Team:
+## Backend Team
 * Muhammed Halas
 * Sertay Akpınar
 * Volkan Bulca
 * Yusuf Yüksel
 * İsmet Sarı
 
-## Android Team:
+## Android Team
 * Emre Hoşer
 * Kayacan Vesek
+* Sertay Akpınar
 * Volkan Bulca
 * Yaşar Selçuk Çalışkan
 
@@ -88,5 +89,5 @@ Database: MongoDB
 * [Meeting #11 (25.05.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-%2311)
 
 ## 📝 451 Meeting Notes
-* [Meeting 1 (27.10.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-1)
-* [Frontend Meeting 1 (07.11.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Frontend-Meeting-%231)
+* [Meeting #1 (27.10.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-1)
+* [Frontend Meeting #1 (07.11.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Frontend-Meeting-%231)
