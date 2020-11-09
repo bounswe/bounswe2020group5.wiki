@@ -1,7 +1,7 @@
 # Welcome to CmpE 352 / 451 - Group 5 Wiki!
 <img src="https://github.com/bounswe/bounswe2020group5/blob/master/Bupazar%20Logo.png">
 
-## About
+## About Us
 We are the group 5 gathered for the course CMPE352 Fundamentals of Software Engineering and after that, CMPE 451 Project Development in Software Engineering. In this course, we will create an E-Commerce Platform in accordance with our customer's desires. This platform enables users to sell or buy all kind of products(e.g., electronic, home). 
 
 We decide to use following frameworks in our project:
@@ -92,3 +92,4 @@ Database: MongoDB
 ## 📝 451 Meeting Notes
 * [Meeting #1 (27.10.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-1)
 * [Frontend Meeting #1 (07.11.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Frontend-Meeting-%231)
+* [Backend Meeting #1 (08.11.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Backend-Meeting-%231)
