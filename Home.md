@@ -22,7 +22,6 @@ Database: MongoDB
 
 ## Backend Team
 * Muhammed Halas
-* Sertay Akpınar
 * Volkan Bulca
 * Yusuf Yüksel
 * İsmet Sarı
@@ -31,7 +30,6 @@ Database: MongoDB
 * Emre Hoşer
 * Kayacan Vesek
 * Sertay Akpınar
-* Volkan Bulca
 * Yaşar Selçuk Çalışkan
 
 <img src="https://github.com/bounswe/bounswe2020group5/blob/master/mockup-image/Group_Photo.jpg">
