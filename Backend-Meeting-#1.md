@@ -27,6 +27,6 @@
   | Yusuf Yüksel | Initializing the backend project | 08.11.2020 | 08.11.2020 |
   | Yusuf Yüksel | Initializing the mongoDB | 08.11.2020 | 08.11.2020 |
   | Muhammed Halas, İsmet Sarı, Volkan Bulca | Review PR#[120](https://github.com/bounswe/bounswe2020group5/pull/120) | 09.11.2020 | 09.11.2020 |
-  | Everyone | Updating the project plan | - | 09.11.2020 |
+  | Everyone | Updating the project plan | 09.11.2020 | 09.11.2020 |
   | Everyone| Code conventions research | - | 13.11.2020 |
   | Volkan Bulca | Adding meeting notes to wikipage | 09.11.2020 | 09.11.2020 |
