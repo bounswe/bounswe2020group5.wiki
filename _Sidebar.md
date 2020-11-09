@@ -1,7 +1,7 @@
 ## 🏠 **[Group 5](https://github.com/bounswe/bounswe2020group5/wiki)** 
+
 <details>
  <summary><strong> 👨‍👧‍👦 Group Members</strong></summary>
-
  * **[Kayacan Vesek (Communicator)](https://github.com/bounswe/bounswe2020group5/wiki/Kayacan-Vesek)**
  * **[Sertay Akpınar](https://github.com/bounswe/bounswe2020group5/wiki/Sertay-Akp%C4%B1nar)**
  * **[Muhammed Halas](https://github.com/bounswe/bounswe2020group5/wiki/Muhammed-Halas)**
@@ -15,18 +15,14 @@
  * **[Yusuf Yüksel](https://github.com/bounswe/bounswe2020group5/wiki/Yusuf-Yuksel)**
  * **[Ramiz Dündar](https://github.com/bounswe/bounswe2020group5/wiki/Ramiz-Dündar)**
  * **Algı Kanar**
-
- <!---* **Umut Kocasarı**
- * **Egemen Kaplan**
- these people did not show up.--->
 </details>
-
 
 ## 📜 Project Plan
 * [Communication Plan](https://github.com/bounswe/bounswe2020group5/wiki/Communication-Plan)
 * [352 - Project Plan](https://github.com/bounswe/bounswe2020group5/blob/master/project-plans/352/projectPlan.pdf)
 * [451 - Project Plan](https://github.com/bounswe/bounswe2020group5/blob/master/project-plans/451/project-plan-451.pdf)
 * [Responsibility Assignment Matrix (RAM)](https://github.com/bounswe/bounswe2020group5/wiki/Responsibility-Assignment-Matrix-(RAM))
+
 ## 💻 Project
 * [Project Requirements](https://github.com/bounswe/bounswe2020group5/wiki/requirements)
 * [Questions To Customer](https://github.com/bounswe/bounswe2020group5/wiki/Project-Questions)
@@ -35,6 +31,7 @@
 * [Use Case Diagram](https://github.com/bounswe/bounswe2020group5/wiki/Use-Case-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2020group5/wiki/Sequence-Diagrams)
 * [Description of APIs introduced](https://github.com/bounswe/bounswe2020group5/wiki/Description-of-APIs-introduced)
+
 ## 📝 352 Meeting Notes 
 * [Meeting #1 (13.02.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-%231)
 * [Meeting #2 (19.02.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-%232)
@@ -50,12 +47,13 @@
 * [Meeting #11 (25.05.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-%2311)
 
 ## 📝 451 Meeting Notes 
-* [Meeting 1 (27.10.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-1)
-* [Frontend Meeting 1 (07.11.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Frontend-Meeting-%231)
-
+* [Meeting #1 (27.10.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-1)
+* [Frontend Meeting #1 (07.11.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Frontend-Meeting-%231)
+* [Backend Meeting #1 (08.11.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Backend-Meeting-%231)
 
 ## 📁 Research
 * [Favorite GitHub Repositories](https://github.com/bounswe/bounswe2020group5/wiki/Research-on-GitHub-repositories)
+
 ## 📈 Milestones
 * [Milestone 1 Report](https://github.com/bounswe/bounswe2020group5/blob/master/deliverables/M1-Group5.pdf)
 * [Milestone 2 Report](https://github.com/bounswe/bounswe2020group5/blob/master/deliverables/M2-Group5.pdf)
