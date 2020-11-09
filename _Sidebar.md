@@ -2,6 +2,7 @@
 
 <details>
  <summary><strong> 👨‍👧‍👦 Group Members</strong></summary>
+
  * **[Kayacan Vesek (Communicator)](https://github.com/bounswe/bounswe2020group5/wiki/Kayacan-Vesek)**
  * **[Sertay Akpınar](https://github.com/bounswe/bounswe2020group5/wiki/Sertay-Akp%C4%B1nar)**
  * **[Muhammed Halas](https://github.com/bounswe/bounswe2020group5/wiki/Muhammed-Halas)**
@@ -15,6 +16,7 @@
  * **[Yusuf Yüksel](https://github.com/bounswe/bounswe2020group5/wiki/Yusuf-Yuksel)**
  * **[Ramiz Dündar](https://github.com/bounswe/bounswe2020group5/wiki/Ramiz-Dündar)**
  * **Algı Kanar**
+
 </details>
 
 ## 📜 Project Plan
