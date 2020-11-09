@@ -34,6 +34,6 @@
   | Person | Action | Completion Time | Deadline |
   | --- | --- | --- | --- |
   | Each team | Doing team meetings | 08.11.2020 | 09.11.2020 |
-  | Everybody | Updating wiki pages if necessary | - | 09.11.2020 |
-  | Everybody | Revising project plan | - | 09.11.2020 |
+  | Everybody | Updating wiki pages if necessary | 09.11.2020 | 09.11.2020 |
+  | Everybody | Revising project plan | 09.11.2020 | 09.11.2020 |
   | Volkan Bulca | Adding meeting notes | 08.11.2020 | 09.11.2020 |
