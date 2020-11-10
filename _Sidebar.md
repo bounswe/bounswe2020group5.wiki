@@ -54,7 +54,9 @@
 * [Meeting #2 (03.11.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-2)
 ### Frontend Meetings
 * [Frontend Meeting #1 (07.11.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Frontend-Meeting-%231)
+### Backend Meetings
 * [Backend Meeting #1 (08.11.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Backend-Meeting-%231)
+### Mobile Meetings
 * [Mobile Meeting #1 (09.11.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Mobile-Meeting-%231)
 
 ## 📁 Research
