@@ -1,6 +1,7 @@
 ## Meeting Details 
-  * Location : Online (Discord)
-  * Date : 08.11.2020 @2.30 pm
+  * Location : Online (Zoom)
+  * Date : 08.11.2020, 19.00 - 20.00
+  * Continued, 10.11.2020, 14.00 - 14.30
 ## Participants
   * [x] Sertay Akpınar
   * [x] Emre Hoşer
