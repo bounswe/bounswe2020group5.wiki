@@ -25,7 +25,7 @@
   * Frontend, backend and android team meetings are planned. For more detailed task distribution and meeting notes, please check the team meetings:
   1. [Frontend Meeting #1](https://github.com/bounswe/bounswe2020group5/wiki/Frontend-Meeting-%231)
   2. [Backend Meeting #1](https://github.com/bounswe/bounswe2020group5/wiki/Backend-Meeting-%231)
-  3. Android Meeting #1
+  3. [Android Meeting #1](https://github.com/bounswe/bounswe2020group5/wiki/Mobile-Meeting-%231)
   * Project plan task dates are corrected according to customer milestones.
   * Intermediate milestone dates are discussed and decided to be finalized at team meetings.
   * Wiki pages will be revised and corrected by all team members if any mistake or inadequacy is detected.
