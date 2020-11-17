@@ -30,6 +30,6 @@
 ## Actions
   | Person | Action | Completion Time | Deadline |
   | --- | --- | --- | --- |
-  | Each team | Doing team meetings | 10.11.2020 | 16.11.2020 |
-  | Everybody | Revising project plan and writing some questions | 10.11.2020 | 16.11.2020 |
-  | Everybody | Serching the KVKK and GDPR rules. | 10.11.2020 | 01.12.2020 |
+  | Each team | Doing team meetings | - | 16.11.2020 |
+  | Everybody | Revising project plan and writing some questions | - | 16.11.2020 |
+  | Everybody | Serching the KVKK and GDPR rules. | - | 01.12.2020 |
