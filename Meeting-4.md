@@ -32,7 +32,7 @@
   | Person | Action | Completion Time | Deadline |
   | --- | --- | --- | --- |
   | Mısra Yavuz | Adding meeting notes to wiki | 18.11.2020 | 24.11.2020 |
-  | Frontend Team | Home page modifications, Login/Signup connection with backend, Profile page implementation  |  | 24.11.2020 |
-  | Backend Team | User and profile implementation  |  | 24.11.2020 |
-  | Mobile Team | Login/Signup connection with backend, Home page & Profile page implementation  |  | 24.11.2020 |
-  | Everyone | Deployment |  | 24.11.2020 |
+  | Frontend Team | Home page modifications, Login/Signup connection with backend, Profile page implementation  | 23.11.2020  | 24.11.2020 |
+  | Backend Team | User and profile implementation  | 23.11.2020 | 24.11.2020 |
+  | Mobile Team | Login/Signup connection with backend, Home page implementation  | 24.11.2020 | 24.11.2020 |
+  | Everyone | Deployment | 23.11.2020 | 24.11.2020 |
