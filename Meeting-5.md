@@ -41,8 +41,7 @@
   | Volkan-Zeynep-Kayacan | Milestone 1: Project plan (in tabular format; you may omit Gantt timelines and display dates/durations/assignees/predecessors only as a text for readability. Unreadable plans will NOT be graded.).|  31.11.2020 |
   | Sertay Akpınar, Ramiz Dündar | Milestone 1: User scenarios you presented during the milestone presentation.|  31.11.2020 |
   | Ramiz Dündar | Milestone 1: Wikipage maintance|  31.11.2020 |
-  | Ramiz - Yusuf - Yaşar | Milestone 1: The code structure and group process should be documented, for example, if each feature is a branch and what are the branches, how are pull requests used,
-|  31.11.2020 |
+  | Ramiz - Yusuf - Yaşar | Milestone 1: The code structure and group process should be documented, for example, if each feature is a branch and what are the branches, how are pull requests used, |  31.11.2020 |
   | Emre - Zeynep - Halas | Milestone 1: Evaluation of tools and managing the project. This is a lesson learned from the project development decisions made so far.|  31.11.2020 |
   | Algı Kanar | Milestone 1: Assessment of the customer presentation.|  31.11.2020 |
 
