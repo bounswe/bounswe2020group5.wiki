@@ -24,7 +24,7 @@
 ## Discussion Notes
   * Creating new internal milestones to have better plan.
   * Vendors for the same product, will be talked in next customer meeting
-
+  * Created tasks for each person to complete milestone 1 report.
 ## Actions
   | Person | Action |  Deadline |
   | --- | --- | --- |
