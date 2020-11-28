@@ -10,7 +10,7 @@
   * [x] Sertay Akpınar
   * [x] İsmet Sarı 
   * [ ] Muhammed Halas
-  * [ ] Yaşar Selçuk Çalışkan
+  * [x] Yaşar Selçuk Çalışkan
   * [x] Ramiz Dündar
   * [ ] Algı Kanar
   * [x] Yusuf Yüksel
