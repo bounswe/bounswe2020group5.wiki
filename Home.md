@@ -1,6 +1,8 @@
 # Welcome to CmpE 352 / 451 - Group 5 Wiki!
 <img src="https://github.com/bounswe/bounswe2020group5/blob/master/Bupazar%20Logo.png">
 
+## Try bupazar
+[Go to bupazar](http://18.219.250.247:8081/)
 ## About Us
 We are the group 5 gathered for the course CMPE352 Fundamentals of Software Engineering and after that, CMPE 451 Project Development in Software Engineering. In this course, we will create an E-Commerce Platform in accordance with our customer's desires. This platform enables users to sell or buy all kind of products(e.g., electronic, home). 
 
