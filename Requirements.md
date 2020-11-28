@@ -153,7 +153,7 @@
   * **1.2.1.1.1.** System shall send a verification email when a customer signs up.
   * **1.2.1.1.2.** System shall allow the passwords to be at least 8 characters which must include at least one uppercase, one lowercase character and a number
   * **1.2.1.1.3.** System shall ask customer to enter their password twice while signing up.
-  * **1.2.1.1.4.** There should be some kind of verification for vendor sign up.
+  * **1.2.1.1.4.** System shall verificate vendors when they sign up.
 
 * **1.2.1.2. Sign In**
   * **1.2.1.2.1.** System shall allow customers to enter wrong password only 3 consecutive times. After that, system shall block the account and send an email to customer for giving information about the trial.
