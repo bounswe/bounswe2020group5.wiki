@@ -47,8 +47,9 @@
 
 <summary> <strong>1.1.2. User Interactions</strong> </summary>
 
-* **1.1.2.1. Rating The Product**
-  * **1.1.2.1.1.** Users shall be able to rate the products.
+* **1.1.2.1. Rating**
+  * **1.1.2.1.1.** Users shall be able to rate the products they bought, out of 5.
+  * **1.1.2.1.2.** Users shall be able to rate the vendors whom they bought a product from, out of 10.
 
 * **1.1.2.2. Commenting on Products**
   * **1.1.2.2.1.** Users shall be able to comment on the products that they have already bought.
