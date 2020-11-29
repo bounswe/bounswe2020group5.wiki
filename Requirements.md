@@ -55,6 +55,7 @@
 * **1.1.2.2. Commenting on Products**
   * **1.1.2.2.1.** Users shall be able to comment on the products that they have already bought.
   * **1.1.2.2.2.** Users shall be able to choose to anonymize their comment prior to posting.
+  * **1.1.2.2.3.** Admins shall be able to delete inappropriate comments.
 
 * **1.1.2.3. Search**
   * **1.1.2.3.1.** Users shall be able to search for products and vendors. See 1.1.5 for more info.
