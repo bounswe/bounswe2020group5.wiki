@@ -25,7 +25,7 @@
   * **1.1.1.1.1.** Guests shall be able to sign up as a customer by providing their name, surname, e-mail address, choosing a password and a user name.
   * **1.1.1.1.2.** Guests should be able to sign up with their Google or Facebook account.
   * **1.1.1.1.3.** Guests shall be able to sign up as a vendor by providing their name, surname, e-mail address, choosing a password, a user name and their location (at least one).
-  * **1.1.1.1.4. Guest user shall be able to sign up while the purchase process.
+  * **1.1.1.1.4.** Guest user shall be able to sign up while the purchase process.
 
 * **1.1.1.2. Sign In**
   * **1.1.1.2.1.** Users shall be able to sign in with their e-mail or user name and password.
