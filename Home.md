@@ -56,7 +56,7 @@ Database: MongoDB
 
 ## 📜 Project Plans
 * You can find our 352-project plan [here](https://github.com/bounswe/bounswe2020group5/blob/master/project-plans/352/projectPlan.pdf).
-* You can find our 451-project plan [here](https://github.com/bounswe/bounswe2020group5/blob/master/project-plans/451/project-plan-451.pdf).
+* You can find our 451-project plan [here](https://github.com/bounswe/bounswe2020group5/blob/master/project-plans/451/451-project-plan.pdf).
 * You can find our Responsibility Assignment Matrix (RAM) [here](https://github.com/bounswe/bounswe2020group5/wiki/Responsibility-Assignment-Matrix-(RAM)).
 
 ## 💻  Project
