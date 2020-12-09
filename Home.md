@@ -49,7 +49,7 @@ Database: MongoDB
 * [M.Emre Demir](https://github.com/bounswe/bounswe2020group5/wiki/M.-Emre-Demir)
 * [Yusuf Yüksel](https://github.com/bounswe/bounswe2020group5/wiki/Yusuf-Yuksel)
 * [Ramiz Dündar](https://github.com/bounswe/bounswe2020group5/wiki/Ramiz-Dündar)
-* Algı Kanar
+* [Algı Kanar](https://github.com/bounswe/bounswe2020group5/wiki/Alg%C4%B1-Kanar)
 
 ## 📱 Communication Plan
 * You can find our communication plan [here](https://github.com/bounswe/bounswe2020group5/wiki/Communication-Plan).
