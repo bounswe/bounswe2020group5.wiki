@@ -6,4 +6,3 @@ My name is Algı and I'm a senior student in computer engineering major at Boğa
 
 ## Contact me
 * Email: algika9@gmail.com
-)
