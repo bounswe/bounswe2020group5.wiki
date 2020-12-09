@@ -15,7 +15,7 @@
  * **[M. Zeynep Çayırçimen](https://github.com/bounswe/bounswe2020group5/wiki/M.-Zeynep-%C3%87ay%C4%B1r%C3%A7imen)**
  * **[Yusuf Yüksel](https://github.com/bounswe/bounswe2020group5/wiki/Yusuf-Yuksel)**
  * **[Ramiz Dündar](https://github.com/bounswe/bounswe2020group5/wiki/Ramiz-Dündar)**
- * **Algı Kanar**
+ * **[Algı Kanar](https://github.com/bounswe/bounswe2020group5/wiki/Alg%C4%B1-Kanar)**
 
 </details>
 
