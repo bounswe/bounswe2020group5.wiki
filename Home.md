@@ -77,6 +77,7 @@ Database: MongoDB
 * [CMPE352 - Milestone 2 Report](https://github.com/bounswe/bounswe2020group5/blob/master/deliverables/M2-Group5.pdf)
 ### CmpE 451 Milestones
 * [CMPE451 - Milestone 1 Report](https://github.com/bounswe/bounswe2020group5/blob/master/deliverables/cmpe451_milestone_1.pdf)
+* [CMPE451 - Milestone 2 Report](https://github.com/bounswe/bounswe2020group5/blob/master/cmpe451_milestone_2.pdf)
 
 ## 📝 352 Meeting Notes
 * [Meeting #1 (13.02.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-%231)
