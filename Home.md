@@ -104,6 +104,7 @@ Database: MongoDB
 * [Meeting #7 (08.12.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-7)
 * [Meeting #8 (15.12.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-8)
 * [Meeting #9 (22.12.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-9)
+* [Meeting #10 (01.01.2021)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-10)
 
 
 ### Frontend Meetings
