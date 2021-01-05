@@ -78,3 +78,4 @@
 * [Milestone 2 Report](https://github.com/bounswe/bounswe2020group5/blob/master/deliverables/M2-Group5.pdf)
 ### CmpE 451 Milestones
 * [Milestone 1 Report](https://github.com/bounswe/bounswe2020group5/blob/master/deliverables/cmpe451_milestone_1.pdf)
+* [Milestone 2 Report](https://github.com/bounswe/bounswe2020group5/blob/master/cmpe451_milestone_2.pdf)
