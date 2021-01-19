@@ -34,9 +34,8 @@
 
 * **1.1.1.3. Profile**
   * **1.1.1.3.1.** Vendor and customer users shall have a profile page.
-  * **1.1.1.3.2.** Users shall be able to set their profile to be public or private.
-  * **1.1.1.3.3.** Vendor's profile shall contain vendor's rating, types of the products that vendor sell, products' prices and vendor's contact info.
-  * **1.1.1.3.4.** Customer's profile shall contain user's address, user's info (age, sex etc.), the saved credit cards, user's previous orders and user's assessments about the vendors and the products.
+  * **1.1.1.3.2.** Vendor's profile shall contain vendor's rating, types of the products that vendor sell, products' prices and vendor's contact info.
+  * **1.1.1.3.3.** Customer's profile shall contain user's address, user's info (age, sex etc.), the saved credit cards, user's previous orders and user's assessments about the vendors and the products.
   
 * **1.1.1.4. User Types**
   * **1.1.1.4.1.** Guest: A user who is using the platform but has not signed up yet.
