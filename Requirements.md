@@ -40,7 +40,7 @@
 * **1.1.1.4. User Types**
   * **1.1.1.4.1.** Guest: A user who is using the platform but has not signed up yet.
   * **1.1.1.4.2.** Customer: A user who is able to use all the functionality of the system other than selling products.
-  * **1.1.1.4.3.** Vendor: A user who is able to sell products on the platform, in addition to the features that customers have.
+  * **1.1.1.4.3.** Vendor: A user who is able to sell products on the platform.
   * **1.1.1.4.4.** Admin: An administrative user who is able to ban users and manage the whole system processes.
 
 <br>
