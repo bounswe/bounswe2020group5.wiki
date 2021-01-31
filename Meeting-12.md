@@ -29,7 +29,7 @@
   | Creating .war file and filling the user manual | Front-end team | 31.01.2020 |
   | Creating API documentation, database dump & configuration | Back-end team | 31.01.2020 |
   | Creating the APK file, filling the user manual, and fixing the bugs from the milestone | Mobile team | 31.01.2020 |
-  | Completing the milestone report and documenting the code| All team | 31.01.2020 |
+  | Completing the milestone report and documenting the code| All | 31.01.2020 |
 
 
 		
