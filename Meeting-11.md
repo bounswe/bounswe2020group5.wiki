@@ -25,10 +25,10 @@
 ## Distribution of tasks
   | Task | Assignee(s) |  Deadline |
   | --- | --- | --- |
-  | Writing meeting notes | Yaşar Selçuk Çalışkan | 31.01.2020 |
-  | Implementing notifications and status updates | Front-end team | 26.01.2020 |
-  | Notification structures and recommendations | Back-end team | 26.01.2020 |
-  | Implementing search, previous orders & status, and notifications | Mobile team | 26.01.2020 |
+  | Writing meeting notes | Yaşar Selçuk Çalışkan | 31.01.2021 |
+  | Implementing notifications and status updates | Front-end team | 26.01.2021 |
+  | Notification structures and recommendations | Back-end team | 26.01.2021 |
+  | Implementing search, previous orders & status, and notifications | Mobile team | 26.01.2021 |
 
 
 		
