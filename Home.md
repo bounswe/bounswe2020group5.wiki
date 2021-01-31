@@ -93,6 +93,7 @@ Database: MongoDB
 * [Meeting #10 (13.05.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-%2310)
 * [Meeting #11 (25.05.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-%2311)
 
+
 ## 📝 451 Meeting Notes
 ### Group Meetings
 * [Meeting #1 (27.10.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-1)
@@ -106,6 +107,7 @@ Database: MongoDB
 * [Meeting #9 (22.12.2020)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-9)
 * [Meeting #10 (01.01.2021)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-10)
 * [Meeting #11 (16.01.2021)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-11)
+* [Meeting #12 (28.01.2021)](https://github.com/bounswe/bounswe2020group5/wiki/Meeting-12)
 
 
 ### Frontend Meetings
