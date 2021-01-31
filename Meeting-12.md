@@ -25,11 +25,11 @@
 ## Distribution of tasks
   | Task | Assignee(s) |  Deadline |
   | --- | --- | --- |
-  | Writing meeting notes | Yaşar Selçuk Çalışkan | 31.01.2020 |
-  | Creating .war file and filling the user manual | Front-end team | 31.01.2020 |
-  | Creating API documentation, database dump & configuration | Back-end team | 31.01.2020 |
-  | Creating the APK file, filling the user manual, and fixing the bugs from the milestone | Mobile team | 31.01.2020 |
-  | Completing the milestone report and documenting the code| All | 31.01.2020 |
+  | Writing meeting notes | Yaşar Selçuk Çalışkan | 31.01.2021 |
+  | Creating .war file and filling the user manual | Front-end team | 31.01.2021 |
+  | Creating API documentation, database dump & configuration | Back-end team | 31.01.2021 |
+  | Creating the APK file, filling the user manual, and fixing the bugs from the milestone | Mobile team | 31.01.2021 |
+  | Completing the milestone report and documenting the code| All | 31.01.2021 |
 
 
 		
